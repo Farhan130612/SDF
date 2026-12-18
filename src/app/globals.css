@@ -1,19 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-page: #f9f7f2;
+  --color-page: #faf8f2;
   --color-card: #ffffff;
-  --color-raised: #f1ede4;
-  --color-ink: #1a1916;
-  --color-ink-secondary: #524e46;
-  --color-ink-muted: #6d685f;
-  --color-accent: #194a36;
-  --color-accent-hover: #13392a;
-  --color-accent-tint: rgba(25, 74, 54, 0.08);
-  --color-earth: #b4532a;
-  --color-earth-tint: rgba(180, 83, 42, 0.1);
-  --color-hairline: rgba(26, 25, 22, 0.09);
-  --color-hairline-strong: rgba(26, 25, 22, 0.16);
+  --color-raised: #f2efe5;
+  --color-ink: #1c2018;
+  --color-ink-secondary: #52574c;
+  --color-ink-muted: #6c7165;
+  --color-accent: #4e6822;
+  --color-accent-hover: #3e541a;
+  --color-accent-light: #6a8634;
+  --color-accent-tint: rgba(78, 104, 34, 0.1);
+  --color-earth: #b86b24;
+  --color-earth-tint: rgba(184, 107, 36, 0.11);
+  --color-hairline: rgba(28, 32, 24, 0.09);
+  --color-hairline-strong: rgba(28, 32, 24, 0.16);
   --color-positive: #16a34a;
   --color-negative: #dc2626;
 
@@ -23,8 +24,8 @@
 
 @layer base {
   html {
-    background-color: #f9f7f2;
-    color: #1a1916;
+    background-color: #faf8f2;
+    color: #1c2018;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
@@ -33,8 +34,8 @@
   }
 
   body {
-    background-color: #f9f7f2;
-    color: #1a1916;
+    background-color: #faf8f2;
+    color: #1c2018;
     min-height: 100vh;
     overflow-x: hidden;
   }
@@ -48,12 +49,12 @@
   }
 
   ::selection {
-    background-color: rgba(25, 74, 54, 0.16);
-    color: #1a1916;
+    background-color: rgba(78, 104, 34, 0.18);
+    color: #1c2018;
   }
 
   :focus-visible {
-    outline: 2px solid #194a36;
+    outline: 2px solid #4e6822;
     outline-offset: 2px;
   }
 }
@@ -66,7 +67,6 @@
   transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Smooth horizontal swipe row for mobile (iOS & Android) */
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -76,18 +76,38 @@
   display: none;
 }
 
-/* Cross-browser translucent frosted glass surface over hero video */
-.glass-hero-panel {
-  background-color: rgba(15, 29, 22, 0.56);
+/* Frosted glass card over hero visual */
+.hero-glass-card {
+  background-color: rgba(24, 30, 16, 0.48);
   -webkit-backdrop-filter: blur(18px) saturate(135%);
   backdrop-filter: blur(18px) saturate(135%);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 20px 50px rgba(10, 14, 6, 0.28);
+}
+
+@keyframes subtleZoom {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.hero-ken-burns {
+  animation: subtleZoom 22s ease-in-out infinite;
+  will-change: transform;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .hero-ken-burns {
+    animation: none !important;
   }
   *,
   *::before,

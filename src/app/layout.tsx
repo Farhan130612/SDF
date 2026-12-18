@@ -3,6 +3,7 @@ import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { FloatingScrollTop } from "@/components/FloatingScrollTop";
 import { ScrollProgressBar } from "@/components/MotionPrimitives";
 import { getSiteData } from "@/lib/content";
 
@@ -98,6 +99,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <FloatingScrollTop />
       </body>
     </html>
   );

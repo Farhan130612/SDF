@@ -82,7 +82,7 @@ export function SiteSearch({
         keywords: "partner csr corporate foundation government grant proposal",
       },
       {
-        title: "Get involved — Donate, Volunteer & Careers",
+        title: "Get involved: Donate, Volunteer & Careers",
         subtitle: "Support SDF, volunteer in the field, or send a CV",
         category: "Page",
         href: "/get-involved",
