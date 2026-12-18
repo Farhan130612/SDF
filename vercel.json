@@ -1,0 +1,13 @@
+{
+  "redirects": [
+    { "source": "/about-who-we-are", "destination": "/about", "permanent": true },
+    { "source": "/program/10", "destination": "/programs/health", "permanent": true },
+    { "source": "/program/11", "destination": "/programs/agriculture", "permanent": true },
+    { "source": "/program/12", "destination": "/programs/education", "permanent": true },
+    { "source": "/program/13", "destination": "/programs/livelihood", "permanent": true },
+    { "source": "/program/14", "destination": "/programs/gender", "permanent": true },
+    { "source": "/program/15", "destination": "/programs/environment", "permanent": true },
+    { "source": "/program/16", "destination": "/programs/cbo", "permanent": true },
+    { "source": "/program/17", "destination": "/programs/water-and-sanitation", "permanent": true }
+  ]
+}

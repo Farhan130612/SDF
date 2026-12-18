@@ -1,0 +1,158 @@
+{
+  "_comment": "Homepage Impact Snapshot numbers from 01_SDF_CONTENT.md Section 7.1 with captions from INSPIRATIONAL_COPY.md, plus verified field location highlights from Section 1, 5 and 6.",
+  "trustStrip": [
+    {
+      "label": "Founded",
+      "value": "Since 2014",
+      "detail": "Autonomous not-for-profit"
+    },
+    {
+      "label": "Trust Registration",
+      "value": "Indian Trust Act 1882",
+      "detail": "Registered 16 September 2014"
+    },
+    {
+      "label": "Headquarters",
+      "value": "Dwarka, New Delhi",
+      "detail": "Sector-15, Delhi 110059"
+    },
+    {
+      "label": "Thematic Scope",
+      "value": "8 Programme Areas",
+      "detail": "Health, livelihood, agriculture, WASH"
+    },
+    {
+      "label": "CSR & Funding Partners",
+      "value": "SRNF & ONGC Foundation",
+      "detail": "Institutional collaborations"
+    }
+  ],
+  "impactSnapshot": {
+    "sectionTitle": "Impact in the field",
+    "sectionSubtitle": "Our work is reflected in the programmes we implement and the communities we work alongside. These figures offer a snapshot of SDF's reach across India.",
+    "consistencyNoteTodo": "CLIENT TO RESOLVE: Government directory listings note 6 districts across Haryana, Odisha and Uttar Pradesh, whereas SDF's published homepage records 15 states and 36 districts.",
+    "metrics": [
+      {
+        "id": "lives",
+        "value": "2M+",
+        "label": "Lives impacted across communities",
+        "caption": "Integrated interventions spanning maternal health, education, water conservation and rural enterprise.",
+        "highlight": true,
+        "enabled": true,
+        "clientToConfirm": true
+      },
+      {
+        "id": "farmers",
+        "value": "35,000+",
+        "label": "Farmers trained (60% women)",
+        "caption": "Practical training in climate-resilient crops, water management and modern farm implements.",
+        "highlight": false,
+        "enabled": true,
+        "clientToConfirm": true
+      },
+      {
+        "id": "water",
+        "value": "600+",
+        "label": "Water resources restored",
+        "caption": "Community-managed rainwater harvesting and water structures supporting local resilience.",
+        "highlight": false,
+        "enabled": true,
+        "clientToConfirm": true
+      },
+      {
+        "id": "pos",
+        "value": "200",
+        "label": "Producer organisations functionalised",
+        "caption": "Women-led collectives connecting smallholder producers and artisans directly with rural markets.",
+        "highlight": false,
+        "enabled": true,
+        "clientToConfirm": true
+      },
+      {
+        "id": "states",
+        "value": "15",
+        "label": "States covered across India",
+        "caption": "Programmes adapted to diverse regional, ecological and community needs.",
+        "highlight": false,
+        "enabled": true,
+        "clientToConfirm": true
+      },
+      {
+        "id": "districts",
+        "value": "36",
+        "label": "Districts with local interventions",
+        "caption": "Long-term field engagement grounded in village institutions and local self-help groups.",
+        "highlight": false,
+        "enabled": true,
+        "clientToConfirm": true
+      }
+    ]
+  },
+  "fieldRegions": [
+    {
+      "id": "odisha",
+      "region": "Odisha",
+      "focus": "Health mobility, fisheries & artisan crafts",
+      "headline": "907 ASHA workers equipped and 1,000 Hirakud fisher families supported",
+      "description": "In Odisha, SDF provided electric scooters with medical kits to 907 ASHA community health workers, digitised cage fish farming for 1,000 families in Hirakud, and strengthened terracotta and applique artisan clusters in Jharsuguda and Sambalpur.",
+      "programSlug": "health",
+      "programLabel": "Explore Health & Livelihood",
+      "image": "/images/prog-health.jpg",
+      "imageAlt": "Community health worker beside an electric scooter with a medical kit in Odisha",
+      "statValue": "907",
+      "statLabel": "ASHA workers equipped"
+    },
+    {
+      "id": "goa",
+      "region": "Goa",
+      "focus": "Farm to Future Modern Farm School",
+      "headline": "Training 600 women farmers annually on a 10-acre learning farm",
+      "description": "Through two-month hands-on cohorts on a 10-acre farm school in Goa, women farmers learn diversified agriculture, drone crop monitoring, water conservation and modern farm mechanisation.",
+      "programSlug": "agriculture",
+      "programLabel": "Explore Agriculture",
+      "image": "/images/prog-agriculture.jpg",
+      "imageAlt": "Women farmers inspecting drip-irrigated pearl millet and vegetable rows",
+      "statValue": "600 / yr",
+      "statLabel": "Women farmers trained"
+    },
+    {
+      "id": "delhi",
+      "region": "Delhi NCR",
+      "focus": "Maternal nutrition & inclusive skilling",
+      "headline": "Over 1,250 mothers and children reached and enterprise skilling in Delhi",
+      "description": "Across urban slum clusters in Delhi, Nutritional Week community kitchens support mothers and children, while dedicated skilling programmes equip transgender entrepreneurs in tailoring, handicrafts and food processing.",
+      "programSlug": "livelihood",
+      "programLabel": "Explore Livelihood",
+      "image": "/images/prog-gender.jpg",
+      "imageAlt": "Participants in a community tailoring and enterprise training workshop",
+      "statValue": "1,250+",
+      "statLabel": "Women & children reached"
+    },
+    {
+      "id": "uttarakhand",
+      "region": "Uttarakhand",
+      "focus": "Renewable energy & Uttarkashi artisans",
+      "headline": "Solar rural infrastructure and craft market linkages in hill villages",
+      "description": "In remote villages across Uttarakhand, SDF deploys solar streetlights, irrigation pumps and cold storage alongside the Craft Artisan Uttarkashi project preserving local craft heritage.",
+      "programSlug": "environment",
+      "programLabel": "Explore Environment",
+      "image": "/images/prog-environment.jpg",
+      "imageAlt": "Solar irrigation panels beside native saplings on terraced fields in Uttarakhand",
+      "statValue": "Solar",
+      "statLabel": "Clean energy & craft hubs"
+    },
+    {
+      "id": "uttar-pradesh",
+      "region": "Uttar Pradesh",
+      "focus": "Smallholder farmer training & WASH",
+      "headline": "Hands-on agricultural capacity building in Mirzapur",
+      "description": "Farmer training programmes in Mirzapur equip smallholders with climate-resilient cropping techniques, soil conservation and post-harvest management to build household stability.",
+      "programSlug": "water-and-sanitation",
+      "programLabel": "Explore Water & Sanitation",
+      "image": "/images/prog-water.jpg",
+      "imageAlt": "Restored stone-and-earth rainwater harvesting pond and filtration unit",
+      "statValue": "Mirzapur",
+      "statLabel": "Field training cluster"
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "_comment": "Facts from 01_SDF_CONTENT.md Section 6 & 7.2; micro-headings, intros and SDF Says quotes from INSPIRATIONAL_COPY.md Section 4 & 9. Zero em dashes, zero emojis.",
+  "shapingIntro": "Better futures take shape through practical opportunities. From a girl continuing her education to a woman building a livelihood, our programmes support communities in developing the skills, resources and institutions they need.",
+  "featuredTabs": [
+    { "id": "education-child-care", "label": "Education and Child Care" },
+    { "id": "women-empowerment", "label": "Women Empowerment" },
+    { "id": "agriculture-climate", "label": "Agriculture and Climate" }
+  ],
+  "featuredProjects": [
+    {
+      "title": "AVS Green Village Initiative",
+      "programSlug": "education",
+      "programName": "Education",
+      "tab": "education-child-care",
+      "location": "10 aspirational districts",
+      "highlightFigure": "10 districts",
+      "image": "/images/prog-education.jpg",
+      "summary": "Adopting Villages for Sustainability across 10 aspirational districts, combining modern digital classrooms with environmental, renewable energy, health and agricultural learning."
+    },
+    {
+      "title": "Girls' Education and Empowerment",
+      "programSlug": "education",
+      "programName": "Education",
+      "tab": "education-child-care",
+      "location": "Rural communities",
+      "highlightFigure": "Scholarships & kits",
+      "image": "/images/prog-gender.jpg",
+      "summary": "Addressing school dropout and menstrual hygiene barriers through scholarships, sanitary kits and dedicated counselling sessions for adolescent girls."
+    },
+    {
+      "title": "Early Childhood Education",
+      "programSlug": "education",
+      "programName": "Education",
+      "tab": "education-child-care",
+      "location": "Rural Anganwadis",
+      "highlightFigure": "Model centres",
+      "image": "/images/who-we-are.jpg",
+      "summary": "Model Anganwadis established in partnership with local governments, focused on early childhood learning, primary health and child nutrition."
+    },
+    {
+      "title": "Health and Hygiene Education in Schools",
+      "programSlug": "education",
+      "programName": "Education",
+      "tab": "education-child-care",
+      "location": "Rural schools",
+      "highlightFigure": "Early screening",
+      "image": "/images/prog-health.jpg",
+      "summary": "Awareness workshops, hygiene kits, sanitation infrastructure and early health screenings for vision and nutrition in rural schools."
+    },
+    {
+      "title": "WASH for Vulnerable Communities",
+      "programSlug": "water-and-sanitation",
+      "programName": "Water and Sanitation",
+      "tab": "education-child-care",
+      "location": "Slums & underserved areas",
+      "highlightFigure": "Community owned",
+      "image": "/images/prog-water.jpg",
+      "summary": "Clean drinking water access, community toilets and community-owned hygiene programmes for urban slum and underserved rural populations."
+    },
+    {
+      "title": "Women's SHGs for Artisan Craft Promotion",
+      "programSlug": "cbo",
+      "programName": "Community Based Organisations",
+      "tab": "women-empowerment",
+      "location": "Multiple districts",
+      "highlightFigure": "3,000 women",
+      "image": "/images/prog-cbo.jpg",
+      "summary": "Supporting women-led self-help groups and technology-driven producer organisations to transition from subsistence crafts to structured, market-linked livelihoods."
+    },
+    {
+      "title": "Gender-Inclusive Health and Nutrition Programmes",
+      "programSlug": "gender",
+      "programName": "Gender",
+      "tab": "women-empowerment",
+      "location": "Urban slums & rural areas",
+      "highlightFigure": "Maternal & child",
+      "image": "/images/prog-health.jpg",
+      "summary": "Improving maternal and child nutrition and healthcare access for vulnerable women while running gender sensitisation workshops for shared family health responsibilities."
+    },
+    {
+      "title": "Health Advocacy for GBV Survivors",
+      "programSlug": "gender",
+      "programName": "Gender",
+      "tab": "women-empowerment",
+      "location": "Community safe spaces",
+      "highlightFigure": "Holistic care",
+      "image": "/images/who-we-are.jpg",
+      "summary": "Coordinated medical, psychological and legal support for survivors of gender-based violence alongside local healthcare providers and community leaders."
+    },
+    {
+      "title": "Skilling Transgender Communities",
+      "programSlug": "livelihood",
+      "programName": "Livelihood",
+      "tab": "women-empowerment",
+      "location": "Delhi",
+      "highlightFigure": "Micro-enterprises",
+      "image": "/images/prog-livelihood.jpg",
+      "summary": "Practical training in tailoring, handicrafts and food processing combined with mentorship and access to finance for independent enterprise creation."
+    },
+    {
+      "title": "Rural Tourism Development",
+      "programSlug": "livelihood",
+      "programName": "Livelihood",
+      "tab": "agriculture-climate",
+      "location": "Heritage & craft clusters",
+      "highlightFigure": "Local guides",
+      "image": "/images/prog-livelihood.jpg",
+      "summary": "Community-based tourism showcasing local cultural heritage, crafts and natural landscapes while training local community members as guides."
+    },
+    {
+      "title": "Sustainable Agriculture and Water Management",
+      "programSlug": "agriculture",
+      "programName": "Agriculture",
+      "tab": "agriculture-climate",
+      "location": "Smallholder farm clusters",
+      "highlightFigure": "Drip & harvesting",
+      "image": "/images/prog-agriculture.jpg",
+      "summary": "Farmer training in drip irrigation, rainwater harvesting and crop rotation to strengthen yields while conserving soil and groundwater."
+    }
+  ],
+  "programs": [
+    {
+      "index": "01",
+      "slug": "health",
+      "legacyId": "10",
+      "name": "Health",
+      "shortTitle": "Health",
+      "microHeading": "Health Within Reach",
+      "purpose": "We support maternal and child health, community healthcare, nutrition awareness and access to essential medical services in underserved communities.",
+      "intro": "Good health supports every part of community life. Yet access to healthcare, nutrition information and essential medical services can remain difficult for families in underserved areas. SDF works across maternal and child health, nutrition, hygiene awareness and primary healthcare. Our programmes include community health camps, mobile health units, support for ASHA workers, school health initiatives and health infrastructure development. We also work on mental health awareness and support for survivors of gender-based violence.",
+      "sdfSays": "Health programmes should reach people where they live and support their everyday well-being.",
+      "image": {
+        "src": "/images/prog-health.jpg",
+        "alt": "Health awareness session and community worker mobility support in Odisha",
+        "width": 1200,
+        "height": 900
+      },
+      "keyFigures": [
+        { "value": "907", "label": "ASHA workers equipped with electric scooters and medical kits in Odisha", "clientToConfirm": true },
+        { "value": "1,250+", "label": "Women and children reached through Nutritional Week in Delhi", "clientToConfirm": true }
+      ],
+      "projects": [
+        {
+          "title": "Nutritional Week for Vulnerable Mothers and Children",
+          "location": "Delhi slums",
+          "description": "Targets pregnant and lactating mothers and malnourished children in slum areas of Delhi with nutrient-rich food supplements and awareness campaigns on maternal and child nutrition. Community kitchens and health workshops promote knowledge sharing and sustainable dietary practices. Over 1,250 women and children have benefited."
+        },
+        {
+          "title": "ASHA Worker Support Programme",
+          "location": "Odisha",
+          "description": "SDF distributed electric scooters equipped with medical kits to 907 ASHA workers in Odisha, improving mobility so they can reach unserved regions, especially in emergencies. Raincoats and other essentials were also provided."
+        },
+        {
+          "title": "Community Health Camps",
+          "location": "Underserved rural areas",
+          "description": "Regular camps in underserved rural areas offering free medical check-ups, vaccinations and medicines, focused on primary healthcare and early detection of chronic illness."
+        },
+        {
+          "title": "Maternal Health and Hygiene Awareness",
+          "location": "Rural communities",
+          "description": "Educates women about prenatal and postnatal care through workshops and hygiene kits, addressing gaps in healthcare access for rural women."
+        },
+        {
+          "title": "School Health and Hygiene Programme",
+          "location": "Rural schools",
+          "description": "Awareness sessions and hygiene kits for rural schoolchildren, plus health screenings to catch problems such as malnutrition and poor vision early."
+        },
+        {
+          "title": "Mobile Health Units (MHU)",
+          "location": "Remote villages",
+          "description": "With CSR partners, SDF deploys mobile health units to remote villages for on-the-spot consultations, diagnostics and treatment."
+        },
+        {
+          "title": "Health Advocacy for Gender-Based Violence Survivors",
+          "location": "Local safe spaces",
+          "description": "Medical, psychological and legal support for survivors, with local healthcare providers and community leaders, establishing safe spaces and holistic care."
+        },
+        {
+          "title": "Malnutrition Eradication Programme for Children",
+          "location": "Rural and slum schools",
+          "description": "Nutritional supplements, awareness drives, and work with schools to include balanced meals in midday programmes."
+        },
+        {
+          "title": "Mental Health Awareness and Support",
+          "location": "Rural and semi-urban areas",
+          "description": "Campaigns and workshops on stress management, substance abuse prevention and emotional well-being, particularly for youth and women in rural and semi-urban areas."
+        },
+        {
+          "title": "Health Infrastructure Development in Rural Clinics",
+          "location": "Rural PHCs and clinics",
+          "description": "With CSR partners, improves rural clinics and primary healthcare centres: modern medical equipment, solar power for uninterrupted supply, and water filtration for clean drinking water."
+        }
+      ]
+    },
+    {
+      "index": "02",
+      "slug": "agriculture",
+      "legacyId": "11",
+      "name": "Agriculture",
+      "shortTitle": "Agriculture",
+      "microHeading": "Growing Stronger Farms",
+      "purpose": "We work with farmers, especially women, through sustainable farming practices, modern agricultural skills, technology and better water management.",
+      "intro": "Agriculture is closely connected to rural livelihoods, food security and community well-being. SDF works with farmers through training, sustainable agricultural practices and access to modern farming technologies. Our programmes cover crop diversification, water management, organic farming, agricultural mechanisation and post-harvest technologies. We also support women farmers through practical training and the Farm to Future initiative in Goa.",
+      "sdfSays": "Farmers deserve the knowledge, skills and tools to build sustainable agricultural livelihoods.",
+      "image": {
+        "src": "/images/prog-agriculture.jpg",
+        "alt": "Women farmers inspecting drip-irrigated pearl millet and vegetable rows on a demonstration farm",
+        "width": 1200,
+        "height": 900
+      },
+      "keyFigures": [
+        { "value": "8,000+", "label": "Farmers trained through Farmer Training Programmes", "clientToConfirm": true },
+        { "value": "600 / yr", "label": "Women farmers trained at the 10-acre Goa farm school", "clientToConfirm": true },
+        { "value": "1,000", "label": "Fisherman families supported in Hirakud, Odisha", "clientToConfirm": true },
+        { "value": "3,000", "label": "Ultra-poor tribal women covered via producer organisations", "clientToConfirm": true }
+      ],
+      "projects": [
+        {
+          "title": "Farm to Future: Modern Farm School in Goa",
+          "location": "Goa (10 acres)",
+          "description": "A farm school on 10 acres in Goa training women farmers in sustainable and diversified agriculture, with drone technology, modern implements and hands-on practice. Two-month sessions support 600 women farmers annually."
+        },
+        {
+          "title": "Sustainable Agriculture and Water Management",
+          "location": "Rural farm clusters",
+          "description": "Training in drip irrigation, rainwater harvesting and crop rotation to raise productivity while conserving resources."
+        },
+        {
+          "title": "Agro-Tech for Smallholder Farmers",
+          "location": "Smallholder regions",
+          "description": "Drone-based crop monitoring, soil health testing and mobile apps for precision farming, enabling data-driven decisions, higher productivity and lower costs."
+        },
+        {
+          "title": "Farmer Training Programmes",
+          "location": "Multiple districts",
+          "description": "Capacity building in tractor operation and maintenance, diverse cropping and post-harvest management. Over 8,000 farmers have been empowered."
+        },
+        {
+          "title": "Promotion of Organic Farming",
+          "location": "Rural districts",
+          "description": "Training on composting, natural pest control and certification so farmers can reach premium markets."
+        },
+        {
+          "title": "Cage Fish Farming in Hirakud, Odisha",
+          "location": "Hirakud, Odisha",
+          "description": "Benefits 1,000 fisherman families with modern machinery, training and digitisation support."
+        },
+        {
+          "title": "ITI Student Training in Agricultural Mechanisation",
+          "location": "ITI partner centres",
+          "description": "Trains ITI students to operate and maintain tractors and modern implements, bridging the skills gap for rural youth."
+        },
+        {
+          "title": "Sustainable Livelihoods for Ultra-Poor Women through Producer Organisations",
+          "location": "Multiple districts",
+          "description": "Covers 3,000 ultra-poor tribal women with technology-driven producer organisations; training in agriculture, rural mart management and entrepreneurship; monthly income of INR 6,500 to 10,000."
+        },
+        {
+          "title": "Promotion of Pulses and Millet Cultivation",
+          "location": "Arid and rain-fed regions",
+          "description": "Awareness, quality seeds and technical training for climate-resilient, nutritious crops."
+        },
+        {
+          "title": "Renewable Energy Integration in Agriculture",
+          "location": "Off-grid farms",
+          "description": "Solar-powered irrigation pumps and cold storage to cut energy costs and post-harvest losses."
+        },
+        {
+          "title": "Skill Development in Post-Harvest Technologies",
+          "location": "Farming communities",
+          "description": "Training in processing, packaging and value addition."
+        },
+        {
+          "title": "Community Seed Banks and Input Distribution",
+          "location": "Village collectives",
+          "description": "Community seed banks for quality seeds and inputs, promoting seed sovereignty and self-reliance."
+        }
+      ]
+    },
+    {
+      "index": "03",
+      "slug": "education",
+      "legacyId": "12",
+      "name": "Education",
+      "shortTitle": "Education",
+      "microHeading": "Every Child Can Learn",
+      "purpose": "We support children and marginalised communities through learning opportunities, girls' education, digital classrooms and early childhood education.",
+      "intro": "Education creates opportunities for children and communities to develop their abilities and participate more fully in society. SDF works across school education, girls' empowerment, early childhood learning and educational access for marginalised communities. Our programmes include digital classrooms, mobile libraries, model Anganwadis, scholarships, sanitary kits and counselling sessions.",
+      "sdfSays": "Every child deserves access to learning, opportunity and the freedom to shape their future.",
+      "image": {
+        "src": "/images/prog-education.jpg",
+        "alt": "Rural schoolchildren reading together inside a sunlit green village library",
+        "width": 1200,
+        "height": 900
+      },
+      "keyFigures": [
+        { "value": "10", "label": "Aspirational districts covered by the AVS Green Village Initiative", "clientToConfirm": true },
+        { "value": "1,600", "label": "ITI students trained in operation and maintenance", "clientToConfirm": true }
+      ],
+      "projects": [
+        {
+          "title": "Adopting Villages for Sustainability (AVS): Comprehensive Green Village Initiative",
+          "location": "10 aspirational districts",
+          "description": "Implemented across 10 aspirational districts in India, integrating education with sustainable community development. Modern learning facilities and digital classrooms, with awareness of renewable energy, health and agriculture within schools."
+        },
+        {
+          "title": "Girls' Education and Empowerment Programme",
+          "location": "Rural communities",
+          "description": "Addresses school dropout and lack of menstrual hygiene awareness with scholarships, sanitary kits and counselling sessions."
+        },
+        {
+          "title": "Mobile Libraries in Remote Villages",
+          "location": "Remote villages",
+          "description": "Brings books and learning materials to remote villages, improving literacy and community participation."
+        },
+        {
+          "title": "Early Childhood Education Programme",
+          "location": "Model Anganwadis",
+          "description": "Model Anganwadis (rural child care centres) set up with local governments, focused on early education, health and nutrition."
+        },
+        {
+          "title": "Health and Hygiene Education in Schools",
+          "location": "Rural schools",
+          "description": "Workshops, hygiene kits and sanitation facilities in rural schools."
+        },
+        {
+          "title": "Education for Marginalised Transgender Community",
+          "location": "Community centres",
+          "description": "Skill development and education for transgender individuals."
+        }
+      ]
+    },
+    {
+      "index": "04",
+      "slug": "livelihood",
+      "legacyId": "13",
+      "name": "Livelihood",
+      "shortTitle": "Livelihood",
+      "microHeading": "Skills That Build Independence",
+      "purpose": "We strengthen livelihoods through vocational training, producer organisations, rural enterprises and market opportunities for women, farmers and artisans.",
+      "intro": "A sustainable livelihood gives individuals and families greater control over their economic future. SDF supports women, farmers, artisans, rural youth and marginalised communities through vocational training, enterprise development and market linkages. Our work includes producer organisations, rural marts, craft development, agricultural processing, rural tourism and renewable energy-based enterprises.",
+      "sdfSays": "Skills, enterprise and market opportunities can help communities build lasting economic independence.",
+      "image": {
+        "src": "/images/prog-livelihood.jpg",
+        "alt": "Women artisans crafting terracotta and applique textiles in a sunlit courtyard workshop",
+        "width": 1200,
+        "height": 900
+      },
+      "keyFigures": [
+        { "value": "3,000", "label": "Ultra-poor tribal women organised into producer organisations", "clientToConfirm": true },
+        { "value": "1,000", "label": "Fisherman families supported in Hirakud, Odisha", "clientToConfirm": true }
+      ],
+      "projects": [
+        {
+          "title": "Sustainable Livelihoods for Ultra-Poor Women via Producer Organisations",
+          "location": "Multiple districts",
+          "description": "3,000 ultra-poor tribal women across multiple districts; technology-driven producer organisations and rural marts; training in modern agriculture, entrepreneurship and market management; monthly income of INR 6,500 to 10,000."
+        },
+        {
+          "title": "Cage Fish Farming in Hirakud, Odisha",
+          "location": "Hirakud, Odisha",
+          "description": "1,000 fisherman families; technical training, digitisation tools and machinery."
+        },
+        {
+          "title": "Craft Artisan Uttarakhand Project",
+          "location": "Uttarkashi, Uttarakhand",
+          "description": "Rural artisans in Uttarkashi: skill development, technology and market linkages to preserve craft heritage and raise income."
+        },
+        {
+          "title": "Skilling Transgender Communities",
+          "location": "Delhi",
+          "description": "In Delhi: training in tailoring, handicrafts and food processing, then mentorship and access to funding to start enterprises."
+        },
+        {
+          "title": "Handicraft Sector Development: Guru Shishya Hastashilp Prasikshan Programme",
+          "location": "Jharsuguda and Sambalpur, Odisha",
+          "description": "Terracotta crafts and applique under master artisans in Jharsuguda and Sambalpur districts, with modern tools and design innovation."
+        },
+        {
+          "title": "ITI Students' Training in Farm Mechanisation",
+          "location": "Vocational centres",
+          "description": "Operation and maintenance of tractors and farm machinery."
+        },
+        {
+          "title": "Renewable Energy-Based Micro Enterprises",
+          "location": "Rural clusters",
+          "description": "Solar mills, water pumps and cold storage units as income-generating enterprises."
+        },
+        {
+          "title": "Vocational Training for Women in Rural Areas",
+          "location": "Rural communities",
+          "description": "Tailoring, embroidery and food processing to start home-based enterprises."
+        },
+        {
+          "title": "Promotion of Pulses and Millet Processing Units",
+          "location": "Agricultural districts",
+          "description": "Processing units that add value and give farmers direct market linkages."
+        },
+        {
+          "title": "Rural Tourism Development",
+          "location": "Craft and heritage villages",
+          "description": "Community-based tourism highlighting cultural heritage, crafts and natural landscapes; community members trained as guides."
+        },
+        {
+          "title": "Training and Employment for Persons with Disabilities (PwDs)",
+          "location": "Community centres",
+          "description": "Skill development and employment, including digital literacy and handicraft training."
+        },
+        {
+          "title": "Community-Based Agroforestry Enterprises",
+          "location": "Rural communities",
+          "description": "High-value trees planted alongside crops for dual income, with training, seedlings and market linkages."
+        },
+        {
+          "title": "Mobile Rural Marts",
+          "location": "Rural markets",
+          "description": "Lets small farmers and artisans sell directly to consumers, reducing intermediaries."
+        },
+        {
+          "title": "Entrepreneurship Development Programmes (EDP)",
+          "location": "Rural youth and women",
+          "description": "Business management skills for rural youth and women: planning, budgeting, marketing, accessing finance."
+        },
+        {
+          "title": "Nutritional Gardens for Rural Households",
+          "location": "Rural households",
+          "description": "Household vegetable and fruit gardens for food security, lower expenses and surplus income."
+        }
+      ]
+    },
+    {
+      "index": "05",
+      "slug": "gender",
+      "legacyId": "14",
+      "name": "Gender",
+      "shortTitle": "Gender",
+      "microHeading": "Equal Voice, Equal Opportunity",
+      "purpose": "We support women's well-being, girls' education, inclusive opportunities and skills development while addressing gender-based barriers within communities.",
+      "intro": "Equal opportunities begin when women and girls can access education, healthcare, skills and meaningful participation in community life. SDF's gender-related programmes address women's health and nutrition, girls' education, vocational training and support for survivors of gender-based violence. We also work on gender sensitisation to encourage shared responsibilities between men and women in family health and nutrition.",
+      "sdfSays": "Women's participation and equal opportunities belong at the centre of sustainable development.",
+      "image": {
+        "src": "/images/prog-gender.jpg",
+        "alt": "Young women participating in a tailoring and enterprise training session",
+        "width": 1200,
+        "height": 900
+      },
+      "keyFigures": [
+        { "value": "60%", "label": "Women among farmers trained across SDF agricultural programmes", "clientToConfirm": true },
+        { "value": "600 / yr", "label": "Women farmers trained annually at the Goa farm school", "clientToConfirm": true }
+      ],
+      "projects": [
+        {
+          "title": "Gender-Inclusive Health and Nutrition Programmes",
+          "location": "Urban slums and rural areas",
+          "description": "Designed to improve the health, nutrition and well-being of vulnerable women, children and families in rural and underserved communities. Includes gender sensitisation workshops to promote shared responsibilities between men and women in family health and nutrition."
+        },
+        {
+          "title": "Health and Nutrition Support Groups for Mothers and Children",
+          "location": "Community centres",
+          "description": "Peer-led maternal and child nutrition groups supporting families with preventive health awareness and dietary guidance. (Full project profile awaiting client update.)"
+        },
+        {
+          "title": "Health Advocacy for Gender-Based Violence Survivors",
+          "location": "Safe spaces",
+          "description": "Comprehensive medical, psychological and legal support to women and girls who have experienced gender-based violence, delivered with local healthcare providers and community leaders."
+        },
+        {
+          "title": "Women Farmers' Empowerment through Modern Agriculture",
+          "location": "Goa and partner districts",
+          "description": "Practical agricultural training and modern implements empowering women farmers, connected with the Farm to Future farm school initiative in Goa."
+        },
+        {
+          "title": "Girls' Education and Empowerment Programme",
+          "location": "Rural schools",
+          "description": "Dedicated to equal educational opportunities and empowering girls in rural communities with scholarships, sanitary kits and counselling sessions."
+        },
+        {
+          "title": "School Health and Hygiene Programme",
+          "location": "Rural schools",
+          "description": "Awareness sessions, hygiene kits and early health screenings for rural schoolchildren."
+        },
+        {
+          "title": "Vocational Training for Women in Rural Areas",
+          "location": "Rural clusters",
+          "description": "Tailoring, embroidery and food processing training to support home-based enterprises."
+        },
+        {
+          "title": "Skilling Transgender Communities",
+          "location": "Delhi",
+          "description": "Training in tailoring, handicrafts and food processing, followed by mentorship and access to funding to launch enterprises."
+        }
+      ]
+    },
+    {
+      "index": "06",
+      "slug": "environment",
+      "legacyId": "15",
+      "name": "Environment",
+      "shortTitle": "Environment",
+      "microHeading": "Caring for Our Environment",
+      "purpose": "We work with communities on renewable energy, waste management, afforestation, water conservation and climate-resilient agricultural practices.",
+      "intro": "The environment is closely linked to agriculture, livelihoods, water and the well-being of communities. SDF works with communities on practical environmental initiatives that encourage responsible resource use and sustainable development, including renewable energy, waste segregation, composting, afforestation, rainwater harvesting and climate-resilient agriculture.",
+      "sdfSays": "Sustainable development must respect natural resources and involve communities in protecting them.",
+      "image": {
+        "src": "/images/prog-environment.jpg",
+        "alt": "Solar irrigation panels beside native saplings on terraced fields in Uttarakhand",
+        "width": 1200,
+        "height": 900
+      },
+      "keyFigures": [
+        { "value": "600+", "label": "Water resources restored across intervention areas", "clientToConfirm": true },
+        { "value": "17", "label": "Active environmental restoration and climate initiatives", "clientToConfirm": false }
+      ],
+      "projects": [
+        {
+          "title": "Renewable Energy for Remote Communities",
+          "location": "Uttarakhand and remote villages",
+          "description": "Solar streetlights, irrigation pumps and cold storage in remote villages and hilly regions such as Uttarakhand."
+        },
+        {
+          "title": "Waste Management and Recycling Initiatives",
+          "location": "Local communities",
+          "description": "Waste segregation, waste-to-energy models and composting, creating income for local communities."
+        },
+        {
+          "title": "Green School Programme",
+          "location": "Rural schools",
+          "description": "Environmental education in school curriculums: tree planting, rainwater harvesting and solar energy."
+        },
+        {
+          "title": "Climate-Resilient Agriculture Practices",
+          "location": "Farming districts",
+          "description": "Crop diversification, agroforestry and water conservation training."
+        },
+        {
+          "title": "Community-Led Afforestation Programmes",
+          "location": "Degraded areas",
+          "description": "Native species planting and green belts in degraded areas."
+        },
+        {
+          "title": "Rainwater Harvesting and Water Conservation",
+          "location": "Drought-prone areas",
+          "description": "Systems in drought-prone areas benefiting thousands of households."
+        },
+        {
+          "title": "Eco-Friendly Cookstoves for Rural Households",
+          "location": "Rural households",
+          "description": "Reduces indoor air pollution and reliance on firewood."
+        },
+        {
+          "title": "Solid Waste Management in Slum Areas",
+          "location": "Urban slums",
+          "description": "Door-to-door collection and segregation with awareness campaigns."
+        },
+        {
+          "title": "Promoting Millets as Climate-Smart Crops",
+          "location": "Arid regions",
+          "description": "Seeds, training and market linkages in arid regions."
+        },
+        {
+          "title": "Plastic-Free Villages Campaign",
+          "location": "Partner villages",
+          "description": "Awareness drives, cloth bags and reusable containers, plastic collected and recycled."
+        },
+        {
+          "title": "Wetland Conservation and Restoration",
+          "location": "Wetland ecosystems",
+          "description": "Restores wetlands, improves biodiversity and supports eco-tourism and sustainable fishing."
+        },
+        {
+          "title": "Bio-Diversity Parks and Urban Green Spaces",
+          "location": "Urban and peri-urban areas",
+          "description": "Built with local governments and CSR partners."
+        },
+        {
+          "title": "Sustainable Fisheries and Aquaculture Development",
+          "location": "Odisha",
+          "description": "Cage fish farming in Odisha integrated with ecological balance."
+        },
+        {
+          "title": "Agroforestry and Carbon Sequestration",
+          "location": "Agricultural belts",
+          "description": "Combines agriculture with tree planting for soil fertility, yield and carbon capture."
+        },
+        {
+          "title": "Training and Awareness on Climate Change",
+          "location": "Community workshops",
+          "description": "Workshops on adaptation and mitigation, renewable energy, disaster preparedness and sustainable farming."
+        },
+        {
+          "title": "Mangrove Restoration in Coastal Areas",
+          "location": "Coastal regions",
+          "description": "Protects against erosion, enhances biodiversity, supports fishing communities."
+        },
+        {
+          "title": "Environmental Advocacy and Policy Engagement",
+          "location": "Multi-stakeholder forums",
+          "description": "Works with stakeholders on policies for conservation, renewable energy and climate resilience."
+        }
+      ]
+    },
+    {
+      "index": "07",
+      "slug": "cbo",
+      "legacyId": "16",
+      "name": "Community Based Organisations",
+      "shortTitle": "CBO",
+      "microHeading": "Communities Leading Their Future",
+      "purpose": "We strengthen community-based organisations, especially women's self-help groups, to build collective ownership, local leadership and sustainable community enterprises.",
+      "intro": "Strong community institutions help people organise, make decisions and take ownership of local development. SDF supports community-based organisations, particularly women-led self-help groups, in building collective livelihoods and stronger local structures across craft enterprises, health and nutrition groups, afforestation and producer organisations.",
+      "sdfSays": "Strong community institutions make local ownership and collective progress possible.",
+      "image": {
+        "src": "/images/prog-cbo.jpg",
+        "alt": "Women producer organisation members sorting graded millet and pulses at a village collection centre",
+        "width": 1200,
+        "height": 900
+      },
+      "keyFigures": [
+        { "value": "200", "label": "Producer organisations functionalised across intervention regions", "clientToConfirm": true },
+        { "value": "3,000", "label": "Ultra-poor tribal women organised into producer organisations", "clientToConfirm": true }
+      ],
+      "projects": [
+        {
+          "title": "Women's Self-Help Groups (SHGs) for Artisan Craft Promotion",
+          "location": "Multiple districts",
+          "description": "SDF has supported CBOs, especially women-led SHGs, to strengthen their craft-based enterprises. These CBOs help women move from subsistence-level activities to structured, collective, market-linked livelihoods, strengthening economic independence while promoting community ownership and self-reliance."
+        },
+        {
+          "title": "Community Health and Nutrition CBOs",
+          "location": "Urban slums and rural areas",
+          "description": "In urban slums and rural areas, SDF has facilitated CBOs that work at the grassroots level on health and nutrition."
+        },
+        {
+          "title": "Community-Led Afforestation and Conservation Programmes",
+          "location": "Degraded ecosystems",
+          "description": "Restoring degraded ecosystems through active participation of community-based organisations."
+        },
+        {
+          "title": "Community-Led Wastewater Management Systems",
+          "location": "Rural settlements",
+          "description": "Decentralised wastewater treatment and irrigation recycling managed directly by local CBOs."
+        },
+        {
+          "title": "Producer Organisations Functionalisation",
+          "location": "Multiple districts",
+          "description": "Strengthening 200 producer organisations to connect smallholder producers and artisans with markets and enterprise support."
+        },
+        {
+          "title": "Community-Based Agroforestry Enterprises",
+          "location": "Rural communities",
+          "description": "Promotes sustainable livelihoods by integrating high-value trees with agricultural crops under collective management."
+        }
+      ]
+    },
+    {
+      "index": "08",
+      "slug": "water-and-sanitation",
+      "legacyId": "17",
+      "name": "Water and Sanitation",
+      "shortTitle": "Water & Sanitation",
+      "microHeading": "Water, Hygiene and Dignity",
+      "purpose": "We support community-managed water systems, sanitation facilities, handwashing stations and hygiene awareness for healthier communities.",
+      "intro": "Access to clean water, sanitation and hygiene supports health, dignity and everyday well-being. SDF works with communities on rainwater harvesting, water resource management, sanitation facilities and hygiene awareness, involving local community-based organisations so systems remain well managed and sustainable.",
+      "sdfSays": "Water and sanitation solutions work best when communities can manage and sustain them.",
+      "image": {
+        "src": "/images/prog-water.jpg",
+        "alt": "Restored stone-and-earth rainwater harvesting pond and community water filtration station in rural India",
+        "width": 1200,
+        "height": 900
+      },
+      "keyFigures": [
+        { "value": "600+", "label": "Water resources restored across rural intervention regions", "clientToConfirm": true },
+        { "value": "5", "label": "Core community WASH and bio-sanitation programmes", "clientToConfirm": false }
+      ],
+      "projects": [
+        {
+          "title": "Rainwater Harvesting and Water Resource Management",
+          "location": "Drought-prone areas",
+          "description": "Community-managed systems in drought-prone areas with maintenance training and equitable distribution."
+        },
+        {
+          "title": "Sanitation and Hygiene Campaigns in Rural Schools",
+          "location": "Rural schools",
+          "description": "Sanitation facilities, especially for girls, to reduce dropout; hygiene workshops, kits and handwashing stations."
+        },
+        {
+          "title": "Community-Led Wastewater Management Systems",
+          "location": "Rural villages",
+          "description": "Decentralised treatment that recycles water for irrigation, managed by local CBOs."
+        },
+        {
+          "title": "WASH (Water, Sanitation and Hygiene) for Vulnerable Communities",
+          "location": "Urban slums and underserved areas",
+          "description": "Clean drinking water, community toilets and hygiene programmes for slum dwellers and underserved populations, with community ownership."
+        },
+        {
+          "title": "Promoting Sustainable Sanitation through Bio-Toilets",
+          "location": "Underserved settlements",
+          "description": "Eco-friendly bio-toilets without conventional sewers that convert waste to compost, with community training."
+        }
+      ]
+    }
+  ]
+}

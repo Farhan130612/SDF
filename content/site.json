@@ -1,0 +1,213 @@
+{
+  "_comment": "Facts from 01_SDF_CONTENT.md; storytelling copy from INSPIRATIONAL_COPY.md. Items flagged clientToConfirm / clientToSupply are tracked here in code/data rather than cluttering public UI.",
+  "organisation": {
+    "fullName": "Sustainable Development Foundation",
+    "shortName": "SDF",
+    "tabTitle": "Sustainable Development Foundation (SDF)",
+    "type": "Autonomous, not-for-profit organisation",
+    "foundedYear": 2014,
+    "foundedDescription": "Established in 2014 by a group of professional social workers",
+    "registrationLine": "Registered under the Indian Trust Registration Act 1882 on 16 September 2014",
+    "registrationDirectoryNote": {
+      "value": "Trust (non-government), registered with Charity Commissioner, Registration No. 3064, Act name \"Indian Trust Act 1882\", registered in Delhi",
+      "clientToConfirm": true,
+      "showPublicly": false,
+      "todo": "CLIENT TO CONFIRM wording and registration number 3064 before publishing"
+    },
+    "ngoUniqueId": {
+      "value": "DL/2019/0225169",
+      "clientToConfirm": true,
+      "showPublicly": false,
+      "todo": "CLIENT TO CONFIRM NGO unique ID DL/2019/0225169 before publishing"
+    },
+    "focus": "Poverty alleviation and sustainable development, with a special focus on women",
+    "headquarters": "Near Dwarka More, Sector-15, Dwarka, Delhi - 110059",
+    "officeDetailDirectory": {
+      "value": "B9, 3rd Floor, Near Dwarka More, Sector 15, Dwarka, Delhi - 110059",
+      "clientToConfirm": true,
+      "showPublicly": false,
+      "todo": "CLIENT TO CONFIRM exact floor and suite B9, 3rd Floor"
+    },
+    "emails": [
+      {
+        "address": "chairman@sdftrust.org",
+        "label": "Chairman & Partnerships",
+        "clientToConfirm": true
+      },
+      {
+        "address": "hr@sdftrust.org",
+        "label": "Careers & Volunteering",
+        "clientToConfirm": true
+      },
+      {
+        "address": "Sdftindia@gmail.com",
+        "label": "General Enquiries",
+        "clientToConfirm": true
+      }
+    ],
+    "phones": [
+      {
+        "number": "+91 9289222127",
+        "clientToConfirm": true,
+        "showPublicly": true,
+        "todo": "CLIENT TO CONFIRM primary phone number"
+      },
+      {
+        "number": "+91 8448556360",
+        "clientToConfirm": true,
+        "showPublicly": false,
+        "todo": "CLIENT TO CONFIRM whether +91 8448556360 from directory is still active"
+      }
+    ],
+    "secondaryDomain": {
+      "url": "www.sdftindia.org",
+      "clientToConfirm": true,
+      "todo": "CLIENT TO CONFIRM if www.sdftindia.org is still in use"
+    },
+    "instagram": {
+      "handle": "@sdf.trust",
+      "url": "https://www.instagram.com/sdf.trust/",
+      "bio": "Sustainable Development Foundation | Working with women and communities for health, education, livelihoods and sustainable development."
+    },
+    "officeHours": {
+      "value": "",
+      "clientToSupply": true,
+      "todo": "CLIENT TO SUPPLY office hours"
+    }
+  },
+  "hero": {
+    "headline": "Sustainable Development for Stronger, Self-Reliant Communities",
+    "subhead": "SDF works with women, farmers, children and local communities through integrated programmes in health, education, agriculture and livelihoods.",
+    "tagline": "With a vision for a better tomorrow, the Sustainable Development Foundation bridges the gap in education, livelihood and health, fostering self-reliance and dignity.",
+    "primaryAction": {
+      "label": "Explore our programmes",
+      "href": "/programs"
+    },
+    "secondaryAction": {
+      "label": "Partner with us",
+      "href": "/partner-with-us"
+    },
+    "image": {
+      "src": "/images/hero-field.jpg",
+      "alt": "Woman farmer tending green millet crops in morning sunlight in rural India",
+      "width": 1600,
+      "height": 900
+    }
+  },
+  "whoWeAre": {
+    "title": "Who we are",
+    "welcomeHeading": "Working alongside communities since 2014",
+    "summary": "Sustainable Development Foundation (SDF) is an autonomous, not-for-profit organisation established in 2014 by a group of professional social workers. We work towards poverty alleviation and sustainable development through programmes that address the everyday needs of communities.",
+    "homeIntro": "Sustainable Development Foundation (SDF) is an autonomous, not-for-profit organisation established in 2014 by a group of professional social workers. We work towards poverty alleviation and sustainable development through programmes that address the everyday needs of communities. Our work places special focus on women, stronger village institutions and opportunities for people to build their own futures. From health and education to agriculture and livelihoods, we believe lasting development begins when communities have the skills, resources and support to move forward independently.",
+    "paragraphs": [
+      "Established in 2014 by a dedicated group of professional social workers, the Sustainable Development Foundation (SDF) is an autonomous, not-for-profit organisation in India committed to poverty alleviation and sustainable development.",
+      "We believe lasting development begins when communities have the skills, village institutions and resources to move forward independently. Our programmes place women at the centre, strengthening economic independence, health and social dignity across rural and underserved areas.",
+      "Registered under the Indian Trust Registration Act 1882 on 16 September 2014, SDF partners with corporate CSR foundations, government agencies and philanthropic institutions to turn social commitments into enduring community assets."
+    ],
+    "mission": "To empower disadvantaged communities through integrated programmes that build skills, strengthen infrastructure, create employment and support inclusive financial opportunities for sustainable activities. We work towards communities that can sustain themselves, with greater financial independence, social equality and environmental awareness.",
+    "vision": "We envision a future where poverty is addressed through sustainable development and women's empowerment, and every community can thrive independently. We want people to have fair access to resources, skills and opportunities through an integrated approach to health, livelihoods and education.",
+    "image": {
+      "src": "/images/who-we-are.jpg",
+      "alt": "Women self-help group members reviewing notebooks and craft samples together",
+      "width": 1200,
+      "height": 900
+    }
+  },
+  "storyBlock": {
+    "heading": "From field participation to community ownership",
+    "quote": "Development is built through everyday opportunities and the ability of communities to shape their own progress. A farmer learning sustainable agricultural practices, a woman developing livelihood skills, a child accessing education and a community managing its own resources are all part of this wider effort.",
+    "attribution": "Sustainable Development Foundation (SDF), Field Approach",
+    "note": "Mission-led statement from INSPIRATIONAL_COPY.md; real consented beneficiary stories will be placed here upon client consent."
+  },
+  "approach": {
+    "title": "Why Sustainable Development Foundation",
+    "intro": "Over the years, SDF has evolved into a trusted development partner for government institutions, corporate CSR foundations, philanthropic organisations, development agencies and local communities. Our approach goes beyond short-term charity.",
+    "collaboration": "Sustainable development requires strong local institutions, practical programmes and partnerships that understand the needs of communities. Whether your focus is rural livelihoods, education, healthcare or environmental sustainability, we invite you to explore how SDF programmes align with your CSR and institutional priorities.",
+    "pillars": [
+      {
+        "index": "01",
+        "title": "Integrated Development Programmes",
+        "description": "We bring together health, education, agriculture, livelihoods and other essential areas to address the root causes of poverty rather than treating individual challenges in isolation."
+      },
+      {
+        "index": "02",
+        "title": "Strong Village Institutions",
+        "description": "We support village institutions and community-based organisations so local people can take ownership of development activities, make decisions and sustain their work collectively."
+      },
+      {
+        "index": "03",
+        "title": "Women at the Centre",
+        "description": "We place women at the centre of livelihood opportunities and leadership. Our work supports their skills, economic participation and role in building stronger communities."
+      },
+      {
+        "index": "04",
+        "title": "Partnerships for Progress",
+        "description": "We work with government institutions, CSR partners, foundations and philanthropists who share our commitment to sustainable development and community-led progress."
+      }
+    ],
+    "projectLifecycle": [
+      {
+        "step": "01",
+        "title": "Identify local need",
+        "description": "Listen to communities to assess gaps in health, livelihood, education, water and local ecology."
+      },
+      {
+        "step": "02",
+        "title": "Build community institutions",
+        "description": "Form and strengthen women-led self-help groups, producer organisations and village committees."
+      },
+      {
+        "step": "03",
+        "title": "Train and equip",
+        "description": "Provide hands-on technical skilling, implements, solar infrastructure and primary services."
+      },
+      {
+        "step": "04",
+        "title": "Link to markets and services",
+        "description": "Connect collectives and households with rural marts, financial inclusion and public entitlements."
+      },
+      {
+        "step": "05",
+        "title": "Hand over ownership",
+        "description": "Transition ongoing governance to local community institutions for lasting self-reliance."
+      }
+    ]
+  },
+  "partners": [
+    {
+      "id": "srnf",
+      "name": "Sustainable Resources for Nature Foundation",
+      "shortName": "SRNF",
+      "type": "Funding and development partner",
+      "description": "Collaborating on sustainable resource conservation, rural livelihoods and community capacity building.",
+      "logoTodo": "CLIENT TO SUPPLY official SRNF logo file"
+    },
+    {
+      "id": "ongc-foundation",
+      "name": "ONGC Foundation",
+      "shortName": "ONGC Foundation",
+      "type": "Corporate CSR funding partner",
+      "description": "Supporting grassroots social investments in rural health infrastructure, skilling and community development.",
+      "logoTodo": "CLIENT TO SUPPLY official ONGC Foundation logo file"
+    }
+  ],
+  "leadershipPendingConfirmation": {
+    "_todo": "CLIENT TO CONFIRM names, titles and photos before publishing. Currently hidden from public pages until confirmed.",
+    "showPublicly": false,
+    "members": [
+      { "name": "Sabyasachi Routray", "role": "Chairman" },
+      { "name": "Banaja Mishra", "role": "Secretary" },
+      { "name": "Hamid Malik", "role": "Treasurer" }
+    ]
+  },
+  "complianceNotes": {
+    "_todo": "CLIENT TO SUPPLY and CONFIRM before publishing on Partner With Us / Get Involved pages",
+    "items": [
+      "Donation method, bank account and UPI details [CLIENT TO SUPPLY]",
+      "80G and 12A tax exemption status and registration numbers [CLIENT TO SUPPLY]",
+      "CSR-1 registration number (if held) [CLIENT TO SUPPLY]",
+      "FCRA status (only if held) [CLIENT TO SUPPLY]",
+      "Audited financials and annual reports (PDF) [CLIENT TO SUPPLY]"
+    ]
+  }
+}
