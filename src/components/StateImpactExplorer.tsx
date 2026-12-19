@@ -356,23 +356,24 @@ export function StateImpactExplorer() {
         </div>
 
         <div className="mt-10 grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12">
-          {/* Interactive Map of All India (Warm Earthy Editorial Palette) */}
-          <div className="flex flex-col justify-between rounded-3xl border border-hairline bg-[#f3ede2] p-5 sm:p-8 lg:col-span-6">
-            <div className="relative mx-auto w-full max-w-[390px]">
+          {/* Interactive Map of All India (Warm Earthy Editorial Palette with 3D Lift-Up State Animation) */}
+          <div className="flex flex-col justify-between rounded-3xl border border-hairline bg-[#f3ede2] p-6 sm:p-9 lg:col-span-6">
+            <div className="relative mx-auto w-full max-w-[390px] pt-3">
               <svg
                 ref={svgRef}
                 viewBox={indiaMap.viewBox}
                 role="img"
                 aria-label="Interactive map of India showing all SDF active states"
-                className="h-auto w-full"
+                className="h-auto w-full overflow-visible"
               >
+                {/* Base map layer (selected state leaves a subtle recessed socket underneath) */}
                 {indiaMap.locations.map((loc) => {
                   const st = BY_CODE.get(loc.id);
                   const isSelected = loc.id === selectedCode;
                   const inFilter = st && (regionFilter === "all" || st.region === regionFilter);
 
                   const fill = isSelected
-                    ? "#c26d2d"
+                    ? "#cfc5b3"
                     : inFilter
                     ? "#2e6547"
                     : st
@@ -386,14 +387,14 @@ export function StateImpactExplorer() {
                       data-state-id={loc.id}
                       fill={fill}
                       stroke="#faf7f2"
-                      strokeWidth={isSelected ? 1.8 : 0.85}
+                      strokeWidth={isSelected ? 1.1 : 0.85}
                       strokeLinejoin="round"
                       onClick={() => {
                         if (st) setSelectedCode(st.code);
                       }}
                       className={
                         st
-                          ? "cursor-pointer transition-[fill] duration-200 hover:fill-[#9b5825]"
+                          ? "cursor-pointer touch-manipulation transition-[fill] duration-200 hover:fill-[#3d7c59]"
                           : "transition-[fill] duration-200"
                       }
                     >
@@ -402,12 +403,92 @@ export function StateImpactExplorer() {
                   );
                 })}
 
-                {pinCoords[current.code] && (
-                  <g transform={`translate(${pinCoords[current.code].x}, ${pinCoords[current.code].y})`}>
-                    <circle r={15} fill="rgba(194,109,45,0.28)" />
-                    <circle r={5.5} fill="#faf7f2" stroke="#1e211c" strokeWidth={2} />
-                  </g>
-                )}
+                {/* Soft recessed drop shadow in the socket when the selected state lifts up */}
+                {(() => {
+                  const selLoc = indiaMap.locations.find((l) => l.id === selectedCode);
+                  if (!selLoc) return null;
+                  return (
+                    <motion.path
+                      key={`shadow-${selectedCode}`}
+                      d={selLoc.path}
+                      fill="#1e211c"
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 0.24 }}
+                      transition={{ duration: 0.28 }}
+                      transform="translate(0, 6)"
+                      className="pointer-events-none"
+                    />
+                  );
+                })()}
+
+                {/* Always-on-top 3D extruded hovering state layer (nested translate guarantees exact centering on Android, iOS & Windows) */}
+                {(() => {
+                  const selLoc = indiaMap.locations.find((l) => l.id === selectedCode);
+                  const pos = pinCoords[selectedCode];
+                  if (!selLoc) return null;
+
+                  if (!pos) {
+                    return (
+                      <path
+                        d={selLoc.path}
+                        fill="#c26d2d"
+                        stroke="#faf7f2"
+                        strokeWidth={2}
+                        strokeLinejoin="round"
+                        className="pointer-events-none"
+                      />
+                    );
+                  }
+
+                  return (
+                    <g transform={`translate(${pos.x}, ${pos.y})`} className="pointer-events-none">
+                      <motion.g
+                        key={`lift-${selectedCode}`}
+                        initial={{ y: 0, scale: 1 }}
+                        animate={{ y: -20, scale: 1.09 }}
+                        transition={{
+                          type: "spring",
+                          stiffness: 250,
+                          damping: 18,
+                          mass: 0.72,
+                        }}
+                      >
+                        <g transform={`translate(${-pos.x}, ${-pos.y})`}>
+                          {/* Extruded 3D side-wall thickness */}
+                          <path
+                            d={selLoc.path}
+                            fill="#6e3611"
+                            stroke="#6e3611"
+                            strokeWidth={0.8}
+                            strokeLinejoin="round"
+                            transform="translate(0, 12)"
+                          />
+                          <path
+                            d={selLoc.path}
+                            fill="#9c4f1d"
+                            stroke="#9c4f1d"
+                            strokeWidth={0.6}
+                            strokeLinejoin="round"
+                            transform="translate(0, 6)"
+                          />
+                          {/* Crisp hovering top face */}
+                          <path
+                            d={selLoc.path}
+                            fill="#c26d2d"
+                            stroke="#faf7f2"
+                            strokeWidth={2.2}
+                            strokeLinejoin="round"
+                          />
+                          {/* Glowing pin marker riding on top of the hovering state */}
+                          <g transform={`translate(${pos.x}, ${pos.y})`}>
+                            <circle r={14} fill="rgba(250,247,242,0.28)" />
+                            <circle r={5.5} fill="#faf7f2" stroke="#1e211c" strokeWidth={2} />
+                          </g>
+                        </g>
+                      </motion.g>
+                    </g>
+                  );
+                })()}
               </svg>
             </div>
 
