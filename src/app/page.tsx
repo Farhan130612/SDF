@@ -81,7 +81,7 @@ export default function HomePage() {
                     &ldquo;{voice.quote}&rdquo;
                   </blockquote>
                   <figcaption className="mt-6 flex items-center gap-3.5 border-t border-hairline pt-4">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent text-[13px] font-semibold text-[#faf7f2]">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent text-[13px] font-semibold text-white">
                       {voice.initials}
                     </div>
                     <div>

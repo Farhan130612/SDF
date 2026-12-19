@@ -67,7 +67,7 @@ export function Header() {
         } ${
           isHome && !scrolled
             ? "border-b border-transparent bg-transparent"
-            : "border-b border-hairline bg-[#faf7f2]/92 backdrop-blur-md shadow-[0_4px_20px_rgba(30,33,28,0.06)]"
+            : "border-b border-hairline bg-white/92 backdrop-blur-md shadow-[0_4px_20px_rgba(20,25,23,0.05)]"
         }`}
       >
         <div className="mx-auto flex h-[68px] max-w-[1360px] items-center justify-between gap-3 px-4 sm:px-6 lg:px-10">
@@ -92,7 +92,7 @@ export function Header() {
 
             <Link
               href="/donate"
-              className="hidden h-9 shrink-0 items-center gap-2 rounded-full bg-accent px-4 text-[13.5px] font-semibold text-[#faf7f2] shadow-[0_4px_14px_rgba(35,83,58,0.18)] transition-colors duration-150 ease-unslop hover:bg-accent-hover active:scale-[0.98] sm:inline-flex"
+              className="hidden h-9 shrink-0 items-center gap-2 rounded-full bg-accent px-4 text-[13.5px] font-semibold text-white shadow-[0_4px_14px_rgba(15,95,122,0.16)] transition-colors duration-150 ease-unslop hover:bg-accent-hover active:scale-[0.98] sm:inline-flex"
             >
               <HeartHandshake className="h-4 w-4" strokeWidth={1.6} />
               <span>Donate</span>

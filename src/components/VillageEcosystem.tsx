@@ -127,16 +127,16 @@ export function VillageEcosystem() {
     <section
       ref={sectionRef}
       aria-label="SDF integrated village ecosystem"
-      className="relative overflow-hidden bg-[#f3ede2] py-20 lg:py-28"
+      className="relative overflow-hidden bg-[#f5f7f6] py-20 lg:py-28"
     >
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-        {/* Clean editorial heading + calm horizontal metrics strip (zero grid lines, zero neon) */}
+        {/* Clean editorial heading + calm horizontal metrics strip */}
         <div className="text-center">
-          <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-earth">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-accent">
             Integrated Rural Model
           </p>
-          <h2 className="mx-auto mt-2 max-w-2xl font-serif text-[32px] font-medium leading-[1.12] tracking-[-0.015em] text-ink sm:text-[44px]">
-            Eight sectors woven into <em className="font-normal italic text-accent">one</em> living village
+          <h2 className="mx-auto mt-2 max-w-2xl font-serif text-[32px] font-medium leading-[1.14] tracking-[-0.015em] text-ink sm:text-[42px]">
+            Eight sectors woven into one living village
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-[15px] leading-[1.6] text-ink-secondary">
             Tap any numbered point on the village diorama to see how water, health, learning, solar energy and livelihoods strengthen one another.
@@ -186,10 +186,10 @@ export function VillageEcosystem() {
                     aria-label={`Inspect ${pin.label}`}
                     aria-pressed={active}
                     style={{ left: pin.x, top: pin.y }}
-                    className={`absolute flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border text-[11.5px] font-bold shadow-[0_6px_16px_rgba(30,33,28,0.2)] transition-all duration-200 sm:h-8 sm:w-8 ${
+                    className={`absolute flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border text-[11.5px] font-bold shadow-[0_6px_16px_rgba(20,25,23,0.18)] transition-all duration-200 sm:h-8 sm:w-8 ${
                       active
-                        ? "z-20 scale-120 border-white bg-earth text-white ring-4 ring-earth/25"
-                        : "z-10 border-white/90 bg-accent text-[#faf7f2] hover:scale-110 hover:bg-earth"
+                        ? "z-20 scale-120 border-white bg-accent text-white ring-4 ring-accent/25"
+                        : "z-10 border-white/95 bg-ink/85 text-white hover:scale-110 hover:bg-accent"
                     }`}
                   >
                     {pin.num}
@@ -220,7 +220,7 @@ export function VillageEcosystem() {
                 </p>
                 <Link
                   href={current.href}
-                  className="mt-6 inline-flex h-11 items-center gap-2 rounded-full bg-accent px-5 text-[13.5px] font-semibold text-[#faf7f2] transition-colors hover:bg-accent-hover"
+                  className="mt-6 inline-flex h-11 items-center gap-2 rounded-full bg-accent px-5 text-[13.5px] font-semibold text-white transition-colors hover:bg-accent-hover"
                 >
                   <span>Explore {current.label}</span>
                   <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
@@ -239,8 +239,8 @@ export function VillageEcosystem() {
                     onClick={() => setActiveId(pin.id)}
                     className={`rounded-full border px-3 py-1.5 text-[12px] font-medium transition-colors ${
                       active
-                        ? "border-accent bg-accent text-[#faf7f2]"
-                        : "border-hairline bg-white/75 text-ink-secondary hover:bg-white hover:text-ink"
+                        ? "border-accent bg-accent text-white"
+                        : "border-hairline bg-white text-ink-secondary hover:border-hairline-strong hover:text-ink"
                     }`}
                   >
                     {pin.num}. {pin.label}

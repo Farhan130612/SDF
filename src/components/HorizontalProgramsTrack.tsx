@@ -67,7 +67,7 @@ export function HorizontalProgramsTrack({ programs }: { programs: ProgramArea[] 
                 Eight Thematic Areas
               </p>
               <h2 className="mt-1 font-serif text-[40px] font-medium leading-none text-ink">
-                Programs, <em className="font-normal italic text-accent">not</em> just projects
+                Our thematic programmes
               </h2>
             </div>
             <Link
@@ -125,15 +125,15 @@ export function HorizontalProgramsTrack({ programs }: { programs: ProgramArea[] 
 
             <Link
               href="/programs"
-              className="flex w-[320px] shrink-0 flex-col items-center justify-center rounded-3xl bg-accent-dark p-8 text-center text-[#faf7f2] transition-colors hover:bg-accent"
+              className="flex w-[320px] shrink-0 flex-col items-center justify-center rounded-3xl bg-accent-dark p-8 text-center text-white transition-colors hover:bg-accent"
             >
-              <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#e0b280]">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#7cc4d9]">
                 Full Catalogue
               </p>
               <p className="mt-2 font-serif text-[34px] font-medium leading-tight">
                 View all 8 sectors
               </p>
-              <span className="mt-5 inline-flex h-11 items-center gap-2 rounded-full bg-[#e0b280] px-6 text-[14px] font-semibold text-[#1d2b22]">
+              <span className="mt-5 inline-flex h-11 items-center gap-2 rounded-full bg-white px-6 text-[14px] font-semibold text-accent-dark">
                 <span>Open Hub</span>
                 <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
               </span>

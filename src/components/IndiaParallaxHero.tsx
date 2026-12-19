@@ -18,8 +18,7 @@ type Chapter = {
   shortLabel: string;
   index: string;
   eyebrow: string;
-  titlePre: string;
-  titleEm: string;
+  title: string;
   tagline: string;
   stateChips: string[];
   diorama: string;
@@ -39,9 +38,8 @@ const CHAPTERS: Chapter[] = [
     label: "All India",
     shortLabel: "India",
     index: "01",
-    eyebrow: "Sustainable Development Foundation · Since 2014",
-    titlePre: "Shaping ",
-    titleEm: "better futures.",
+    eyebrow: "Sustainable Development Foundation · Est. 2014",
+    title: "Shaping better futures.",
     tagline:
       "Community-led agriculture, clean water, solar energy, education, healthcare and livelihoods across India.",
     stateChips: ["North", "East & NE", "West & Central"],
@@ -49,7 +47,7 @@ const CHAPTERS: Chapter[] = [
     dioramaAlt:
       "3D isometric map of India representing Sustainable Development Foundation with farms, tractor, spray drone, school, stepwell pond, solar panels, fish cages and health clinic",
     width: 1680,
-    height: 1302,
+    height: 1301,
     thumb: "/images/sdf/climate-event-session.webp",
     thumbAlt: "Farmers at SDF Integrated Climate Adaptation workshop",
     statValue: "15+ States",
@@ -78,8 +76,7 @@ const CHAPTERS: Chapter[] = [
     shortLabel: "North",
     index: "02",
     eyebrow: "North Region · 7 States & UTs",
-    titlePre: "Skills, farms & ",
-    titleEm: "resilience.",
+    title: "Skills, farms & resilience.",
     tagline:
       "Farmer mechanisation, youth skilling, nutrition kitchens and solar hill villages across Northern India.",
     stateChips: ["J&K", "HP", "Punjab", "Uttarakhand", "Haryana", "Delhi", "UP"],
@@ -87,7 +84,7 @@ const CHAPTERS: Chapter[] = [
     dioramaAlt:
       "3D miniature diorama of golden mustard and wheat fields, tractor, agricultural spray drone and village training courtyard across Northern India",
     width: 1680,
-    height: 970,
+    height: 972,
     thumb: "/images/sdf/women-tractor-training.webp",
     thumbAlt: "Rural women attending tractor driving and farm mechanisation training",
     statValue: "400k+ Lives",
@@ -117,8 +114,7 @@ const CHAPTERS: Chapter[] = [
     shortLabel: "East",
     index: "03",
     eyebrow: "East & Northeast · 5 States",
-    titlePre: "Livelihoods & ",
-    titleEm: "healthcare.",
+    title: "Livelihoods & healthcare.",
     tagline:
       "Hirakud cage fisheries, 907 ASHA e-scooters, craft clusters and rural institutions.",
     stateChips: ["Odisha", "Bihar", "Jharkhand", "West Bengal", "Assam"],
@@ -155,8 +151,7 @@ const CHAPTERS: Chapter[] = [
     shortLabel: "West",
     index: "04",
     eyebrow: "West & Central · 5 States",
-    titlePre: "Future ",
-    titleEm: "farming.",
+    title: "Future farming.",
     tagline:
       "Modern women's farm school in Goa, 8 major projects in Maharashtra, and solar rural hubs.",
     stateChips: ["Maharashtra", "MP", "Rajasthan", "Gujarat", "Goa"],
@@ -200,7 +195,7 @@ export function IndiaParallaxHero() {
     offset: ["start start", "end end"],
   });
 
-  // Ultra-smooth damped spring for large-scale full-screen scroll transitions
+  // Smooth damped spring for large-scale full-screen scroll transitions
   const p = useSpring(scrollYProgress, {
     stiffness: 54,
     damping: 22,
@@ -208,22 +203,21 @@ export function IndiaParallaxHero() {
     restDelta: 0.0008,
   });
 
-  // Wide overlapping dissolve windows (GPU opacity + transform only)
   const s0Opacity = useTransform(p, [0, 0.16, 0.3], [1, 1, 0]);
-  const s0Scale = useTransform(p, [0, 0.3], [0.98, 1.16]);
-  const s0Y = useTransform(p, [0, 0.3], [0, -14]);
+  const s0Scale = useTransform(p, [0, 0.3], [0.98, 1.15]);
+  const s0Y = useTransform(p, [0, 0.3], [0, -12]);
 
   const s1Opacity = useTransform(p, [0.18, 0.31, 0.44, 0.57], [0, 1, 1, 0]);
-  const s1Scale = useTransform(p, [0.18, 0.57], [0.93, 1.14]);
-  const s1Y = useTransform(p, [0.18, 0.57], [16, -12]);
+  const s1Scale = useTransform(p, [0.18, 0.57], [0.94, 1.14]);
+  const s1Y = useTransform(p, [0.18, 0.57], [14, -10]);
 
   const s2Opacity = useTransform(p, [0.45, 0.58, 0.71, 0.84], [0, 1, 1, 0]);
-  const s2Scale = useTransform(p, [0.45, 0.84], [0.93, 1.14]);
-  const s2Y = useTransform(p, [0.45, 0.84], [16, -12]);
+  const s2Scale = useTransform(p, [0.45, 0.84], [0.94, 1.14]);
+  const s2Y = useTransform(p, [0.45, 0.84], [14, -10]);
 
   const s3Opacity = useTransform(p, [0.72, 0.85, 1], [0, 1, 1]);
-  const s3Scale = useTransform(p, [0.72, 1], [0.93, 1.12]);
-  const s3Y = useTransform(p, [0.72, 1], [16, -8]);
+  const s3Scale = useTransform(p, [0.72, 1], [0.94, 1.12]);
+  const s3Y = useTransform(p, [0.72, 1], [14, -8]);
 
   const progressFill = useTransform(p, [0, 1], [0.25, 1]);
 
@@ -261,10 +255,10 @@ export function IndiaParallaxHero() {
         ref={stageRef}
         data-parallax-hero
         aria-label="Interactive full-screen 3D journey across SDF regions in India"
-        className="relative h-[420vh] w-full bg-[#f3ede2]"
+        className="relative h-[420vh] w-full bg-[#f5f7f6]"
       >
-        <div className="sticky top-0 flex h-[100svh] min-h-[580px] w-full flex-col justify-between overflow-hidden bg-[#f3ede2]">
-          {/* Desktop full-screen right-centered 3D model stage (tightly cropped high-res WebPs fill screen boldly) */}
+        <div className="sticky top-0 flex h-[100svh] min-h-[580px] w-full flex-col justify-center overflow-hidden bg-[#f5f7f6] lg:justify-between">
+          {/* Desktop full-screen right-centered 3D model stage */}
           <div className="pointer-events-none absolute inset-0 hidden items-center justify-end lg:flex">
             {scenes.map(({ ch, opacity, scale, y }) => (
               <motion.div
@@ -286,9 +280,101 @@ export function IndiaParallaxHero() {
             ))}
           </div>
 
-          {/* Row 1: Concise Editorial Copy Block */}
-          <div className="relative z-10 mx-auto w-full max-w-[1360px] flex-none px-5 pt-[76px] sm:px-8 sm:pt-[84px] lg:flex lg:flex-1 lg:items-center lg:px-12 lg:pt-12">
-            <div className="max-w-[400px] text-center lg:text-left mx-auto lg:mx-0">
+          {/* MOBILE COHESIVE LAYOUT (< lg): Visual FIRST -> Tightly paired headline/CTAs -> Minimal switcher pill (one centered balanced unit, zero dead voids!) */}
+          <div className="relative z-10 flex w-full flex-col items-center px-5 pt-16 pb-4 lg:hidden">
+            {/* 1. Prominent Centered 3D Visual */}
+            <div className="relative h-[40svh] min-h-[250px] max-h-[380px] w-full max-w-[460px] overflow-hidden">
+              {scenes.map(({ ch, opacity, scale, y }) => (
+                <motion.div
+                  key={ch.id}
+                  style={{ opacity, scale, y }}
+                  className="pointer-events-none absolute inset-0 flex items-center justify-center will-change-transform"
+                >
+                  <img
+                    src={ch.diorama}
+                    alt={ch.dioramaAlt}
+                    width={ch.width}
+                    height={ch.height}
+                    loading="eager"
+                    decoding="async"
+                    className="diorama-blend max-h-full w-full select-none object-contain object-center"
+                    draggable={false}
+                  />
+                </motion.div>
+              ))}
+            </div>
+
+            {/* 2. Tightly Paired Editorial Copy directly beneath visual */}
+            <div className="mt-4 w-full max-w-[360px] text-center">
+              <AnimatePresence mode="wait" initial={false}>
+                <motion.div
+                  key={current.id}
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -6 }}
+                  transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                >
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-accent">
+                    {current.index} · {current.eyebrow}
+                  </p>
+                  <h1 className="mt-1.5 font-serif text-[30px] font-medium leading-[1.08] tracking-[-0.02em] text-ink sm:text-[36px]">
+                    {current.title}
+                  </h1>
+                  <p className="mt-2 text-[13.5px] leading-[1.52] text-ink-secondary">
+                    {current.tagline}
+                  </p>
+                  <div className="mt-4 flex items-center justify-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={() => setDrawerItem(current.drawer)}
+                      className="inline-flex h-10 items-center gap-1.5 rounded-full bg-accent px-5 text-[13px] font-semibold text-white shadow-[0_6px_18px_rgba(15,95,122,0.18)] active:scale-[0.98]"
+                    >
+                      <span>Explore {current.label}</span>
+                      <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
+                    </button>
+                    <Link
+                      href="/donate"
+                      className="inline-flex h-10 items-center gap-1.5 rounded-full border border-hairline-strong bg-white px-4 text-[13px] font-medium text-ink active:scale-[0.98]"
+                    >
+                      <HeartHandshake className="h-4 w-4 text-accent" strokeWidth={1.65} />
+                      <span>Donate</span>
+                    </Link>
+                  </div>
+                </motion.div>
+              </AnimatePresence>
+            </div>
+
+            {/* 3. Compact Chapter Pill directly tucked beneath CTAs */}
+            <div className="mt-5 flex flex-col gap-1.5 rounded-full border border-hairline bg-white p-1 shadow-[0_6px_20px_rgba(18,28,33,0.06)]">
+              <div className="flex items-center gap-1">
+                {CHAPTERS.map((ch, idx) => {
+                  const active = idx === chapterIdx;
+                  return (
+                    <button
+                      key={ch.id}
+                      type="button"
+                      onClick={() => jumpToChapter(idx)}
+                      className={`shrink-0 rounded-full px-3 py-1.5 text-[11.5px] font-semibold transition-colors ${
+                        active ? "bg-accent text-white" : "text-ink-secondary"
+                      }`}
+                    >
+                      {ch.shortLabel}
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="mx-2.5 h-[2px] overflow-hidden rounded-full bg-ink/8">
+                <motion.div
+                  style={{ scaleX: progressFill }}
+                  className="h-full w-full origin-left bg-accent"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* DESKTOP EDITORIAL COPY (lg+) */}
+          <div className="relative z-10 mx-auto hidden w-full max-w-[1360px] flex-1 items-center px-12 pt-12 lg:flex">
+            <div className="max-w-[420px]">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.div
                   key={current.id}
@@ -297,36 +383,34 @@ export function IndiaParallaxHero() {
                   exit={{ opacity: 0, y: -8 }}
                   transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.13em] text-earth sm:text-[11.5px]">
+                  <p className="text-[11.5px] font-semibold uppercase tracking-[0.12em] text-accent">
                     {current.index} · {current.eyebrow}
                   </p>
 
-                  <h1 className="mt-1.5 font-serif text-[32px] font-medium leading-[1.04] tracking-[-0.025em] text-ink sm:text-[46px] lg:mt-2.5 lg:text-[58px]">
-                    <span>{current.titlePre}</span>
-                    <em className="font-normal italic text-accent">{current.titleEm}</em>
+                  <h1 className="mt-2.5 font-serif text-[56px] font-medium leading-[1.05] tracking-[-0.025em] text-ink">
+                    {current.title}
                   </h1>
 
-                  <p className="mt-2 mx-auto max-w-[360px] text-[13.5px] leading-[1.52] text-ink-secondary sm:text-[15px] lg:mx-0 lg:mt-3 lg:text-[15.5px]">
+                  <p className="mt-3.5 max-w-[380px] text-[15.5px] leading-[1.6] text-ink-secondary">
                     {current.tagline}
                   </p>
 
-                  {/* State chips on tablet/desktop only so mobile gives maximum space to the giant centered 3D map */}
-                  <div className="mt-3 hidden flex-wrap justify-center gap-1.5 sm:flex lg:justify-start">
+                  <div className="mt-4 flex flex-wrap gap-1.5">
                     {current.stateChips.map((st) => (
                       <span
                         key={st}
-                        className="rounded-full border border-hairline bg-white/75 px-2.5 py-0.5 text-[11px] font-medium text-ink-secondary"
+                        className="rounded-md border border-hairline bg-white px-2.5 py-0.5 text-[11.5px] font-medium text-ink-secondary"
                       >
                         {st}
                       </span>
                     ))}
                   </div>
 
-                  <div className="mt-3.5 flex flex-wrap items-center justify-center gap-2.5 lg:mt-5 lg:justify-start">
+                  <div className="mt-6 flex flex-wrap items-center gap-3">
                     <button
                       type="button"
                       onClick={() => setDrawerItem(current.drawer)}
-                      className="inline-flex h-10 items-center gap-2 rounded-full bg-accent px-5 text-[13px] font-semibold text-[#faf7f2] shadow-[0_8px_22px_rgba(35,83,58,0.2)] transition-colors hover:bg-accent-hover active:scale-[0.98] sm:h-11 sm:text-[13.5px]"
+                      className="inline-flex h-11 items-center gap-2 rounded-full bg-accent px-6 text-[13.5px] font-semibold text-white shadow-[0_8px_22px_rgba(15,95,122,0.18)] transition-colors hover:bg-accent-hover active:scale-[0.98]"
                     >
                       <span>Explore {current.label}</span>
                       <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
@@ -334,9 +418,9 @@ export function IndiaParallaxHero() {
 
                     <Link
                       href="/donate"
-                      className="inline-flex h-10 items-center gap-2 rounded-full border border-hairline-strong bg-white/80 px-4.5 text-[13px] font-medium text-ink backdrop-blur-sm transition-colors hover:bg-white sm:h-11 sm:text-[13.5px]"
+                      className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline-strong bg-white px-5 text-[13.5px] font-medium text-ink transition-colors hover:bg-raised"
                     >
-                      <HeartHandshake className="h-4 w-4 text-earth" strokeWidth={1.65} />
+                      <HeartHandshake className="h-4 w-4 text-accent" strokeWidth={1.65} />
                       <span>Donate</span>
                     </Link>
                   </div>
@@ -345,32 +429,10 @@ export function IndiaParallaxHero() {
             </div>
           </div>
 
-          {/* Row 2 (Mobile & Tablet ONLY): Massive, crisp, dead-center 3D diorama viewport */}
-          <div className="relative flex min-h-0 w-full flex-1 items-center justify-center overflow-hidden px-1 py-2 lg:hidden">
-            {scenes.map(({ ch, opacity, scale, y }) => (
-              <motion.div
-                key={ch.id}
-                style={{ opacity, scale, y }}
-                className="pointer-events-none absolute inset-0 flex items-center justify-center px-2 will-change-transform"
-              >
-                <img
-                  src={ch.diorama}
-                  alt={ch.dioramaAlt}
-                  width={ch.width}
-                  height={ch.height}
-                  loading="eager"
-                  decoding="async"
-                  className="diorama-blend max-h-[96%] w-[98%] max-w-[520px] select-none object-contain object-center"
-                  draggable={false}
-                />
-              </motion.div>
-            ))}
-          </div>
-
-          {/* Row 3: Minimal Floating Chapter Pill */}
-          <div className="relative z-20 mx-auto flex w-full max-w-[1360px] flex-none items-end justify-between gap-4 px-3 pb-4 pt-1 sm:px-8 sm:pb-6 lg:px-12">
-            <div className="mx-auto flex max-w-full flex-col gap-1.5 rounded-full border border-hairline bg-white/82 p-1.5 shadow-[0_10px_30px_rgba(30,33,28,0.08)] backdrop-blur-md lg:mx-0">
-              <div className="no-scrollbar flex items-center gap-1 overflow-x-auto">
+          {/* DESKTOP BOTTOM CONTROLS (lg+) */}
+          <div className="relative z-20 mx-auto hidden w-full max-w-[1360px] flex-none items-end justify-between gap-4 px-12 pb-6 lg:flex">
+            <div className="flex flex-col gap-1.5 rounded-full border border-hairline bg-white/92 p-1.5 shadow-[0_8px_24px_rgba(18,28,33,0.06)] backdrop-blur-md">
+              <div className="flex items-center gap-1">
                 {CHAPTERS.map((ch, idx) => {
                   const active = idx === chapterIdx;
                   return (
@@ -378,16 +440,13 @@ export function IndiaParallaxHero() {
                       key={ch.id}
                       type="button"
                       onClick={() => jumpToChapter(idx)}
-                      className={`shrink-0 rounded-full px-3 py-1.5 text-[11.5px] font-semibold transition-all duration-200 sm:px-3.5 sm:text-[12px] ${
+                      className={`shrink-0 rounded-full px-3.5 py-1.5 text-[12px] font-semibold transition-all duration-200 ${
                         active
-                          ? "bg-accent text-[#faf7f2] shadow-sm"
+                          ? "bg-accent text-white shadow-sm"
                           : "text-ink-secondary hover:bg-raised hover:text-ink"
                       }`}
                     >
-                      <span className="hidden sm:inline">
-                        {ch.index} {ch.label}
-                      </span>
-                      <span className="sm:hidden">{ch.shortLabel}</span>
+                      {ch.index} {ch.label}
                     </button>
                   );
                 })}
@@ -395,12 +454,12 @@ export function IndiaParallaxHero() {
               <div className="mx-2.5 h-[2px] overflow-hidden rounded-full bg-ink/8">
                 <motion.div
                   style={{ scaleX: progressFill }}
-                  className="h-full w-full origin-left bg-earth"
+                  className="h-full w-full origin-left bg-accent"
                 />
               </div>
             </div>
 
-            <div className="hidden items-center gap-3 lg:flex">
+            <div className="flex items-center gap-3">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.button
                   key={current.id}
@@ -410,7 +469,7 @@ export function IndiaParallaxHero() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -6 }}
                   transition={{ duration: 0.24 }}
-                  className="flex items-center gap-3 rounded-2xl border border-hairline bg-white/88 p-2 pr-4 text-left shadow-[0_10px_28px_rgba(30,33,28,0.09)] backdrop-blur-md transition-colors hover:bg-white"
+                  className="flex items-center gap-3 rounded-2xl border border-hairline bg-white p-2 pr-4 text-left shadow-[0_8px_24px_rgba(18,28,33,0.06)] transition-colors hover:bg-raised"
                 >
                   <img
                     src={current.thumb}
@@ -422,7 +481,7 @@ export function IndiaParallaxHero() {
                     className="h-12 w-16 shrink-0 rounded-xl object-cover object-top"
                   />
                   <div className="min-w-0">
-                    <p className="text-[11px] font-semibold text-earth">
+                    <p className="text-[11px] font-semibold text-accent">
                       {current.statValue}
                     </p>
                     <p className="text-[12.5px] font-semibold text-ink">
