@@ -542,33 +542,33 @@ export function StateImpactExplorer() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -6 }}
                 transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-                className="flex flex-1 flex-col justify-between rounded-3xl border border-hairline bg-accent-dark p-6 text-[#faf7f2] shadow-[0_16px_42px_rgba(29,43,34,0.16)] sm:p-8"
+                className="flex flex-1 flex-col justify-between rounded-3xl border border-earth/25 bg-card p-6 text-ink shadow-[0_14px_38px_rgba(30,33,28,0.07)] sm:p-8"
               >
                 <div>
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
-                      <p className="inline-flex items-center gap-1.5 text-[11.5px] font-semibold uppercase tracking-[0.12em] text-[#e0b280]">
+                      <p className="inline-flex items-center gap-1.5 text-[11.5px] font-semibold uppercase tracking-[0.12em] text-earth">
                         <MapPin className="h-3.5 w-3.5" strokeWidth={1.75} />
                         <span>{current.regionLabel}</span>
                       </p>
-                      <h3 className="mt-1 font-serif text-[30px] font-medium leading-tight sm:text-[34px]">
+                      <h3 className="mt-1 font-serif text-[30px] font-medium leading-tight text-ink sm:text-[34px]">
                         {current.name}
                       </h3>
                     </div>
 
                     {current.livesImpacted && (
-                      <div className="rounded-2xl border border-white/15 bg-white/10 px-4 py-2 text-right">
-                        <p className="font-serif text-[26px] font-medium leading-none text-[#e0b280] tabular-nums">
+                      <div className="rounded-2xl border border-earth/25 bg-earth-tint px-4 py-2 text-right">
+                        <p className="font-serif text-[26px] font-medium leading-none text-earth tabular-nums">
                           {current.livesImpacted}
                         </p>
-                        <p className="mt-1 text-[10.5px] uppercase tracking-[0.06em] text-white/75">
+                        <p className="mt-1 text-[10.5px] font-medium uppercase tracking-[0.06em] text-ink-secondary">
                           Lives Impacted
                         </p>
                       </div>
                     )}
                   </div>
 
-                  <p className="mt-3 text-[14.5px] leading-[1.6] text-white/84">
+                  <p className="mt-3 text-[14.5px] leading-[1.6] text-ink-secondary">
                     {current.highlight}
                   </p>
 
@@ -582,13 +582,13 @@ export function StateImpactExplorer() {
                     ].map(({ icon: Icon, val, label }) => (
                       <div
                         key={label}
-                        className="rounded-2xl border border-white/12 bg-white/7 px-3.5 py-3"
+                        className="rounded-2xl border border-hairline bg-[#f6f1e8] px-3.5 py-3"
                       >
-                        <div className="flex items-center gap-1.5 text-[#e0b280]">
+                        <div className="flex items-center gap-1.5 text-accent">
                           <Icon className="h-3.5 w-3.5" strokeWidth={1.75} />
-                          <span className="text-[11px] font-medium text-white/75">{label}</span>
+                          <span className="text-[11px] font-medium text-ink-secondary">{label}</span>
                         </div>
-                        <p className="mt-1 font-serif text-[24px] font-medium leading-none text-white tabular-nums">
+                        <p className="mt-1 font-serif text-[24px] font-medium leading-none text-ink tabular-nums">
                           {val}
                         </p>
                       </div>
@@ -596,10 +596,10 @@ export function StateImpactExplorer() {
                   </div>
                 </div>
 
-                <div className="mt-6 border-t border-white/14 pt-4">
+                <div className="mt-6 border-t border-hairline pt-4">
                   <Link
                     href={current.href}
-                    className="inline-flex items-center gap-2 text-[13.5px] font-semibold text-[#e0b280] hover:underline"
+                    className="inline-flex items-center gap-2 text-[13.5px] font-semibold text-accent transition-colors hover:text-accent-hover"
                   >
                     <span>{current.hrefLabel}</span>
                     <ArrowRight className="h-4 w-4" strokeWidth={1.75} />

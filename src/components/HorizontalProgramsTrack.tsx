@@ -60,7 +60,7 @@ export function HorizontalProgramsTrack({ programs }: { programs: ProgramArea[] 
         aria-label="Signature Programmes gallery"
         className="relative hidden bg-page lg:block lg:h-[260vh]"
       >
-        <div className="sticky top-[71px] flex h-[calc(100svh-71px)] flex-col justify-center overflow-hidden">
+        <div className="sticky top-[68px] flex h-[calc(100svh-68px)] flex-col justify-center overflow-hidden">
           <div className="mx-auto mb-8 flex w-full max-w-[1280px] items-end justify-between px-8">
             <div>
               <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-accent">

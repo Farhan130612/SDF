@@ -2,6 +2,17 @@ import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { getSiteData } from "@/lib/content";
 
+const FOOTER_NAV = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Programmes", href: "/programs" },
+  { label: "News", href: "/news" },
+  { label: "Resources", href: "/resources" },
+  { label: "Partner With Us", href: "/partner-with-us" },
+  { label: "Contact", href: "/contact" },
+  { label: "Donate", href: "/donate" },
+];
+
 export function Footer() {
   const site = getSiteData();
   const publicPhone = site.organisation.phones.find((p) => p.showPublicly);
@@ -9,9 +20,9 @@ export function Footer() {
   return (
     <footer className="bg-accent-dark text-white">
       <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-        {/* Clean minimal footer: Quick Links and Our Programs columns removed per user request */}
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:items-start">
-          <div className="md:col-span-6 space-y-5">
+          {/* Brand Column */}
+          <div className="md:col-span-5 space-y-5">
             <Link
               href="/"
               className="inline-block rounded-2xl bg-card px-4 py-2.5 shadow-[0_6px_20px_rgba(0,0,0,0.16)]"
@@ -35,8 +46,30 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="md:col-span-6 md:justify-self-end space-y-4">
-            <h2 className="text-[14px] font-semibold text-white">Contact</h2>
+          {/* Site Navigation moved cleanly from top bar into the Footer */}
+          <nav aria-label="Footer navigation" className="md:col-span-3 space-y-4">
+            <h2 className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#e0b280]">
+              Navigation
+            </h2>
+            <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 text-[14px] text-white/85 md:grid-cols-1">
+              {FOOTER_NAV.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="transition-colors duration-150 hover:text-[#e0b280]"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          {/* Contact Column */}
+          <div className="md:col-span-4 space-y-4">
+            <h2 className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#e0b280]">
+              Contact
+            </h2>
             <ul className="space-y-3 text-[14px] text-white/85">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#e0b280]" strokeWidth={1.6} />
@@ -47,7 +80,7 @@ export function Footer() {
                   <Phone className="h-4 w-4 shrink-0 text-[#e0b280]" strokeWidth={1.6} />
                   <a
                     href={`tel:${publicPhone.number.replace(/\s+/g, "")}`}
-                    className="tabular-nums hover:text-white transition-colors duration-150"
+                    className="tabular-nums transition-colors duration-150 hover:text-white"
                   >
                     {publicPhone.number}
                   </a>
@@ -58,7 +91,7 @@ export function Footer() {
                   <Mail className="h-4 w-4 shrink-0 text-[#e0b280]" strokeWidth={1.6} />
                   <a
                     href={`mailto:${item.address}`}
-                    className="truncate hover:text-white transition-colors duration-150"
+                    className="truncate transition-colors duration-150 hover:text-white"
                   >
                     {item.address}
                   </a>
@@ -98,10 +131,10 @@ export function Footer() {
             © {new Date().getFullYear()} {site.organisation.fullName}. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
-            <Link href="/privacy" className="hover:text-white transition-colors duration-150">
+            <Link href="/privacy" className="transition-colors duration-150 hover:text-white">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="hover:text-white transition-colors duration-150">
+            <Link href="/terms" className="transition-colors duration-150 hover:text-white">
               Terms of Use
             </Link>
           </div>

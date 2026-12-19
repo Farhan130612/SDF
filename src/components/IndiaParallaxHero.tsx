@@ -24,6 +24,8 @@ type Chapter = {
   stateChips: string[];
   diorama: string;
   dioramaAlt: string;
+  width: number;
+  height: number;
   thumb: string;
   thumbAlt: string;
   statValue: string;
@@ -41,11 +43,13 @@ const CHAPTERS: Chapter[] = [
     titlePre: "Shaping ",
     titleEm: "better futures.",
     tagline:
-      "Community-led agriculture, clean water, solar energy, education, healthcare and women's livelihoods across India.",
+      "Community-led agriculture, clean water, solar energy, education, healthcare and livelihoods across India.",
     stateChips: ["North", "East & NE", "West & Central"],
     diorama: "/images/dioramas/india-sdf-living.webp",
     dioramaAlt:
       "3D isometric map of India representing Sustainable Development Foundation with farms, tractor, spray drone, school, stepwell pond, solar panels, fish cages and health clinic",
+    width: 1680,
+    height: 1302,
     thumb: "/images/sdf/climate-event-session.webp",
     thumbAlt: "Farmers at SDF Integrated Climate Adaptation workshop",
     statValue: "15+ States",
@@ -77,11 +81,13 @@ const CHAPTERS: Chapter[] = [
     titlePre: "Skills, farms & ",
     titleEm: "resilience.",
     tagline:
-      "Farmer mechanisation, youth skilling, nutrition kitchens and solar-powered hill villages across Northern India.",
+      "Farmer mechanisation, youth skilling, nutrition kitchens and solar hill villages across Northern India.",
     stateChips: ["J&K", "HP", "Punjab", "Uttarakhand", "Haryana", "Delhi", "UP"],
     diorama: "/images/dioramas/north-india.webp",
     dioramaAlt:
       "3D miniature diorama of golden mustard and wheat fields, tractor, agricultural spray drone and village training courtyard across Northern India",
+    width: 1680,
+    height: 970,
     thumb: "/images/sdf/women-tractor-training.webp",
     thumbAlt: "Rural women attending tractor driving and farm mechanisation training",
     statValue: "400k+ Lives",
@@ -108,17 +114,19 @@ const CHAPTERS: Chapter[] = [
   {
     id: "east",
     label: "East & NE",
-    shortLabel: "East & NE",
+    shortLabel: "East",
     index: "03",
     eyebrow: "East & Northeast · 5 States",
     titlePre: "Livelihoods & ",
     titleEm: "healthcare.",
     tagline:
-      "Hirakud cage fisheries, 907 ASHA e-scooters, rural enterprise clusters and community institutions.",
+      "Hirakud cage fisheries, 907 ASHA e-scooters, craft clusters and rural institutions.",
     stateChips: ["Odisha", "Bihar", "Jharkhand", "West Bengal", "Assam"],
     diorama: "/images/dioramas/odisha.webp",
     dioramaAlt:
       "3D miniature diorama of Hirakud floating fish cages, rural clinic with teal electric scooter, and terracotta craft courtyard in Eastern India",
+    width: 1680,
+    height: 1258,
     thumb: "/images/sdf/hirakud-fish-farming.webp",
     thumbAlt: "Circular cage fish farming rings in Hirakud, Odisha",
     statValue: "10 Districts",
@@ -150,11 +158,13 @@ const CHAPTERS: Chapter[] = [
     titlePre: "Future ",
     titleEm: "farming.",
     tagline:
-      "Modern women's farm school in Goa, 8 major projects in Maharashtra, and clean-energy rural hubs across MP, Gujarat & Rajasthan.",
+      "Modern women's farm school in Goa, 8 major projects in Maharashtra, and solar rural hubs.",
     stateChips: ["Maharashtra", "MP", "Rajasthan", "Gujarat", "Goa"],
     diorama: "/images/dioramas/goa-uttarakhand.webp",
     dioramaAlt:
       "3D miniature diorama of a glass polyhouse, drip-irrigated millet terraces, solar panel arrays and rural cottages",
+    width: 1680,
+    height: 1048,
     thumb: "/images/sdf/millets-climate-crops.webp",
     thumbAlt: "Golden climate-smart millet crops in morning light",
     statValue: "600 / yr",
@@ -190,29 +200,29 @@ export function IndiaParallaxHero() {
     offset: ["start start", "end end"],
   });
 
-  // Silky damped spring so scroll transitions glide smoothly on mouse wheel & touch
+  // Ultra-smooth damped spring for large-scale full-screen scroll transitions
   const p = useSpring(scrollYProgress, {
-    stiffness: 62,
-    damping: 24,
-    mass: 0.4,
+    stiffness: 54,
+    damping: 22,
+    mass: 0.45,
     restDelta: 0.0008,
   });
 
-  // Wide overlapping dissolve windows (GPU opacity + transform only) for seamless cinematic flow
-  const s0Opacity = useTransform(p, [0, 0.16, 0.29], [1, 1, 0]);
-  const s0Scale = useTransform(p, [0, 0.29], [1.0, 1.2]);
-  const s0Y = useTransform(p, [0, 0.29], [0, -14]);
+  // Wide overlapping dissolve windows (GPU opacity + transform only)
+  const s0Opacity = useTransform(p, [0, 0.16, 0.3], [1, 1, 0]);
+  const s0Scale = useTransform(p, [0, 0.3], [0.98, 1.16]);
+  const s0Y = useTransform(p, [0, 0.3], [0, -14]);
 
-  const s1Opacity = useTransform(p, [0.18, 0.3, 0.44, 0.56], [0, 1, 1, 0]);
-  const s1Scale = useTransform(p, [0.18, 0.56], [0.94, 1.16]);
-  const s1Y = useTransform(p, [0.18, 0.56], [16, -12]);
+  const s1Opacity = useTransform(p, [0.18, 0.31, 0.44, 0.57], [0, 1, 1, 0]);
+  const s1Scale = useTransform(p, [0.18, 0.57], [0.93, 1.14]);
+  const s1Y = useTransform(p, [0.18, 0.57], [16, -12]);
 
-  const s2Opacity = useTransform(p, [0.45, 0.57, 0.71, 0.83], [0, 1, 1, 0]);
-  const s2Scale = useTransform(p, [0.45, 0.83], [0.94, 1.16]);
-  const s2Y = useTransform(p, [0.45, 0.83], [16, -12]);
+  const s2Opacity = useTransform(p, [0.45, 0.58, 0.71, 0.84], [0, 1, 1, 0]);
+  const s2Scale = useTransform(p, [0.45, 0.84], [0.93, 1.14]);
+  const s2Y = useTransform(p, [0.45, 0.84], [16, -12]);
 
-  const s3Opacity = useTransform(p, [0.72, 0.84, 1], [0, 1, 1]);
-  const s3Scale = useTransform(p, [0.72, 1], [0.94, 1.14]);
+  const s3Opacity = useTransform(p, [0.72, 0.85, 1], [0, 1, 1]);
+  const s3Scale = useTransform(p, [0.72, 1], [0.93, 1.12]);
   const s3Y = useTransform(p, [0.72, 1], [16, -8]);
 
   const progressFill = useTransform(p, [0, 1], [0.25, 1]);
@@ -238,51 +248,47 @@ export function IndiaParallaxHero() {
 
   const current = CHAPTERS[chapterIdx];
 
+  const scenes = [
+    { ch: CHAPTERS[0], opacity: s0Opacity, scale: s0Scale, y: s0Y },
+    { ch: CHAPTERS[1], opacity: s1Opacity, scale: s1Scale, y: s1Y },
+    { ch: CHAPTERS[2], opacity: s2Opacity, scale: s2Scale, y: s2Y },
+    { ch: CHAPTERS[3], opacity: s3Opacity, scale: s3Scale, y: s3Y },
+  ];
+
   return (
     <>
       <section
         ref={stageRef}
         data-parallax-hero
-        aria-label="Interactive 3D journey across SDF regions in India"
+        aria-label="Interactive full-screen 3D journey across SDF regions in India"
         className="relative h-[420vh] w-full bg-[#f3ede2]"
       >
-        {/*
-          Mobile (< lg): Clean 3-row flex column (headline | diorama | pill) so elements NEVER overlap.
-          Desktop (lg+): Full-bleed edge-to-edge editorial composition with diorama sweeping across the right stage.
-        */}
         <div className="sticky top-0 flex h-[100svh] min-h-[580px] w-full flex-col justify-between overflow-hidden bg-[#f3ede2]">
-          {/* Desktop background diorama stage (hidden on mobile where diorama gets its own dedicated non-overlapping row) */}
-          <div className="pointer-events-none absolute inset-0 hidden items-center justify-center lg:flex">
-            {[
-              { ch: CHAPTERS[0], opacity: s0Opacity, scale: s0Scale, y: s0Y, x: "11%", w: "w-[88%] max-w-[1200px]" },
-              { ch: CHAPTERS[1], opacity: s1Opacity, scale: s1Scale, y: s1Y, x: "14%", w: "w-[82%] max-w-[1140px]" },
-              { ch: CHAPTERS[2], opacity: s2Opacity, scale: s2Scale, y: s2Y, x: "3%", w: "w-[92%] max-w-[1260px]" },
-              { ch: CHAPTERS[3], opacity: s3Opacity, scale: s3Scale, y: s3Y, x: "14%", w: "w-[82%] max-w-[1140px]" },
-            ].map(({ ch, opacity, scale, y, x, w }) => (
+          {/* Desktop full-screen right-centered 3D model stage (tightly cropped high-res WebPs fill screen boldly) */}
+          <div className="pointer-events-none absolute inset-0 hidden items-center justify-end lg:flex">
+            {scenes.map(({ ch, opacity, scale, y }) => (
               <motion.div
                 key={ch.id}
-                style={{ opacity, scale, y, x }}
-                className="absolute inset-0 flex items-center justify-center px-6 will-change-transform"
+                style={{ opacity, scale, y }}
+                className="absolute inset-0 flex items-center justify-end pr-[3vw] will-change-transform"
               >
-                <div className={`relative aspect-[16/9] ${w}`}>
-                  <img
-                    src={ch.diorama}
-                    alt={ch.dioramaAlt}
-                    width={1344}
-                    height={756}
-                    loading="eager"
-                    decoding="async"
-                    className="diorama-blend h-full w-full select-none object-contain"
-                    draggable={false}
-                  />
-                </div>
+                <img
+                  src={ch.diorama}
+                  alt={ch.dioramaAlt}
+                  width={ch.width}
+                  height={ch.height}
+                  loading="eager"
+                  decoding="async"
+                  className="diorama-blend max-h-[86svh] w-[60vw] max-w-[900px] select-none object-contain"
+                  draggable={false}
+                />
               </motion.div>
             ))}
           </div>
 
-          {/* Row 1: Editorial Copy Block (never overlaps diorama on mobile OR desktop) */}
-          <div className="relative z-10 mx-auto w-full max-w-[1360px] flex-none px-5 pt-[76px] sm:px-8 sm:pt-[86px] lg:flex lg:flex-1 lg:items-center lg:px-12 lg:pt-12">
-            <div className="max-w-[440px]">
+          {/* Row 1: Concise Editorial Copy Block */}
+          <div className="relative z-10 mx-auto w-full max-w-[1360px] flex-none px-5 pt-[76px] sm:px-8 sm:pt-[84px] lg:flex lg:flex-1 lg:items-center lg:px-12 lg:pt-12">
+            <div className="max-w-[400px] text-center lg:text-left mx-auto lg:mx-0">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.div
                   key={current.id}
@@ -295,17 +301,17 @@ export function IndiaParallaxHero() {
                     {current.index} · {current.eyebrow}
                   </p>
 
-                  <h1 className="mt-2 font-serif text-[32px] font-medium leading-[1.04] tracking-[-0.025em] text-ink sm:text-[46px] lg:mt-2.5 lg:text-[58px]">
+                  <h1 className="mt-1.5 font-serif text-[32px] font-medium leading-[1.04] tracking-[-0.025em] text-ink sm:text-[46px] lg:mt-2.5 lg:text-[58px]">
                     <span>{current.titlePre}</span>
                     <em className="font-normal italic text-accent">{current.titleEm}</em>
                   </h1>
 
-                  <p className="mt-2.5 max-w-[380px] text-[13.5px] leading-[1.55] text-ink-secondary sm:text-[15px] lg:mt-3 lg:text-[15.5px]">
+                  <p className="mt-2 mx-auto max-w-[360px] text-[13.5px] leading-[1.52] text-ink-secondary sm:text-[15px] lg:mx-0 lg:mt-3 lg:text-[15.5px]">
                     {current.tagline}
                   </p>
 
-                  {/* Regional State Chips */}
-                  <div className="mt-3 flex flex-wrap gap-1.5">
+                  {/* State chips on tablet/desktop only so mobile gives maximum space to the giant centered 3D map */}
+                  <div className="mt-3 hidden flex-wrap justify-center gap-1.5 sm:flex lg:justify-start">
                     {current.stateChips.map((st) => (
                       <span
                         key={st}
@@ -316,7 +322,7 @@ export function IndiaParallaxHero() {
                     ))}
                   </div>
 
-                  <div className="mt-4 flex flex-wrap items-center gap-2.5 lg:mt-5">
+                  <div className="mt-3.5 flex flex-wrap items-center justify-center gap-2.5 lg:mt-5 lg:justify-start">
                     <button
                       type="button"
                       onClick={() => setDrawerItem(current.drawer)}
@@ -339,14 +345,9 @@ export function IndiaParallaxHero() {
             </div>
           </div>
 
-          {/* Row 2 (Mobile & Tablet ONLY): Dedicated non-overlapping 3D diorama viewport */}
-          <div className="relative flex min-h-0 w-full flex-1 items-center justify-center overflow-hidden px-2 lg:hidden">
-            {[
-              { ch: CHAPTERS[0], opacity: s0Opacity, scale: s0Scale, y: s0Y },
-              { ch: CHAPTERS[1], opacity: s1Opacity, scale: s1Scale, y: s1Y },
-              { ch: CHAPTERS[2], opacity: s2Opacity, scale: s2Scale, y: s2Y },
-              { ch: CHAPTERS[3], opacity: s3Opacity, scale: s3Scale, y: s3Y },
-            ].map(({ ch, opacity, scale, y }) => (
+          {/* Row 2 (Mobile & Tablet ONLY): Massive, crisp, dead-center 3D diorama viewport */}
+          <div className="relative flex min-h-0 w-full flex-1 items-center justify-center overflow-hidden px-1 py-2 lg:hidden">
+            {scenes.map(({ ch, opacity, scale, y }) => (
               <motion.div
                 key={ch.id}
                 style={{ opacity, scale, y }}
@@ -355,21 +356,21 @@ export function IndiaParallaxHero() {
                 <img
                   src={ch.diorama}
                   alt={ch.dioramaAlt}
-                  width={1344}
-                  height={756}
+                  width={ch.width}
+                  height={ch.height}
                   loading="eager"
                   decoding="async"
-                  className="diorama-blend max-h-full w-full max-w-[540px] select-none object-contain"
+                  className="diorama-blend max-h-[96%] w-[98%] max-w-[520px] select-none object-contain object-center"
                   draggable={false}
                 />
               </motion.div>
             ))}
           </div>
 
-          {/* Row 3: Floating Borderless Controls at Bottom */}
+          {/* Row 3: Minimal Floating Chapter Pill */}
           <div className="relative z-20 mx-auto flex w-full max-w-[1360px] flex-none items-end justify-between gap-4 px-3 pb-4 pt-1 sm:px-8 sm:pb-6 lg:px-12">
             <div className="mx-auto flex max-w-full flex-col gap-1.5 rounded-full border border-hairline bg-white/82 p-1.5 shadow-[0_10px_30px_rgba(30,33,28,0.08)] backdrop-blur-md lg:mx-0">
-              <div className="no-scrollbar flex items-center gap-0.5 overflow-x-auto sm:gap-1">
+              <div className="no-scrollbar flex items-center gap-1 overflow-x-auto">
                 {CHAPTERS.map((ch, idx) => {
                   const active = idx === chapterIdx;
                   return (
@@ -377,7 +378,7 @@ export function IndiaParallaxHero() {
                       key={ch.id}
                       type="button"
                       onClick={() => jumpToChapter(idx)}
-                      className={`shrink-0 rounded-full px-2.5 py-1.5 text-[11px] font-semibold transition-all duration-200 sm:px-3.5 sm:text-[12px] ${
+                      className={`shrink-0 rounded-full px-3 py-1.5 text-[11.5px] font-semibold transition-all duration-200 sm:px-3.5 sm:text-[12px] ${
                         active
                           ? "bg-accent text-[#faf7f2] shadow-sm"
                           : "text-ink-secondary hover:bg-raised hover:text-ink"
@@ -399,7 +400,6 @@ export function IndiaParallaxHero() {
               </div>
             </div>
 
-            {/* Subtle Desktop Field Photo Preview Chip */}
             <div className="hidden items-center gap-3 lg:flex">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.button
