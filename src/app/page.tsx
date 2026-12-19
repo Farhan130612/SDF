@@ -7,6 +7,7 @@ import { IndiaParallaxHero } from "@/components/IndiaParallaxHero";
 import { FadeIn } from "@/components/MotionPrimitives";
 import { PartnersMarquee } from "@/components/PartnersMarquee";
 import { ScrollStatement } from "@/components/ScrollStatement";
+import { StateImpactExplorer } from "@/components/StateImpactExplorer";
 import { VillageEcosystem } from "@/components/VillageEcosystem";
 import { getProgramsData, getSiteData } from "@/lib/content";
 
@@ -33,19 +34,22 @@ export default function HomePage() {
 
   return (
     <>
-      {/* 1. Full-Screen 3D Blender Diorama Scroll Zoom Journey (India -> Odisha -> North India -> Goa & UK) */}
+      {/* 1. Full-Screen Living SDF India & Regional 3D Zoom Hero (zero mobile overlap) */}
       <IndiaParallaxHero />
 
       {/* 2. Progressive Word-by-Word Scroll Statement */}
       <ScrollStatement />
 
-      {/* 3. Interactive Circular 3D Village Ecosystem Diorama (replaces stacked layers & grid lines) */}
+      {/* 3. Interactive State-by-State Impact Map (All 17 active states across North, East/NE, West/Central) */}
+      <StateImpactExplorer />
+
+      {/* 4. Interactive Circular 3D Village Ecosystem Diorama */}
       <VillageEcosystem />
 
-      {/* 4. Scroll-Linked Horizontal Programmes Gallery (swipe carousel on mobile) */}
+      {/* 5. Scroll-Linked Horizontal Programmes Gallery (swipe carousel on mobile) */}
       <HorizontalProgramsTrack programs={programs} />
 
-      {/* 5. Compact Before / After Field Transformation Showcase */}
+      {/* 6. Compact Before / After Field Transformation Showcase */}
       <section className="border-t border-hairline bg-raised py-16 lg:py-24">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <FadeIn>
@@ -54,7 +58,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Partner Voices & Dual-Row Partners Marquee */}
+      {/* 7. Partner Voices & Dual-Row Official Logos Marquee (26 sponsors) */}
       <section className="border-t border-hairline bg-card py-16 lg:py-20">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <FadeIn>
@@ -95,7 +99,7 @@ export default function HomePage() {
           </FadeIn>
 
           <FadeIn>
-            <div className="mb-7 mt-16 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div className="mb-8 mt-16 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <div className="max-w-2xl">
                 <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-earth">
                   Institutional Collaboration
@@ -118,7 +122,7 @@ export default function HomePage() {
         <PartnersMarquee />
       </section>
 
-      {/* 7. Spacious Closing CTA */}
+      {/* 8. Spacious Closing CTA */}
       <CTABand
         title="Collaborate on measurable grassroots impact"
         description={`Connect with ${site.organisation.fullName} for CSR programme partnerships or direct community support across India.`}
