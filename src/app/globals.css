@@ -1,25 +1,25 @@
 @import "tailwindcss";
 
 @theme {
-  --color-page: #f7f8f6;
+  --color-page: #faf7f2;
   --color-card: #ffffff;
-  --color-raised: #eef1ec;
-  --color-ink: #111815;
-  --color-ink-secondary: #47524c;
-  --color-ink-muted: #647069;
-  --color-accent: #1d5d42;
-  --color-accent-hover: #154632;
-  --color-accent-light: #2b7a58;
-  --color-accent-dark: #102f24;
-  --color-accent-tint: rgba(29, 93, 66, 0.09);
-  --color-water: #0e7490;
-  --color-water-tint: rgba(14, 116, 144, 0.1);
-  --color-earth: #b4691e;
-  --color-earth-tint: rgba(180, 105, 30, 0.1);
-  --color-hairline: rgba(17, 24, 21, 0.09);
-  --color-hairline-strong: rgba(17, 24, 21, 0.16);
-  --color-positive: #16a34a;
-  --color-negative: #dc2626;
+  --color-raised: #f1ece2;
+  --color-ink: #1e211c;
+  --color-ink-secondary: #4e534a;
+  --color-ink-muted: #6e7268;
+  --color-accent: #23533a;
+  --color-accent-hover: #1b412d;
+  --color-accent-light: #357050;
+  --color-accent-dark: #1d2b22;
+  --color-accent-tint: rgba(35, 83, 58, 0.08);
+  --color-water: #1e6f7a;
+  --color-water-tint: rgba(30, 111, 122, 0.09);
+  --color-earth: #c26d2d;
+  --color-earth-tint: rgba(194, 109, 45, 0.1);
+  --color-hairline: rgba(30, 33, 28, 0.09);
+  --color-hairline-strong: rgba(30, 33, 28, 0.17);
+  --color-positive: #2d7a46;
+  --color-negative: #c43c2f;
 
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
@@ -27,8 +27,8 @@
 
 @layer base {
   html {
-    background-color: #f7f8f6;
-    color: #111815;
+    background-color: #faf7f2;
+    color: #1e211c;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
     overflow-x: clip;
@@ -38,8 +38,8 @@
   }
 
   body {
-    background-color: #f7f8f6;
-    color: #111815;
+    background-color: #faf7f2;
+    color: #1e211c;
     min-height: 100vh;
     overflow-x: clip;
   }
@@ -53,12 +53,12 @@
   }
 
   ::selection {
-    background-color: rgba(29, 93, 66, 0.18);
-    color: #111815;
+    background-color: rgba(194, 109, 45, 0.2);
+    color: #1e211c;
   }
 
   :focus-visible {
-    outline: 2px solid #1d5d42;
+    outline: 2px solid #23533a;
     outline-offset: 2px;
   }
 }
@@ -80,13 +80,21 @@
   display: none;
 }
 
+/* Soft edge feather so flat-field normalized 3D dioramas float seamlessly on #f3ede2 canvas */
+.diorama-blend {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%), linear-gradient(to bottom, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%), linear-gradient(to bottom, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  mask-composite: intersect;
+}
+
 /* Frosted translucent glass card over hero visual */
 .hero-glass-card {
-  background-color: rgba(12, 34, 27, 0.56);
-  -webkit-backdrop-filter: blur(18px) saturate(140%);
-  backdrop-filter: blur(18px) saturate(140%);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 24px 60px rgba(4, 16, 12, 0.32);
+  background-color: rgba(29, 43, 34, 0.68);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  backdrop-filter: blur(18px) saturate(135%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 24px 60px rgba(20, 24, 18, 0.25);
 }
 
 @keyframes subtleZoom {

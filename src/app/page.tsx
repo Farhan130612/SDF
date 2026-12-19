@@ -3,11 +3,11 @@ import { ArrowRight } from "lucide-react";
 import { BeforeAfterCarousel } from "@/components/BeforeAfterCarousel";
 import { CTABand } from "@/components/CTABand";
 import { HorizontalProgramsTrack } from "@/components/HorizontalProgramsTrack";
-import { ImpactMonument } from "@/components/ImpactMonument";
 import { IndiaParallaxHero } from "@/components/IndiaParallaxHero";
 import { FadeIn } from "@/components/MotionPrimitives";
 import { PartnersMarquee } from "@/components/PartnersMarquee";
 import { ScrollStatement } from "@/components/ScrollStatement";
+import { VillageEcosystem } from "@/components/VillageEcosystem";
 import { getProgramsData, getSiteData } from "@/lib/content";
 
 const PARTNER_VOICES = [
@@ -33,20 +33,20 @@ export default function HomePage() {
 
   return (
     <>
-      {/* 1. 3D Parallax Scroll-Driven India Map Flyover (minimal upfront, click to inspect) */}
+      {/* 1. Full-Screen 3D Blender Diorama Scroll Zoom Journey (India -> Odisha -> North India -> Goa & UK) */}
       <IndiaParallaxHero />
 
       {/* 2. Progressive Word-by-Word Scroll Statement */}
       <ScrollStatement />
 
-      {/* 3. Dark Architectural Impact Monument (4 giant figures + 8-layer isometric pillar) */}
-      <ImpactMonument />
+      {/* 3. Interactive Circular 3D Village Ecosystem Diorama (replaces stacked layers & grid lines) */}
+      <VillageEcosystem />
 
       {/* 4. Scroll-Linked Horizontal Programmes Gallery (swipe carousel on mobile) */}
       <HorizontalProgramsTrack programs={programs} />
 
       {/* 5. Compact Before / After Field Transformation Showcase */}
-      <section className="border-t border-hairline bg-[#f4f1ea] py-16 lg:py-24">
+      <section className="border-t border-hairline bg-raised py-16 lg:py-24">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <BeforeAfterCarousel />
@@ -59,7 +59,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <div className="text-center">
-              <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-accent">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-earth">
                 Partner Voices
               </p>
               <h2 className="mt-1.5 font-serif text-[28px] font-medium text-ink sm:text-[36px]">
@@ -77,7 +77,7 @@ export default function HomePage() {
                     &ldquo;{voice.quote}&rdquo;
                   </blockquote>
                   <figcaption className="mt-6 flex items-center gap-3.5 border-t border-hairline pt-4">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent text-[13px] font-semibold text-white">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent text-[13px] font-semibold text-[#faf7f2]">
                       {voice.initials}
                     </div>
                     <div>
@@ -97,7 +97,7 @@ export default function HomePage() {
           <FadeIn>
             <div className="mb-7 mt-16 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <div className="max-w-2xl">
-                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-accent">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-earth">
                   Institutional Collaboration
                 </p>
                 <h2 className="mt-1 font-serif text-[28px] font-medium text-ink sm:text-[34px]">

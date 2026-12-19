@@ -103,7 +103,7 @@ export function IndiaPresenceMap({
                   onClick={() => setActiveId(reg.id)}
                   className={`shrink-0 rounded-full px-3.5 py-1.5 text-[12.5px] font-medium transition-colors duration-150 ${
                     active
-                      ? "bg-[#7fd6c2] text-[#0c241b]"
+                      ? "bg-[#e0b280] text-[#1d2b22]"
                       : "bg-white/10 text-white/85 hover:bg-white/20"
                   }`}
                 >
@@ -136,9 +136,9 @@ export function IndiaPresenceMap({
                     }}
                     fill={
                       isActive
-                        ? "#7fd6c2"
+                        ? "#e0b280"
                         : isOperational
-                        ? "#3b8a6b"
+                        ? "#4c7a5f"
                         : "rgba(255,255,255,0.12)"
                     }
                     stroke={isActive ? "#ffffff" : "rgba(255,255,255,0.34)"}
@@ -146,7 +146,7 @@ export function IndiaPresenceMap({
                     strokeLinejoin="round"
                     className={
                       isOperational
-                        ? "cursor-pointer transition-[fill,stroke] duration-200 hover:fill-[#5eb694]"
+                        ? "cursor-pointer transition-[fill,stroke] duration-200 hover:fill-[#d6a26d]"
                         : "transition-[fill] duration-200"
                     }
                   >
@@ -171,15 +171,15 @@ export function IndiaPresenceMap({
                         cx={pos.x}
                         cy={pos.y}
                         r={16}
-                        fill="rgba(127,214,194,0.32)"
+                        fill="rgba(224,178,128,0.32)"
                       />
                     )}
                     <circle
                       cx={pos.x}
                       cy={pos.y}
                       r={active ? 7 : 5}
-                      fill={active ? "#ffffff" : "#9de6cc"}
-                      stroke="#0e2a20"
+                      fill={active ? "#ffffff" : "#e8c499"}
+                      stroke="#1d2b22"
                       strokeWidth="2.2"
                     />
                   </g>
@@ -198,7 +198,7 @@ export function IndiaPresenceMap({
               className="mt-2 rounded-2xl border border-white/15 bg-white/8 p-4 backdrop-blur-sm"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <p className="text-[12.5px] font-semibold text-[#7fd6c2]">
+                <p className="text-[12.5px] font-semibold text-[#e0b280]">
                   {activeRegion.region} · {activeRegion.focus}
                 </p>
                 <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-[12px] font-semibold text-white tabular-nums">
@@ -210,7 +210,7 @@ export function IndiaPresenceMap({
               </p>
               <Link
                 href={`/programs/${activeRegion.programSlug}`}
-                className="mt-2.5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#9de6cc] hover:underline"
+                className="mt-2.5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#e8c499] hover:underline"
               >
                 <span>{activeRegion.programLabel}</span>
                 <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} />

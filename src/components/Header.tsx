@@ -61,16 +61,18 @@ export function Header() {
     };
   }, []);
 
+  const isHome = pathname === "/";
+
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
     return pathname === href || pathname.startsWith(`${href}/`);
   };
 
   const navLinkClass = (active: boolean) =>
-    `inline-flex items-center gap-1 rounded-lg px-2 xl:px-2.5 h-9 text-[13.5px] font-medium whitespace-nowrap transition-colors duration-150 ease-unslop ${
+    `inline-flex items-center gap-1 rounded-full px-2.5 xl:px-3 h-9 text-[13.5px] font-medium whitespace-nowrap transition-colors duration-150 ease-unslop ${
       active
         ? "bg-accent-tint text-accent"
-        : "text-ink-secondary hover:text-ink hover:bg-raised"
+        : "text-ink-secondary hover:text-ink hover:bg-raised/80"
     }`;
 
   return (
@@ -82,10 +84,14 @@ export function Header() {
         Skip to main content
       </a>
 
-      {/* Pure solid white header — logo melts seamlessly with zero white patch seam */}
+      {/* Seamless header: floats transparently over the full-screen 3D hero on home, turns warm frosted ivory on scroll or inner pages */}
       <header
-        className={`sticky top-0 z-40 border-b border-hairline bg-white transition-shadow duration-200 ease-unslop ${
-          scrolled ? "shadow-[0_4px_20px_rgba(17,24,21,0.07)]" : ""
+        className={`${
+          isHome ? "fixed top-0 left-0 right-0" : "sticky top-0"
+        } z-40 transition-all duration-300 ease-unslop ${
+          isHome && !scrolled
+            ? "border-b border-transparent bg-transparent"
+            : "border-b border-hairline bg-[#faf7f2]/92 backdrop-blur-md shadow-[0_4px_20px_rgba(30,33,28,0.06)]"
         }`}
       >
         <div className="mx-auto flex h-[70px] max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">

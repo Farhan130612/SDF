@@ -9,7 +9,7 @@ export function Footer() {
   return (
     <footer className="bg-accent-dark text-white">
       <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-        {/* Clean minimal footer — Quick Links and Our Programs columns removed per user request */}
+        {/* Clean minimal footer: Quick Links and Our Programs columns removed per user request */}
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:items-start">
           <div className="md:col-span-6 space-y-5">
             <Link
@@ -39,12 +39,12 @@ export function Footer() {
             <h2 className="text-[14px] font-semibold text-white">Contact</h2>
             <ul className="space-y-3 text-[14px] text-white/85">
               <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#7fd6c2]" strokeWidth={1.6} />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#e0b280]" strokeWidth={1.6} />
                 <span>{site.organisation.headquarters}</span>
               </li>
               {publicPhone && (
                 <li className="flex items-center gap-2.5">
-                  <Phone className="h-4 w-4 shrink-0 text-[#7fd6c2]" strokeWidth={1.6} />
+                  <Phone className="h-4 w-4 shrink-0 text-[#e0b280]" strokeWidth={1.6} />
                   <a
                     href={`tel:${publicPhone.number.replace(/\s+/g, "")}`}
                     className="tabular-nums hover:text-white transition-colors duration-150"
@@ -55,7 +55,7 @@ export function Footer() {
               )}
               {site.organisation.emails.map((item) => (
                 <li key={item.address} className="flex items-center gap-2.5">
-                  <Mail className="h-4 w-4 shrink-0 text-[#7fd6c2]" strokeWidth={1.6} />
+                  <Mail className="h-4 w-4 shrink-0 text-[#e0b280]" strokeWidth={1.6} />
                   <a
                     href={`mailto:${item.address}`}
                     className="truncate hover:text-white transition-colors duration-150"

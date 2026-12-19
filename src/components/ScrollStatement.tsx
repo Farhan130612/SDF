@@ -35,11 +35,11 @@ export function ScrollStatement() {
   return (
     <section
       ref={ref}
-      className="bg-[#f4f1ea] px-4 py-20 sm:px-6 sm:py-28 lg:px-8"
+      className="bg-page px-4 py-20 sm:px-6 sm:py-28 lg:px-8"
     >
       <div className="mx-auto max-w-4xl">
-        <p className="mb-4 text-[12px] font-semibold uppercase tracking-[0.12em] text-accent">
-          The Mission
+        <p className="mb-4 text-[12px] font-semibold uppercase tracking-[0.14em] text-earth">
+          Our Purpose
         </p>
         <p className="font-serif text-[30px] font-medium leading-[1.22] tracking-[-0.015em] text-ink sm:text-[42px] lg:text-[48px]">
           {words.map((w, i) => {

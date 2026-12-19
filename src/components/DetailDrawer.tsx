@@ -61,7 +61,7 @@ export function DetailDrawer({
           aria-modal="true"
           aria-label={item.title}
           onClick={onClose}
-          className="fixed inset-0 z-50 flex justify-end bg-[#081510]/65 backdrop-blur-[3px]"
+          className="fixed inset-0 z-50 flex justify-end bg-[#151c17]/60 backdrop-blur-[3px]"
         >
           <motion.aside
             initial={{ x: "100%" }}
@@ -69,11 +69,11 @@ export function DetailDrawer({
             exit={{ x: "100%" }}
             transition={{ duration: 0.36, ease: [0.16, 1, 0.3, 1] }}
             onClick={(e) => e.stopPropagation()}
-            className="flex h-[100dvh] w-full max-w-lg flex-col justify-between overflow-y-auto border-l border-white/15 bg-accent-dark p-6 text-white shadow-[-24px_0_64px_rgba(0,0,0,0.4)] sm:p-8"
+            className="flex h-[100dvh] w-full max-w-lg flex-col justify-between overflow-y-auto border-l border-white/12 bg-accent-dark p-6 text-[#f8f4ed] shadow-[-24px_0_64px_rgba(0,0,0,0.35)] sm:p-8"
           >
             <div>
-              <div className="flex items-center justify-between gap-4 border-b border-white/15 pb-4">
-                <span className="text-[12px] font-semibold tracking-[0.04em] text-[#7fd6c2] uppercase">
+              <div className="flex items-center justify-between gap-4 border-b border-white/12 pb-4">
+                <span className="text-[12px] font-semibold tracking-[0.06em] text-[#e0b280] uppercase">
                   {item.eyebrow}
                 </span>
                 <button
@@ -98,23 +98,23 @@ export function DetailDrawer({
 
               <div className="mt-6">
                 {item.location && (
-                  <p className="mb-2 inline-flex items-center gap-1.5 text-[12.5px] font-medium text-[#7fd6c2]">
+                  <p className="mb-2 inline-flex items-center gap-1.5 text-[12.5px] font-medium text-[#e0b280]">
                     <MapPin className="h-3.5 w-3.5" strokeWidth={1.75} />
                     <span>{item.location}</span>
                   </p>
                 )}
 
-                <h2 className="font-serif text-[30px] font-medium leading-[1.12] text-white sm:text-[34px]">
+                <h2 className="font-serif text-[30px] font-medium leading-[1.12] text-[#faf7f2] sm:text-[34px]">
                   {item.title}
                 </h2>
 
                 {item.statValue && (
                   <div className="mt-4 inline-flex items-baseline gap-2.5 rounded-xl border border-white/15 bg-white/8 px-4 py-2.5">
-                    <span className="font-serif text-[26px] font-medium leading-none text-[#7fd6c2] tabular-nums">
+                    <span className="font-serif text-[26px] font-medium leading-none text-[#e0b280] tabular-nums">
                       {item.statValue}
                     </span>
                     {item.statLabel && (
-                      <span className="text-[12.5px] text-white/75">
+                      <span className="text-[12.5px] text-white/78">
                         {item.statLabel}
                       </span>
                     )}
@@ -132,7 +132,7 @@ export function DetailDrawer({
                         key={h}
                         className="flex items-start gap-2.5 text-[14px] text-white/82"
                       >
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#7fd6c2]" />
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#e0b280]" />
                         <span>{h}</span>
                       </li>
                     ))}
@@ -141,11 +141,11 @@ export function DetailDrawer({
               </div>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-3 border-t border-white/15 pt-5">
+            <div className="mt-8 flex flex-wrap gap-3 border-t border-white/12 pt-5">
               <Link
                 href={item.primaryHref}
                 onClick={onClose}
-                className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-full bg-[#7fd6c2] px-5 text-[14px] font-semibold text-[#0c241b] transition-colors hover:bg-[#9de6d4]"
+                className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-full bg-[#e0b280] px-5 text-[14px] font-semibold text-[#1d2b22] transition-colors hover:bg-[#ebc498]"
               >
                 <span>{item.primaryLabel}</span>
                 <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
@@ -155,7 +155,7 @@ export function DetailDrawer({
                 onClick={onClose}
                 className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 text-[14px] font-medium text-white hover:bg-white/20"
               >
-                <HeartHandshake className="h-4 w-4 text-[#7fd6c2]" strokeWidth={1.75} />
+                <HeartHandshake className="h-4 w-4 text-[#e0b280]" strokeWidth={1.75} />
                 <span>Support</span>
               </Link>
             </div>
