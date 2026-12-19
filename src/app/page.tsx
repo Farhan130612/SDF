@@ -1,18 +1,14 @@
 import Link from "next/link";
-import { ArrowRight, Sprout } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { BeforeAfterCarousel } from "@/components/BeforeAfterCarousel";
 import { CTABand } from "@/components/CTABand";
-import { HeroSection } from "@/components/HeroSection";
-import { IndiaPresenceMap } from "@/components/IndiaPresenceMap";
+import { HorizontalProgramsTrack } from "@/components/HorizontalProgramsTrack";
+import { ImpactMonument } from "@/components/ImpactMonument";
+import { IndiaParallaxHero } from "@/components/IndiaParallaxHero";
 import { FadeIn } from "@/components/MotionPrimitives";
 import { PartnersMarquee } from "@/components/PartnersMarquee";
-import { ProgramsCarousel } from "@/components/ProgramsCarousel";
-import {
-  getImpactData,
-  getNewsGalleryData,
-  getProgramsData,
-  getSiteData,
-} from "@/lib/content";
+import { ScrollStatement } from "@/components/ScrollStatement";
+import { getProgramsData, getSiteData } from "@/lib/content";
 
 const PARTNER_VOICES = [
   {
@@ -34,71 +30,23 @@ const PARTNER_VOICES = [
 export default function HomePage() {
   const site = getSiteData();
   const { programs } = getProgramsData();
-  const { impactSnapshot, fieldRegions } = getImpactData();
-  const { news } = getNewsGalleryData();
 
   return (
     <>
-      {/* 1. Dynamic Hero (no star icon, real enhanced SDF photos, frosted glass updates card, floating thumbs) */}
-      <HeroSection latestUpdates={news.slice(0, 2)} />
+      {/* 1. 3D Parallax Scroll-Driven India Map Flyover (minimal upfront, click to inspect) */}
+      <IndiaParallaxHero />
 
-      {/* 2. Concise "Why SDF?" Overview + Real Event Showcase */}
-      <section className="mx-auto max-w-[1280px] px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
-        <FadeIn>
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-6">
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-accent-tint text-accent">
-                <Sprout className="h-5 w-5" strokeWidth={1.75} />
-              </div>
+      {/* 2. Progressive Word-by-Word Scroll Statement */}
+      <ScrollStatement />
 
-              <h2 className="mt-4 font-serif text-[32px] font-medium leading-[1.14] tracking-[-0.015em] text-ink sm:text-[40px]">
-                Why Sustainable Development Foundation?
-              </h2>
+      {/* 3. Dark Architectural Impact Monument (4 giant figures + 8-layer isometric pillar) */}
+      <ImpactMonument />
 
-              <p className="mt-4 text-[16px] leading-[1.7] text-ink-secondary">
-                Established in 2014 by dedicated social workers, SDF is an autonomous, registered not-for-profit tackling root causes of poverty through village institutions, women&apos;s leadership and institutional partnerships across India.
-              </p>
+      {/* 4. Scroll-Linked Horizontal Programmes Gallery (swipe carousel on mobile) */}
+      <HorizontalProgramsTrack programs={programs} />
 
-              <div className="mt-7 flex flex-wrap items-center gap-3">
-                <Link
-                  href="/about"
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-accent px-6 text-[14px] font-semibold text-white transition-colors duration-150 hover:bg-accent-hover active:scale-[0.98]"
-                >
-                  <span>View More</span>
-                  <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
-                </Link>
-                <Link
-                  href="/about/approach"
-                  className="inline-flex h-11 items-center rounded-full border border-hairline-strong bg-card px-5 text-[14px] font-medium text-ink transition-colors hover:bg-raised"
-                >
-                  Our Approach
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-6">
-              <div className="overflow-hidden rounded-3xl border border-hairline bg-card p-2.5 shadow-[0_14px_38px_rgba(17,24,21,0.08)]">
-                <img
-                  src="/images/sdf/climate-event-session.webp"
-                  alt="Farmers attending SDF Integrated Climate Adaptation Program workshop"
-                  width={1280}
-                  height={960}
-                  loading="eager"
-                  decoding="async"
-                  className="aspect-[16/10] w-full rounded-2xl object-cover"
-                />
-                <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 px-3 py-2 text-[13px] text-ink-secondary">
-                  <span>Integrated Climate Adaptation Program, SDF Field Training</span>
-                  <span className="font-semibold text-accent">Est. 2014</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </FadeIn>
-      </section>
-
-      {/* 3. Interactive Before / After Transformation Carousel */}
-      <section className="border-t border-hairline bg-raised/50 py-14 lg:py-20">
+      {/* 5. Compact Before / After Field Transformation Showcase */}
+      <section className="border-t border-hairline bg-[#f4f1ea] py-16 lg:py-24">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <BeforeAfterCarousel />
@@ -106,41 +54,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Our Programs Carousel */}
-      <section className="border-t border-hairline bg-card py-14 lg:py-20">
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-          <FadeIn>
-            <ProgramsCarousel programs={programs} />
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* 5. Accurate Interactive India Presence Map + Impact Snapshot */}
-      <section className="border-t border-hairline bg-page py-14 lg:py-20">
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-          <FadeIn>
-            <IndiaPresenceMap
-              regions={fieldRegions}
-              metrics={impactSnapshot.metrics}
-            />
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* 6. Partner & Community Voices */}
-      <section className="border-t border-hairline bg-card py-14 lg:py-16">
+      {/* 6. Partner Voices & Dual-Row Partners Marquee */}
+      <section className="border-t border-hairline bg-card py-16 lg:py-20">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <div className="text-center">
-              <p className="text-[13px] font-semibold text-accent">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-accent">
                 Partner Voices
               </p>
-              <h2 className="mt-1 font-serif text-[28px] font-medium text-ink sm:text-[34px]">
+              <h2 className="mt-1.5 font-serif text-[28px] font-medium text-ink sm:text-[36px]">
                 Reflections from institutional collaborators
               </h2>
             </div>
 
-            <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
               {PARTNER_VOICES.map((voice) => (
                 <figure
                   key={voice.name}
@@ -166,25 +93,20 @@ export default function HomePage() {
               ))}
             </div>
           </FadeIn>
-        </div>
-      </section>
 
-      {/* 7. Smooth Dual-Row Partners & Supporters Marquee */}
-      <section className="border-t border-hairline bg-page py-14 lg:py-20">
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div className="mb-7 mt-16 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <div className="max-w-2xl">
-                <p className="text-[13px] font-semibold text-accent">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-accent">
                   Institutional Collaboration
                 </p>
-                <h2 className="mt-1 font-serif text-[30px] font-medium text-ink sm:text-[38px]">
+                <h2 className="mt-1 font-serif text-[28px] font-medium text-ink sm:text-[34px]">
                   Our Partners &amp; Supporters
                 </h2>
               </div>
               <Link
                 href="/about/partners"
-                className="inline-flex h-10 shrink-0 items-center gap-2 self-start rounded-full border border-hairline-strong bg-card px-5 text-[14px] font-medium text-ink hover:bg-raised sm:self-auto"
+                className="inline-flex h-10 shrink-0 items-center gap-2 self-start rounded-full border border-hairline-strong bg-page px-5 text-[14px] font-medium text-ink hover:bg-raised sm:self-auto"
               >
                 <span>All Partners</span>
                 <ArrowRight className="h-4 w-4 text-accent" strokeWidth={1.5} />
@@ -196,14 +118,14 @@ export default function HomePage() {
         <PartnersMarquee />
       </section>
 
-      {/* 8. Closing Collaboration Band */}
+      {/* 7. Spacious Closing CTA */}
       <CTABand
         title="Collaborate on measurable grassroots impact"
-        description={`Connect with ${site.organisation.fullName} for CSR programme partnerships, field reports or volunteering across India.`}
+        description={`Connect with ${site.organisation.fullName} for CSR programme partnerships or direct community support across India.`}
         primaryLabel="Partner With Us"
         primaryHref="/partner-with-us"
-        secondaryLabel="Get Involved"
-        secondaryHref="/get-involved"
+        secondaryLabel="Donate Now"
+        secondaryHref="/donate"
       />
     </>
   );

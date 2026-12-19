@@ -9,6 +9,12 @@ export function FloatingScrollTop() {
 
   useEffect(() => {
     function onScroll() {
+      const hero = document.querySelector<HTMLElement>("[data-parallax-hero]");
+      if (hero) {
+        const threshold = hero.offsetTop + hero.offsetHeight - window.innerHeight + 80;
+        setVisible(window.scrollY > threshold);
+        return;
+      }
       setVisible(window.scrollY > 420);
     }
     onScroll();

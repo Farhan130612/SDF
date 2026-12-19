@@ -31,6 +31,7 @@
     color: #111815;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     -webkit-text-size-adjust: 100%;
@@ -40,7 +41,7 @@
     background-color: #f7f8f6;
     color: #111815;
     min-height: 100vh;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   button,
