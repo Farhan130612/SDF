@@ -82,11 +82,18 @@ export function SiteSearch({
         keywords: "partner csr corporate foundation government grant proposal",
       },
       {
-        title: "Get involved: Donate, Volunteer & Careers",
-        subtitle: "Support SDF, volunteer in the field, or send a CV",
+        title: "Donate to SDF Trust",
+        subtitle: "Enter amount, donor details and proceed to payment screen",
+        category: "Page",
+        href: "/donate",
+        keywords: "donate payment gateway upi card 80g receipt contribute support amount",
+      },
+      {
+        title: "Get involved: Volunteer & Careers",
+        subtitle: "Volunteer in the field, or send a CV to hr@sdftrust.org",
         category: "Page",
         href: "/get-involved",
-        keywords: "donate support volunteer careers jobs hr cv contribute",
+        keywords: "volunteer careers jobs hr cv join",
       },
       {
         title: "Resources and publications",

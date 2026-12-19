@@ -7,7 +7,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, ChevronDown, HeartHandshake, Menu } from "lucide-react";
 import { MobileMenu } from "./MobileMenu";
 import { SiteSearch } from "./SiteSearch";
-import { SupportModal } from "./SupportModal";
 import { getProgramsData, getSiteData } from "@/lib/content";
 
 export function Header() {
@@ -17,7 +16,6 @@ export function Header() {
 
   const [openMenu, setOpenMenu] = useState<"about" | "programs" | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [supportOpen, setSupportOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   const aboutRef = useRef<HTMLDivElement>(null);
@@ -84,15 +82,16 @@ export function Header() {
         Skip to main content
       </a>
 
+      {/* Pure solid white header — logo melts seamlessly with zero white patch seam */}
       <header
-        className={`sticky top-0 z-40 border-b border-hairline bg-card/95 backdrop-blur-md transition-shadow duration-200 ease-unslop ${
-          scrolled ? "shadow-[0_6px_24px_rgba(26,25,22,0.06)]" : ""
+        className={`sticky top-0 z-40 border-b border-hairline bg-white transition-shadow duration-200 ease-unslop ${
+          scrolled ? "shadow-[0_4px_20px_rgba(17,24,21,0.07)]" : ""
         }`}
       >
-        <div className="mx-auto flex h-[68px] max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-[70px] max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
-            className="flex shrink-0 items-center rounded-lg py-1 pr-2 focus-visible:outline-2"
+            className="flex shrink-0 items-center py-1 focus-visible:outline-2"
             aria-label="Sustainable Development Foundation Home"
           >
             <img
@@ -100,7 +99,7 @@ export function Header() {
               alt={site.organisation.fullName}
               width={916}
               height={288}
-              className="h-10 w-auto object-contain sm:h-11"
+              className="h-10 w-auto object-contain mix-blend-multiply sm:h-11"
             />
           </Link>
 
@@ -153,8 +152,7 @@ export function Header() {
                     transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
                     className="absolute left-0 top-full pt-2"
                   >
-                    <div className="w-64 rounded-xl border border-hairline bg-card p-1.5 shadow-[0_16px_36px_rgba(26,25,22,0.1)]">
-                      {/* Note: Our Team (/about/team) stays hidden until client supplies confirmed bios & photos */}
+                    <div className="w-64 rounded-xl border border-hairline bg-white p-1.5 shadow-[0_16px_36px_rgba(17,24,21,0.1)]">
                       <Link
                         href="/about"
                         className={`flex flex-col rounded-lg px-3 py-2.5 transition-colors duration-150 ${
@@ -257,7 +255,7 @@ export function Header() {
                     transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
                     className="absolute -left-20 top-full pt-2"
                   >
-                    <div className="w-[660px] rounded-2xl border border-hairline bg-card p-3.5 shadow-[0_16px_36px_rgba(26,25,22,0.1)]">
+                    <div className="w-[660px] rounded-2xl border border-hairline bg-white p-3.5 shadow-[0_16px_36px_rgba(17,24,21,0.1)]">
                       <div className="mb-2.5 flex items-center justify-between border-b border-hairline px-2 pb-2.5">
                         <span className="text-[13px] font-medium text-ink-secondary">
                           Eight integrated programme areas
@@ -327,30 +325,28 @@ export function Header() {
               <SiteSearch />
             </div>
 
-            <button
-              type="button"
-              onClick={() => setSupportOpen(true)}
-              className="hidden h-9 shrink-0 items-center gap-2 rounded-lg bg-accent px-4 text-[13.5px] font-medium text-card transition-colors duration-150 ease-unslop hover:bg-accent-hover active:scale-[0.98] lg:inline-flex"
+            <Link
+              href="/donate"
+              className="hidden h-9 shrink-0 items-center gap-2 rounded-full bg-accent px-4 text-[13.5px] font-semibold text-white transition-colors duration-150 ease-unslop hover:bg-accent-hover active:scale-[0.98] lg:inline-flex"
             >
-              <HeartHandshake className="h-4 w-4" strokeWidth={1.5} />
+              <HeartHandshake className="h-4 w-4" strokeWidth={1.6} />
               <span>Donate</span>
-            </button>
+            </Link>
 
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
               aria-expanded={mobileOpen}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-hairline bg-card text-ink transition-colors duration-150 hover:bg-raised lg:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-hairline bg-white text-ink transition-colors duration-150 hover:bg-raised lg:hidden"
             >
-              <Menu className="h-5 w-5" strokeWidth={1.5} />
+              <Menu className="h-5 w-5" strokeWidth={1.6} />
             </button>
           </div>
         </div>
       </header>
 
       <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
-      <SupportModal open={supportOpen} onClose={() => setSupportOpen(false)} />
     </>
   );
 }

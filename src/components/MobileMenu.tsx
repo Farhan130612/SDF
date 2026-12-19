@@ -78,7 +78,7 @@ export function MobileMenu({
         ref={panelRef}
         className="fixed inset-y-0 right-0 flex h-[100dvh] w-full max-w-sm flex-col border-l border-hairline bg-card shadow-[0_12px_36px_rgba(26,25,22,0.16)]"
       >
-        <div className="flex h-16 shrink-0 items-center justify-between border-b border-hairline px-4">
+        <div className="flex h-[70px] shrink-0 items-center justify-between border-b border-hairline bg-white px-4">
           <Link
             href="/"
             onClick={onClose}
@@ -90,7 +90,7 @@ export function MobileMenu({
               alt={site.organisation.fullName}
               width={916}
               height={288}
-              className="h-10 w-auto object-contain"
+              className="h-10 w-auto object-contain mix-blend-multiply"
             />
           </Link>
           <button
@@ -258,7 +258,7 @@ export function MobileMenu({
 
         <div className="shrink-0 space-y-3 border-t border-hairline bg-page p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
           <Link
-            href="/get-involved"
+            href="/donate"
             onClick={onClose}
             className="flex min-h-[44px] w-full items-center justify-center rounded-xl bg-accent px-4 text-[15px] font-medium text-card transition-colors duration-150 hover:bg-accent-hover"
           >

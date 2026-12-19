@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Briefcase, HeartHandshake, Mail, Users } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Briefcase, HeartHandshake, Mail, Users } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
 import { FadeIn } from "@/components/MotionPrimitives";
 import { PageHeader } from "@/components/PageHeader";
@@ -40,16 +41,24 @@ export default function GetInvolvedPage() {
                   Support SDF programmes
                 </h2>
                 <p className="mt-2.5 text-[15px] leading-[1.68] text-ink-secondary">
-                  Whether you are an individual donor, a foundation or an organisation, we invite you to learn about our programmes and explore how you can contribute to stronger, self-reliant communities. Write to us via this form or email{" "}
+                  Whether you are an individual donor, a foundation or an organisation, support SDF programmes in health, education, agriculture, livelihoods and clean water across India.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-3">
+                  <Link
+                    href="/donate"
+                    className="inline-flex h-11 items-center gap-2 rounded-full bg-accent px-6 text-[14px] font-semibold text-white transition-colors hover:bg-accent-hover"
+                  >
+                    <span>Go to Donate Page</span>
+                    <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
+                  </Link>
                   <a
                     href="mailto:chairman@sdftrust.org"
-                    className="font-medium text-accent underline underline-offset-2"
+                    className="inline-flex h-11 items-center rounded-full border border-hairline-strong bg-page px-5 text-[14px] font-medium text-ink hover:bg-raised"
                   >
-                    chairman@sdftrust.org
-                  </a>{" "}
-                  for contribution details.
-                </p>
-                {/* TODO: CLIENT TO SUPPLY donation bank account, UPI QR/ID, 80G & 12A status and numbers before adding online payment links */}
+                    Email Office
+                  </a>
+                </div>
+                {/* TODO: CLIENT TO SUPPLY donation bank account, UPI QR/ID, 80G & 12A status and numbers before enabling live payment processing */}
               </div>
 
               <div id="volunteer" className="rounded-2xl border border-hairline bg-card p-6 sm:p-8">

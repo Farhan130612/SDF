@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/programs",
     "/partner-with-us",
     "/get-involved",
+    "/donate",
     "/contact",
     "/privacy",
     "/terms",
