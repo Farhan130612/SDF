@@ -3,22 +3,22 @@
 @theme {
   --color-page: #ffffff;
   --color-card: #ffffff;
-  --color-raised: #f5f7f6;
-  --color-ink: #141917;
-  --color-ink-secondary: #4b5551;
-  --color-ink-muted: #6b7571;
-  --color-accent: #0f5f7a;
-  --color-accent-hover: #0b4a60;
-  --color-accent-light: #1e7e9d;
-  --color-accent-dark: #121c21;
-  --color-accent-tint: rgba(15, 95, 122, 0.08);
-  --color-water: #0f5f7a;
-  --color-water-tint: rgba(15, 95, 122, 0.08);
-  --color-earth: #2f6b58;
-  --color-earth-tint: rgba(47, 107, 88, 0.08);
-  --color-hairline: rgba(20, 25, 23, 0.09);
-  --color-hairline-strong: rgba(20, 25, 23, 0.16);
-  --color-positive: #1d7a47;
+  --color-raised: #f4f7f2;
+  --color-ink: #171e15;
+  --color-ink-secondary: #485245;
+  --color-ink-muted: #667063;
+  --color-accent: #3f7a19;
+  --color-accent-hover: #316013;
+  --color-accent-light: #5c992c;
+  --color-accent-dark: #142617;
+  --color-accent-tint: rgba(63, 122, 25, 0.09);
+  --color-water: #0384b0;
+  --color-water-tint: rgba(3, 132, 176, 0.09);
+  --color-earth: #577809;
+  --color-earth-tint: rgba(87, 120, 9, 0.09);
+  --color-hairline: rgba(23, 30, 21, 0.09);
+  --color-hairline-strong: rgba(23, 30, 21, 0.16);
+  --color-positive: #2d7d20;
   --color-negative: #c43c2f;
 
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -28,7 +28,7 @@
 @layer base {
   html {
     background-color: #ffffff;
-    color: #141917;
+    color: #171e15;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
     overflow-x: clip;
@@ -39,7 +39,7 @@
 
   body {
     background-color: #ffffff;
-    color: #141917;
+    color: #171e15;
     min-height: 100vh;
     overflow-x: clip;
   }
@@ -53,12 +53,12 @@
   }
 
   ::selection {
-    background-color: rgba(15, 95, 122, 0.16);
-    color: #141917;
+    background-color: rgba(3, 132, 176, 0.18);
+    color: #171e15;
   }
 
   :focus-visible {
-    outline: 2px solid #0f5f7a;
+    outline: 2px solid #0384b0;
     outline-offset: 2px;
   }
 }

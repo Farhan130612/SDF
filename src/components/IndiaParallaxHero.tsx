@@ -327,7 +327,7 @@ export function IndiaParallaxHero() {
                     <button
                       type="button"
                       onClick={() => setDrawerItem(current.drawer)}
-                      className="inline-flex h-10 items-center gap-1.5 rounded-full bg-accent px-5 text-[13px] font-semibold text-white shadow-[0_6px_18px_rgba(15,95,122,0.18)] active:scale-[0.98]"
+                      className="inline-flex h-10 items-center gap-1.5 rounded-full bg-accent px-5 text-[13px] font-semibold text-white shadow-[0_6px_18px_rgba(63,122,25,0.22)] active:scale-[0.98]"
                     >
                       <span>Explore {current.label}</span>
                       <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
@@ -366,7 +366,7 @@ export function IndiaParallaxHero() {
               <div className="mx-2.5 h-[2px] overflow-hidden rounded-full bg-ink/8">
                 <motion.div
                   style={{ scaleX: progressFill }}
-                  className="h-full w-full origin-left bg-accent"
+                  className="h-full w-full origin-left bg-water"
                 />
               </div>
             </div>
@@ -410,7 +410,7 @@ export function IndiaParallaxHero() {
                     <button
                       type="button"
                       onClick={() => setDrawerItem(current.drawer)}
-                      className="inline-flex h-11 items-center gap-2 rounded-full bg-accent px-6 text-[13.5px] font-semibold text-white shadow-[0_8px_22px_rgba(15,95,122,0.18)] transition-colors hover:bg-accent-hover active:scale-[0.98]"
+                      className="inline-flex h-11 items-center gap-2 rounded-full bg-accent px-6 text-[13.5px] font-semibold text-white shadow-[0_8px_22px_rgba(63,122,25,0.22)] transition-colors hover:bg-accent-hover active:scale-[0.98]"
                     >
                       <span>Explore {current.label}</span>
                       <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
@@ -454,7 +454,7 @@ export function IndiaParallaxHero() {
               <div className="mx-2.5 h-[2px] overflow-hidden rounded-full bg-ink/8">
                 <motion.div
                   style={{ scaleX: progressFill }}
-                  className="h-full w-full origin-left bg-accent"
+                  className="h-full w-full origin-left bg-water"
                 />
               </div>
             </div>
@@ -481,7 +481,7 @@ export function IndiaParallaxHero() {
                     className="h-12 w-16 shrink-0 rounded-xl object-cover object-top"
                   />
                   <div className="min-w-0">
-                    <p className="text-[11px] font-semibold text-accent">
+                    <p className="text-[11px] font-semibold text-water">
                       {current.statValue}
                     </p>
                     <p className="text-[12.5px] font-semibold text-ink">

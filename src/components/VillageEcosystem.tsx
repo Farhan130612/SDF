@@ -186,10 +186,10 @@ export function VillageEcosystem() {
                     aria-label={`Inspect ${pin.label}`}
                     aria-pressed={active}
                     style={{ left: pin.x, top: pin.y }}
-                    className={`absolute flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border text-[11.5px] font-bold shadow-[0_6px_16px_rgba(20,25,23,0.18)] transition-all duration-200 sm:h-8 sm:w-8 ${
+                    className={`absolute flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border text-[11.5px] font-bold shadow-[0_6px_16px_rgba(20,38,23,0.18)] transition-all duration-200 sm:h-8 sm:w-8 ${
                       active
-                        ? "z-20 scale-120 border-white bg-accent text-white ring-4 ring-accent/25"
-                        : "z-10 border-white/95 bg-ink/85 text-white hover:scale-110 hover:bg-accent"
+                        ? "z-20 scale-120 border-white bg-[#0384b0] text-white ring-4 ring-[#0384b0]/25"
+                        : "z-10 border-white/95 bg-[#3f7a19] text-white hover:scale-110 hover:bg-[#0384b0]"
                     }`}
                   >
                     {pin.num}

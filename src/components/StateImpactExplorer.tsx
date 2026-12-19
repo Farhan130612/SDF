@@ -356,8 +356,8 @@ export function StateImpactExplorer() {
         </div>
 
         <div className="mt-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
-          {/* Interactive Map of All India (Clean Neutral Palette + 3D Lift-Up State Animation) */}
-          <div className="flex flex-col justify-between rounded-2xl border border-hairline bg-[#f5f7f6] p-6 sm:p-9 lg:col-span-6">
+          {/* Interactive Map of All India (SDF Logo Leaf-Green & Water-Cerulean Palette + 3D Lift Animation) */}
+          <div className="flex flex-col justify-between rounded-2xl border border-[#dce6d5] bg-[#f4f7f2] p-6 sm:p-9 lg:col-span-6">
             <div className="relative mx-auto w-full max-w-[390px] pt-3">
               <svg
                 ref={svgRef}
@@ -373,12 +373,12 @@ export function StateImpactExplorer() {
                   const inFilter = st && (regionFilter === "all" || st.region === regionFilter);
 
                   const fill = isSelected
-                    ? "#cfd8d5"
+                    ? "#d2dbce"
                     : inFilter
-                    ? "#4d8276"
+                    ? "#568c3a"
                     : st
-                    ? "#c4d2ce"
-                    : "#e4e8e6";
+                    ? "#c7d9bc"
+                    : "#e4eae0";
 
                   return (
                     <path
@@ -394,7 +394,7 @@ export function StateImpactExplorer() {
                       }}
                       className={
                         st
-                          ? "cursor-pointer touch-manipulation transition-[fill] duration-200 hover:fill-[#2e6b7f]"
+                          ? "cursor-pointer touch-manipulation transition-[fill] duration-200 hover:fill-[#2993bd]"
                           : "transition-[fill] duration-200"
                       }
                     >
@@ -411,9 +411,9 @@ export function StateImpactExplorer() {
                     <motion.path
                       key={`shadow-${selectedCode}`}
                       d={selLoc.path}
-                      fill="#121c21"
+                      fill="#142617"
                       initial={{ opacity: 0 }}
-                      animate={{ opacity: 0.22 }}
+                      animate={{ opacity: 0.2 }}
                       transition={{ duration: 0.28 }}
                       transform="translate(0, 6)"
                       className="pointer-events-none"
@@ -421,7 +421,7 @@ export function StateImpactExplorer() {
                   );
                 })()}
 
-                {/* Always-on-top 3D extruded hovering state layer */}
+                {/* Always-on-top 3D extruded hovering state layer in logo water-drop cerulean */}
                 {(() => {
                   const selLoc = indiaMap.locations.find((l) => l.id === selectedCode);
                   const pos = pinCoords[selectedCode];
@@ -431,7 +431,7 @@ export function StateImpactExplorer() {
                     return (
                       <path
                         d={selLoc.path}
-                        fill="#0f5f7a"
+                        fill="#0384b0"
                         stroke="#ffffff"
                         strokeWidth={2}
                         strokeLinejoin="round"
@@ -454,19 +454,19 @@ export function StateImpactExplorer() {
                         }}
                       >
                         <g transform={`translate(${-pos.x}, ${-pos.y})`}>
-                          {/* Extruded 3D side-wall thickness in deep slate-blue */}
+                          {/* Extruded 3D side-wall thickness in deep logo cerulean */}
                           <path
                             d={selLoc.path}
-                            fill="#073545"
-                            stroke="#073545"
+                            fill="#024d68"
+                            stroke="#024d68"
                             strokeWidth={0.8}
                             strokeLinejoin="round"
                             transform="translate(0, 12)"
                           />
                           <path
                             d={selLoc.path}
-                            fill="#0b4c63"
-                            stroke="#0b4c63"
+                            fill="#026a8e"
+                            stroke="#026a8e"
                             strokeWidth={0.6}
                             strokeLinejoin="round"
                             transform="translate(0, 6)"
@@ -474,15 +474,15 @@ export function StateImpactExplorer() {
                           {/* Crisp hovering top face */}
                           <path
                             d={selLoc.path}
-                            fill="#0f5f7a"
+                            fill="#0384b0"
                             stroke="#ffffff"
                             strokeWidth={2.2}
                             strokeLinejoin="round"
                           />
                           {/* Pin marker riding on top of the hovering state */}
                           <g transform={`translate(${pos.x}, ${pos.y})`}>
-                            <circle r={14} fill="rgba(255,255,255,0.28)" />
-                            <circle r={5.5} fill="#ffffff" stroke="#073545" strokeWidth={2} />
+                            <circle r={14} fill="rgba(255,255,255,0.3)" />
+                            <circle r={5.5} fill="#ffffff" stroke="#024d68" strokeWidth={2} />
                           </g>
                         </g>
                       </motion.g>
@@ -494,21 +494,21 @@ export function StateImpactExplorer() {
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-5 text-[12px] text-ink-secondary">
               <span className="inline-flex items-center gap-1.5">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#0f5f7a]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#0384b0]" />
                 <span>Selected</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#4d8276]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#568c3a]" />
                 <span>Active SDF State</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#e4e8e6] ring-1 ring-ink/10" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#e4eae0] ring-1 ring-ink/10" />
                 <span>Expansion Region</span>
               </span>
             </div>
           </div>
 
-          {/* Right: Clean Unboxed State Selector + Minimal Editorial Detail Card */}
+          {/* Right: Clean Unboxed State Selector + Highlighted Light-Theme Analysis Card */}
           <div className="flex flex-col gap-6 lg:col-span-6">
             <div>
               <p className="mb-3 text-[11.5px] font-semibold uppercase tracking-[0.1em] text-ink-muted">
@@ -524,8 +524,8 @@ export function StateImpactExplorer() {
                       onClick={() => setSelectedCode(st.code)}
                       className={`rounded-lg px-3 py-1.5 text-[12.5px] font-medium transition-colors ${
                         active
-                          ? "bg-accent text-white"
-                          : "border border-hairline bg-white text-ink-secondary hover:border-hairline-strong hover:bg-raised hover:text-ink"
+                          ? "bg-[#0384b0] text-white shadow-[0_4px_12px_rgba(3,132,176,0.22)]"
+                          : "border border-hairline bg-white text-ink-secondary hover:border-[#b7d3a8] hover:bg-[#f2f8ec] hover:text-ink"
                       }`}
                     >
                       {st.name}
@@ -542,7 +542,7 @@ export function StateImpactExplorer() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -6 }}
                 transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-                className="rounded-2xl border border-hairline-strong bg-white p-6 text-ink shadow-[0_8px_28px_rgba(18,28,33,0.05)] sm:p-8"
+                className="rounded-2xl border border-[#bfd9ab] border-t-[3px] border-t-[#3f7a19] bg-gradient-to-br from-[#f1f8ea] via-white to-[#e8f5fa] p-6 text-ink shadow-[0_14px_34px_rgba(63,122,25,0.1)] sm:p-8"
               >
                 <div>
                   <div className="flex flex-wrap items-start justify-between gap-4">
@@ -557,11 +557,11 @@ export function StateImpactExplorer() {
                     </div>
 
                     {current.livesImpacted && (
-                      <div className="rounded-xl bg-accent-tint px-4 py-2 text-right">
-                        <p className="font-serif text-[26px] font-medium leading-none text-accent tabular-nums">
+                      <div className="rounded-xl border border-[#b2dfee] bg-[#e1f2f9] px-4 py-2 text-right shadow-[0_2px_8px_rgba(3,132,176,0.08)]">
+                        <p className="font-serif text-[26px] font-medium leading-none text-[#02719a] tabular-nums">
                           {current.livesImpacted}
                         </p>
-                        <p className="mt-1 text-[10.5px] font-medium uppercase tracking-[0.06em] text-ink-secondary">
+                        <p className="mt-1 text-[10.5px] font-semibold uppercase tracking-[0.06em] text-[#055878]">
                           Lives Impacted
                         </p>
                       </div>
@@ -572,21 +572,24 @@ export function StateImpactExplorer() {
                     {current.highlight}
                   </p>
 
-                  {/* Clean hairline-separated metric grid (no nested heavy boxes) */}
-                  <div className="mt-6 grid grid-cols-2 gap-y-5 border-y border-hairline py-5 sm:grid-cols-3">
+                  {/* Softly highlighted light metric cards lifted off the green-to-sky tint */}
+                  <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
                     {[
-                      { icon: Building2, val: current.districts, label: "Districts" },
-                      { icon: Layers, val: current.blocks, label: "Blocks" },
-                      { icon: Users, val: current.villages, label: "Villages" },
-                      { icon: MapPin, val: current.majorProjects, label: "Major Projects" },
-                      { icon: CheckCircle2, val: current.completedProjects, label: "Completed" },
-                    ].map(({ icon: Icon, val, label }) => (
-                      <div key={label} className="pr-3">
-                        <div className="flex items-center gap-1.5 text-ink-muted">
-                          <Icon className="h-3.5 w-3.5 text-accent" strokeWidth={1.7} />
-                          <span className="text-[12px] font-medium">{label}</span>
+                      { icon: Building2, val: current.districts, label: "Districts", tone: "text-accent" },
+                      { icon: Layers, val: current.blocks, label: "Blocks", tone: "text-water" },
+                      { icon: Users, val: current.villages, label: "Villages", tone: "text-accent" },
+                      { icon: MapPin, val: current.majorProjects, label: "Major Projects", tone: "text-water" },
+                      { icon: CheckCircle2, val: current.completedProjects, label: "Completed", tone: "text-accent" },
+                    ].map(({ icon: Icon, val, label, tone }) => (
+                      <div
+                        key={label}
+                        className="rounded-xl border border-[#d6e5ca] bg-white/92 px-3.5 py-3 shadow-[0_2px_8px_rgba(63,122,25,0.06)]"
+                      >
+                        <div className="flex items-center gap-1.5 text-ink-secondary">
+                          <Icon className={`h-3.5 w-3.5 ${tone}`} strokeWidth={1.75} />
+                          <span className="text-[11.5px] font-medium">{label}</span>
                         </div>
-                        <p className="mt-1.5 font-serif text-[26px] font-medium leading-none text-ink tabular-nums">
+                        <p className="mt-1.5 font-serif text-[25px] font-medium leading-none text-ink tabular-nums">
                           {val}
                         </p>
                       </div>
@@ -594,7 +597,7 @@ export function StateImpactExplorer() {
                   </div>
                 </div>
 
-                <div className="mt-5">
+                <div className="mt-6 border-t border-[#d6e5ca] pt-4">
                   <Link
                     href={current.href}
                     className="inline-flex items-center gap-2 text-[14px] font-semibold text-accent transition-colors hover:text-accent-hover"
