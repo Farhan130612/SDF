@@ -28,7 +28,7 @@ export default function ApproachPage() {
           { label: "Our approach" },
         ]}
         image={{
-          src: "/images/prog-cbo.jpg",
+          src: "/images/sdf/women-artisan-stall.webp",
           alt: "Women producer organisation members sorting graded millet and pulses together",
         }}
       />
@@ -50,7 +50,7 @@ export default function ApproachPage() {
             <div className="lg:col-span-5">
               <div className="rounded-2xl border border-hairline bg-card p-2 shadow-[0_6px_24px_rgba(26,25,22,0.05)]">
                 <img
-                  src="/images/prog-water.jpg"
+                  src="/images/sdf/village-water-pump.webp"
                   alt="Community rainwater harvesting pond and clean water filtration system"
                   width={1200}
                   height={900}

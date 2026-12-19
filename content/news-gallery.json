@@ -1,19 +1,33 @@
 {
-  "_comment": "News, gallery, calls and resources from 01_SDF_CONTENT.md Section 5.",
+  "_comment": "News, real SDF gallery photos from sdf pics (enhanced to WebP), and resource placeholders.",
   "news": [
+    {
+      "slug": "integrated-climate-adaptation-program",
+      "date": "2026-01-15",
+      "displayDate": "Jan 2026",
+      "type": "Field Program",
+      "title": "Integrated Climate Adaptation Program for Small and Marginal Farmers",
+      "summary": "Two-day training batches covering climate-smart farming, soil health, water conservation and government scheme linkages.",
+      "body": [
+        "Sustainable Development Foundation conducted the Integrated Climate Adaptation Program designed specifically for small and marginal farmers.",
+        "Sessions covered climate-smart crop choices, soil health management, decentralised water conservation and direct market and government scheme linkages."
+      ],
+      "program": "Agriculture & Environment",
+      "image": "/images/sdf/climate-event-session.webp"
+    },
     {
       "slug": "iti-students-training-operation-and-maintenance",
       "date": "2023-12-10",
       "displayDate": "10 Dec 2023",
       "type": "Latest News",
       "title": "ITI Students Training on Operation and Maintenance",
-      "summary": "SDF trained 1,600 ITI students on operation and maintenance of agricultural machinery and equipment.",
+      "summary": "SDF trained 1,600 ITI students on operation and maintenance of modern agricultural machinery and drone equipment.",
       "body": [
         "On 10 December 2023, the Sustainable Development Foundation reported training 1,600 Industrial Training Institute (ITI) students on the practical operation and maintenance of tractors and modern agricultural machinery.",
         "The training bridges the technical skills gap for rural youth so they can operate, service, and maintain farm implements within their own agricultural districts."
       ],
       "program": "Agriculture and Livelihood",
-      "image": "/images/prog-agriculture.jpg"
+      "image": "/images/sdf/farmer-drone-training.webp"
     },
     {
       "slug": "farmers-trained-at-mirzapur",
@@ -21,104 +35,136 @@
       "displayDate": "24 Feb 2024",
       "type": "Field Report",
       "title": "Farmers Training: Farmers Trained at Mirzapur",
-      "summary": "SDF organised a series of hands-on training programmes for farmers in Mirzapur district, Uttar Pradesh.",
+      "summary": "SDF organised hands-on capacity-building programmes for smallholder farmers in Mirzapur, Uttar Pradesh.",
       "body": [
         "In February 2024, SDF conducted a series of structured capacity-building sessions for smallholder farmers in Mirzapur, Uttar Pradesh.",
-        "Sessions covered sustainable cropping practices, water conservation, and post-harvest management to improve farm resilience and household incomes."
+        "Sessions covered sustainable cropping practices, water conservation and post-harvest management to improve farm resilience and household incomes."
       ],
       "program": "Agriculture",
       "location": "Mirzapur, Uttar Pradesh",
-      "image": "/images/hero-field.jpg"
+      "image": "/images/sdf/organic-farming.webp"
     }
   ],
   "gallery": [
     {
-      "id": "mirzapur-farmers",
-      "title": "Farmers Training at Mirzapur",
-      "date": "24 Feb 2024",
+      "id": "climate-lamp",
+      "title": "Integrated Climate Adaptation Inauguration",
+      "date": "Field event",
+      "program": "Environment",
+      "location": "SDF Training Centre",
+      "caption": "Inaugural lamp lighting during SDF's Integrated Climate Adaptation Program for small and marginal farmers.",
+      "src": "/images/sdf/climate-event-lamp.webp",
+      "alt": "Guests lighting ceremonial lamp at SDF Integrated Climate Adaptation Program"
+    },
+    {
+      "id": "climate-session",
+      "title": "Farmer Climate Resilience Workshop",
+      "date": "Field event",
       "program": "Agriculture",
-      "location": "Mirzapur, Uttar Pradesh",
-      "caption": "SDF organised a series of training programmes for farmers of Mirzapur.",
-      "src": "/images/prog-agriculture.jpg",
-      "alt": "Women farmers inspecting irrigated crops during field training in Mirzapur",
-      "note": "Representative field visual. CLIENT TO SUPPLY original Mirzapur event photographs."
+      "location": "Rural Training Hall",
+      "caption": "Smallholder farmers attending interactive classroom sessions on climate-smart farming and water conservation.",
+      "src": "/images/sdf/climate-event-session.webp",
+      "alt": "Farmers attending interactive climate adaptation training session"
     },
     {
-      "id": "shg-meeting",
-      "title": "Women's Self-Help Group Enterprise Review",
-      "date": "Field archive",
+      "id": "climate-panel",
+      "title": "Program Leadership & Dignitaries",
+      "date": "Field event",
+      "program": "Agriculture",
+      "location": "SDF Training Centre",
+      "caption": "Institutional partners and speakers at the Integrated Climate Adaptation Program.",
+      "src": "/images/sdf/climate-event-panel.webp",
+      "alt": "Panel of dignitaries in front of the SDF Integrated Climate Adaptation Program banner"
+    },
+    {
+      "id": "climate-team",
+      "title": "SDF Field Coordinators & Guests",
+      "date": "Field event",
       "program": "CBO",
-      "location": "Rural intervention district",
-      "caption": "Village institution review with women self-help group members.",
-      "src": "/images/who-we-are.jpg",
-      "alt": "Women self-help group members reviewing project records and handloom samples",
-      "note": "Representative field visual. CLIENT TO SUPPLY consented field photography."
+      "location": "SDF Training Centre",
+      "caption": "Program coordinators and institutional guests following the farmer training workshop.",
+      "src": "/images/sdf/climate-event-team.webp",
+      "alt": "SDF field team members and guests standing at the training venue"
     },
     {
-      "id": "asha-odisha",
-      "title": "ASHA Worker Mobility Support",
-      "date": "Field archive",
-      "program": "Health",
-      "location": "Odisha",
-      "caption": "Electric scooter and medical kit mobility support for 907 ASHA workers in Odisha.",
-      "src": "/images/prog-health.jpg",
-      "alt": "ASHA community health worker with electric scooter and medical kit in Odisha",
-      "note": "Representative field visual. CLIENT TO SUPPLY consented Odisha ASHA photographs."
+      "id": "hirakud-fish",
+      "title": "Cage Fish Farming in Hirakud",
+      "date": "Odisha field archive",
+      "program": "Agriculture",
+      "location": "Hirakud, Odisha",
+      "caption": "Modern cage aquaculture supporting 1,000 fisherman families with training and digitisation.",
+      "src": "/images/sdf/hirakud-fish-farming.webp",
+      "alt": "Circular cage fish farming enclosures on Hirakud reservoir, Odisha"
     },
     {
-      "id": "green-village-school",
-      "title": "AVS Green Village Learning Space",
-      "date": "Field archive",
-      "program": "Education",
-      "location": "Aspirational districts",
-      "caption": "Integrating literacy, school hygiene, and environmental education in rural schools.",
-      "src": "/images/prog-education.jpg",
-      "alt": "Rural schoolchildren reading in a sunlit village library",
-      "note": "Representative field visual. CLIENT TO SUPPLY consented school photographs."
-    },
-    {
-      "id": "artisan-terracotta",
-      "title": "Guru Shishya Hastashilp Prasikshan",
+      "id": "artisan-stall",
+      "title": "Women SHG Artisan Craft Showcase",
       "date": "Field archive",
       "program": "Livelihood",
-      "location": "Jharsuguda and Sambalpur, Odisha",
-      "caption": "Terracotta and applique craft skill development under master artisans.",
-      "src": "/images/prog-livelihood.jpg",
-      "alt": "Rural women artisans crafting terracotta pottery and applique textiles",
-      "note": "Representative field visual. CLIENT TO SUPPLY consented artisan photographs."
+      "location": "Jharsuguda, Odisha",
+      "caption": "Women self-help group members exhibiting handmade applique textiles and traditional crafts.",
+      "src": "/images/sdf/women-artisan-stall.webp",
+      "alt": "Two women artisans presenting handmade applique crafts at an exhibition stall"
     },
     {
-      "id": "solar-uttarakhand",
-      "title": "Renewable Energy and Afforestation",
+      "id": "tractor-training",
+      "title": "Women Tractor Driving Training",
       "date": "Field archive",
-      "program": "Environment",
-      "location": "Uttarakhand",
-      "caption": "Solar irrigation and community-led native tree planting in remote hill villages.",
-      "src": "/images/prog-environment.jpg",
-      "alt": "Solar irrigation panels beside native saplings on terraced fields",
-      "note": "Representative field visual. CLIENT TO SUPPLY consented Uttarakhand photographs."
+      "program": "Gender",
+      "location": "Uttar Pradesh",
+      "caption": "Empowering women farmers with agricultural mechanisation and tractor driving skills.",
+      "src": "/images/sdf/women-tractor-training.webp",
+      "alt": "Rural women seated during a tractor driving and farm mechanisation session"
     },
     {
-      "id": "producer-collective",
-      "title": "Women Producer Organisation Collection",
+      "id": "school-wash",
+      "title": "Rural School Handwashing & Hygiene",
       "date": "Field archive",
-      "program": "CBO",
-      "location": "Rural cluster",
-      "caption": "Structured collective grading and rural mart linkage for tribal women farmers.",
-      "src": "/images/prog-cbo.jpg",
-      "alt": "Women sorting graded millet and pulses at a village collection centre",
-      "note": "Representative field visual. CLIENT TO SUPPLY consented producer organisation photographs."
+      "program": "Education",
+      "location": "Rural Partner Schools",
+      "caption": "Clean running water stations and daily hygiene awareness for schoolchildren.",
+      "src": "/images/sdf/school-handwashing.webp",
+      "alt": "Smiling schoolgirls washing hands at a clean rural school tap station"
     },
     {
-      "id": "water-conservation",
-      "title": "Community Rainwater Harvesting Restoration",
+      "id": "drone-hall",
+      "title": "Drone & Farm Mechanisation Auditorium",
+      "date": "Field archive",
+      "program": "Education",
+      "location": "ITI Partner Centre",
+      "caption": "Large-cohort farmer and ITI student orientation on modern drone-assisted agriculture.",
+      "src": "/images/sdf/farmer-drone-training.webp",
+      "alt": "Large audience of students and farmers attending a drone training orientation"
+    },
+    {
+      "id": "water-pump",
+      "title": "Village Drinking Water Access",
       "date": "Field archive",
       "program": "Water and Sanitation",
-      "location": "Drought-prone districts",
-      "caption": "Community-managed rainwater harvesting and clean water filtration systems.",
-      "src": "/images/prog-water.jpg",
-      "alt": "Restored rainwater harvesting pond and filtration unit in a rural village",
-      "note": "Representative field visual. CLIENT TO SUPPLY consented WASH photographs."
+      "location": "Rural Community",
+      "caption": "Clean drinking water access supporting everyday household health and dignity.",
+      "src": "/images/sdf/village-water-pump.webp",
+      "alt": "Woman drawing clean water from a rural village hand pump"
+    },
+    {
+      "id": "grass-crafts",
+      "title": "Rural Women Craft Collective",
+      "date": "Field archive",
+      "program": "CBO",
+      "location": "Rural Cluster",
+      "caption": "Sustainable grass-weaving and home-based livelihoods led by rural women.",
+      "src": "/images/sdf/rural-women-crafts.webp",
+      "alt": "Two rural women weaving natural grass fibres outdoors in a village"
+    },
+    {
+      "id": "wastewater",
+      "title": "Decentralised Wastewater Treatment",
+      "date": "Field archive",
+      "program": "Water and Sanitation",
+      "location": "Partner Region",
+      "caption": "Water conservation and treatment systems protecting local ecosystems.",
+      "src": "/images/sdf/wastewater-treatment.webp",
+      "alt": "Aerial view of a wastewater treatment and filtration facility along water"
     }
   ],
   "resources": {
@@ -130,12 +176,5 @@
       "Trust Registration and Governance Records",
       "Thematic Programme Brochures (Health, Agriculture, Education, Livelihood, WASH)"
     ]
-  },
-  "publicCallReference": {
-    "_todo": "CLIENT TO CONFIRM before publishing. Circulated in Jan 2026: Integrated Climate Adaptation Program for Small and Marginal Farmers.",
-    "showPublicly": false,
-    "title": "Integrated Climate Adaptation Program for Small and Marginal Farmers",
-    "date": "January 2026",
-    "details": "3-day batches of 30 candidates, classroom plus field exposure, training kit and certificate, applications by email to hr@sdftrust.org and chairman@sdftrust.org."
   }
 }

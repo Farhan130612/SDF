@@ -23,7 +23,7 @@ export default function ResourcesPage() {
         description="Institutional records, annual activity summaries and thematic brochures for CSR evaluation and public review."
         breadcrumbs={[{ label: "Resources & Publications" }]}
         image={{
-          src: "/images/prog-education.jpg",
+          src: "/images/sdf/farmer-drone-training.webp",
           alt: "Rural schoolchildren reading illustrated books inside a sunlit village library",
         }}
       />

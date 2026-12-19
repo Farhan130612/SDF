@@ -27,7 +27,7 @@ export default function PartnerWithUsPage() {
         description={site.approach.collaboration}
         breadcrumbs={[{ label: "Partner with us" }]}
         image={{
-          src: "/images/rural-centre.jpg",
+          src: "/images/sdf/climate-event-session.webp",
           alt: "Solar-powered rural community learning centre surrounded by saplings",
         }}
       />

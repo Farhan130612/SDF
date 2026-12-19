@@ -88,7 +88,7 @@
       "href": "/partner-with-us"
     },
     "image": {
-      "src": "/images/hero-field.jpg",
+      "src": "/images/sdf/rural-women-crafts.webp",
       "alt": "Woman farmer tending green millet crops in morning sunlight in rural India",
       "width": 1600,
       "height": 900
@@ -107,7 +107,7 @@
     "mission": "To empower disadvantaged communities through integrated programmes that build skills, strengthen infrastructure, create employment and support inclusive financial opportunities for sustainable activities. We work towards communities that can sustain themselves, with greater financial independence, social equality and environmental awareness.",
     "vision": "We envision a future where poverty is addressed through sustainable development and women's empowerment, and every community can thrive independently. We want people to have fair access to resources, skills and opportunities through an integrated approach to health, livelihoods and education.",
     "image": {
-      "src": "/images/who-we-are.jpg",
+      "src": "/images/sdf/women-artisan-stall.webp",
       "alt": "Women self-help group members reviewing notebooks and craft samples together",
       "width": 1200,
       "height": 900
@@ -195,9 +195,18 @@
     "_todo": "CLIENT TO CONFIRM names, titles and photos before publishing. Currently hidden from public pages until confirmed.",
     "showPublicly": false,
     "members": [
-      { "name": "Sabyasachi Routray", "role": "Chairman" },
-      { "name": "Banaja Mishra", "role": "Secretary" },
-      { "name": "Hamid Malik", "role": "Treasurer" }
+      {
+        "name": "Sabyasachi Routray",
+        "role": "Chairman"
+      },
+      {
+        "name": "Banaja Mishra",
+        "role": "Secretary"
+      },
+      {
+        "name": "Hamid Malik",
+        "role": "Treasurer"
+      }
     ]
   },
   "complianceNotes": {

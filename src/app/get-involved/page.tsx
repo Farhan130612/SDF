@@ -22,7 +22,7 @@ export default function GetInvolvedPage() {
         description="Sustainable development needs people and organisations who believe in long-term community progress across health, education, agriculture, livelihoods, gender and the environment."
         breadcrumbs={[{ label: "Get involved" }]}
         image={{
-          src: "/images/prog-livelihood.jpg",
+          src: "/images/sdf/women-artisan-stall.webp",
           alt: "Women artisans crafting terracotta and handloom textiles in Odisha",
         }}
       />

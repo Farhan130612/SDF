@@ -12,16 +12,16 @@ const TRANSFORMATIONS = [
     title: "Sustainable Agriculture and Water Management",
     programSlug: "agriculture",
     beforeLabel: "Baseline Challenge",
-    beforeImage: "/images/prog-water.jpg",
+    beforeImage: "/images/sdf/village-water-pump.webp",
     beforePoints: [
       "Seasonal water scarcity in drought-prone belts",
       "High dependence on rain-fed single cropping",
       "Soil moisture depletion and post-harvest losses",
     ],
     afterLabel: "Community Outcome",
-    afterImage: "/images/prog-agriculture.jpg",
+    afterImage: "/images/sdf/irrigation-paddy.webp",
     afterPoints: [
-      "Community rainwater harvesting and drip irrigation",
+      "Community rainwater harvesting and active irrigation",
       "Diversified climate-resilient crops and millets",
       "Solar pumps and hands-on farmer training",
     ],
@@ -32,14 +32,14 @@ const TRANSFORMATIONS = [
     title: "Women-Led Self-Help Groups and Producer Collectives",
     programSlug: "livelihood",
     beforeLabel: "Baseline Challenge",
-    beforeImage: "/images/who-we-are.jpg",
+    beforeImage: "/images/sdf/rural-women-crafts.webp",
     beforePoints: [
       "Informal subsistence work with irregular earnings",
       "Dependence on local intermediaries for sales",
       "Limited access to modern tools and training",
     ],
     afterLabel: "Community Outcome",
-    afterImage: "/images/prog-livelihood.jpg",
+    afterImage: "/images/sdf/women-artisan-stall.webp",
     afterPoints: [
       "Technology-driven women producer organisations",
       "Direct rural mart and artisan craft market linkages",
@@ -49,20 +49,20 @@ const TRANSFORMATIONS = [
   {
     id: "schools",
     badge: "Education & WASH",
-    title: "AVS Green Villages and Model Anganwadi Centres",
+    title: "Green Villages and Rural School Hygiene",
     programSlug: "education",
     beforeLabel: "Baseline Challenge",
-    beforeImage: "/images/prog-gender.jpg",
+    beforeImage: "/images/sdf/women-tractor-training.webp",
     beforePoints: [
       "Limited digital and early childhood learning spaces",
       "School sanitation and menstrual hygiene gaps",
       "Higher adolescent girls dropout risk",
     ],
     afterLabel: "Community Outcome",
-    afterImage: "/images/prog-education.jpg",
+    afterImage: "/images/sdf/school-handwashing.webp",
     afterPoints: [
       "Digital classrooms, libraries and model Anganwadis",
-      "Girls sanitation facilities and handwashing stations",
+      "Clean running water and handwashing stations",
       "Health screening, nutrition and counselling support",
     ],
   },
@@ -113,8 +113,8 @@ export function BeforeAfterCarousel() {
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -8 }}
-          transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-8 rounded-3xl border border-hairline bg-card p-5 shadow-[0_12px_36px_rgba(28,32,24,0.06)] sm:p-8"
+          transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+          className="mt-8 rounded-3xl border border-hairline bg-card p-5 shadow-[0_12px_36px_rgba(17,24,21,0.06)] sm:p-8"
         >
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-hairline pb-4">
             <div>
@@ -135,13 +135,14 @@ export function BeforeAfterCarousel() {
           </div>
 
           <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
-            {/* Before */}
             <div className="overflow-hidden rounded-2xl border border-hairline bg-page">
-              <div className="relative aspect-[16/9] overflow-hidden">
+              <div className="relative aspect-[16/10] overflow-hidden">
                 <img
                   src={current.beforeImage}
                   alt={`${current.title} baseline context`}
-                  className="h-full w-full object-cover grayscale-[20%]"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover object-top"
                 />
                 <span className="absolute left-3 top-3 rounded-full bg-ink/85 px-3 py-1 text-[11px] font-semibold tracking-wide text-white">
                   BEFORE
@@ -162,13 +163,14 @@ export function BeforeAfterCarousel() {
               </div>
             </div>
 
-            {/* After */}
             <div className="overflow-hidden rounded-2xl border border-accent/30 bg-accent-tint/40">
-              <div className="relative aspect-[16/9] overflow-hidden">
+              <div className="relative aspect-[16/10] overflow-hidden">
                 <img
                   src={current.afterImage}
                   alt={`${current.title} community outcome`}
-                  className="h-full w-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover object-top"
                 />
                 <span className="absolute left-3 top-3 rounded-full bg-accent px-3 py-1 text-[11px] font-semibold tracking-wide text-white">
                   AFTER
@@ -190,7 +192,6 @@ export function BeforeAfterCarousel() {
             </div>
           </div>
 
-          {/* Indicator dots */}
           <div className="mt-6 flex items-center justify-center gap-2">
             {TRANSFORMATIONS.map((t, i) => (
               <button
@@ -199,7 +200,7 @@ export function BeforeAfterCarousel() {
                 aria-label={`View transformation ${i + 1}: ${t.title}`}
                 onClick={() => setIndex(i)}
                 className={`h-2 rounded-full transition-all duration-200 ${
-                  i === index ? "w-6 bg-accent" : "w-2 bg-hairline-strong hover:bg-accent/50"
+                  i === index ? "w-7 bg-accent" : "w-2 bg-hairline-strong hover:bg-accent/50"
                 }`}
               />
             ))}

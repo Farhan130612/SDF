@@ -2,9 +2,18 @@
   "_comment": "Facts from 01_SDF_CONTENT.md Section 6 & 7.2; micro-headings, intros and SDF Says quotes from INSPIRATIONAL_COPY.md Section 4 & 9. Zero em dashes, zero emojis.",
   "shapingIntro": "Better futures take shape through practical opportunities. From a girl continuing her education to a woman building a livelihood, our programmes support communities in developing the skills, resources and institutions they need.",
   "featuredTabs": [
-    { "id": "education-child-care", "label": "Education and Child Care" },
-    { "id": "women-empowerment", "label": "Women Empowerment" },
-    { "id": "agriculture-climate", "label": "Agriculture and Climate" }
+    {
+      "id": "education-child-care",
+      "label": "Education and Child Care"
+    },
+    {
+      "id": "women-empowerment",
+      "label": "Women Empowerment"
+    },
+    {
+      "id": "agriculture-climate",
+      "label": "Agriculture and Climate"
+    }
   ],
   "featuredProjects": [
     {
@@ -14,7 +23,7 @@
       "tab": "education-child-care",
       "location": "10 aspirational districts",
       "highlightFigure": "10 districts",
-      "image": "/images/prog-education.jpg",
+      "image": "/images/sdf/climate-event-session.webp",
       "summary": "Adopting Villages for Sustainability across 10 aspirational districts, combining modern digital classrooms with environmental, renewable energy, health and agricultural learning."
     },
     {
@@ -24,7 +33,7 @@
       "tab": "education-child-care",
       "location": "Rural communities",
       "highlightFigure": "Scholarships & kits",
-      "image": "/images/prog-gender.jpg",
+      "image": "/images/sdf/women-tractor-training.webp",
       "summary": "Addressing school dropout and menstrual hygiene barriers through scholarships, sanitary kits and dedicated counselling sessions for adolescent girls."
     },
     {
@@ -34,7 +43,7 @@
       "tab": "education-child-care",
       "location": "Rural Anganwadis",
       "highlightFigure": "Model centres",
-      "image": "/images/who-we-are.jpg",
+      "image": "/images/sdf/farmer-drone-training.webp",
       "summary": "Model Anganwadis established in partnership with local governments, focused on early childhood learning, primary health and child nutrition."
     },
     {
@@ -44,7 +53,7 @@
       "tab": "education-child-care",
       "location": "Rural schools",
       "highlightFigure": "Early screening",
-      "image": "/images/prog-health.jpg",
+      "image": "/images/sdf/school-handwashing.webp",
       "summary": "Awareness workshops, hygiene kits, sanitation infrastructure and early health screenings for vision and nutrition in rural schools."
     },
     {
@@ -54,7 +63,7 @@
       "tab": "education-child-care",
       "location": "Slums & underserved areas",
       "highlightFigure": "Community owned",
-      "image": "/images/prog-water.jpg",
+      "image": "/images/sdf/village-water-pump.webp",
       "summary": "Clean drinking water access, community toilets and community-owned hygiene programmes for urban slum and underserved rural populations."
     },
     {
@@ -64,7 +73,7 @@
       "tab": "women-empowerment",
       "location": "Multiple districts",
       "highlightFigure": "3,000 women",
-      "image": "/images/prog-cbo.jpg",
+      "image": "/images/sdf/women-artisan-stall.webp",
       "summary": "Supporting women-led self-help groups and technology-driven producer organisations to transition from subsistence crafts to structured, market-linked livelihoods."
     },
     {
@@ -74,7 +83,7 @@
       "tab": "women-empowerment",
       "location": "Urban slums & rural areas",
       "highlightFigure": "Maternal & child",
-      "image": "/images/prog-health.jpg",
+      "image": "/images/sdf/women-tractor-training.webp",
       "summary": "Improving maternal and child nutrition and healthcare access for vulnerable women while running gender sensitisation workshops for shared family health responsibilities."
     },
     {
@@ -84,7 +93,7 @@
       "tab": "women-empowerment",
       "location": "Community safe spaces",
       "highlightFigure": "Holistic care",
-      "image": "/images/who-we-are.jpg",
+      "image": "/images/sdf/women-tractor-training.webp",
       "summary": "Coordinated medical, psychological and legal support for survivors of gender-based violence alongside local healthcare providers and community leaders."
     },
     {
@@ -94,7 +103,7 @@
       "tab": "women-empowerment",
       "location": "Delhi",
       "highlightFigure": "Micro-enterprises",
-      "image": "/images/prog-livelihood.jpg",
+      "image": "/images/sdf/women-artisan-stall.webp",
       "summary": "Practical training in tailoring, handicrafts and food processing combined with mentorship and access to finance for independent enterprise creation."
     },
     {
@@ -104,7 +113,7 @@
       "tab": "agriculture-climate",
       "location": "Heritage & craft clusters",
       "highlightFigure": "Local guides",
-      "image": "/images/prog-livelihood.jpg",
+      "image": "/images/sdf/hirakud-fish-farming.webp",
       "summary": "Community-based tourism showcasing local cultural heritage, crafts and natural landscapes while training local community members as guides."
     },
     {
@@ -114,7 +123,7 @@
       "tab": "agriculture-climate",
       "location": "Smallholder farm clusters",
       "highlightFigure": "Drip & harvesting",
-      "image": "/images/prog-agriculture.jpg",
+      "image": "/images/sdf/irrigation-paddy.webp",
       "summary": "Farmer training in drip irrigation, rainwater harvesting and crop rotation to strengthen yields while conserving soil and groundwater."
     }
   ],
@@ -130,14 +139,22 @@
       "intro": "Good health supports every part of community life. Yet access to healthcare, nutrition information and essential medical services can remain difficult for families in underserved areas. SDF works across maternal and child health, nutrition, hygiene awareness and primary healthcare. Our programmes include community health camps, mobile health units, support for ASHA workers, school health initiatives and health infrastructure development. We also work on mental health awareness and support for survivors of gender-based violence.",
       "sdfSays": "Health programmes should reach people where they live and support their everyday well-being.",
       "image": {
-        "src": "/images/prog-health.jpg",
+        "src": "/images/sdf/school-handwashing.webp",
         "alt": "Health awareness session and community worker mobility support in Odisha",
         "width": 1200,
         "height": 900
       },
       "keyFigures": [
-        { "value": "907", "label": "ASHA workers equipped with electric scooters and medical kits in Odisha", "clientToConfirm": true },
-        { "value": "1,250+", "label": "Women and children reached through Nutritional Week in Delhi", "clientToConfirm": true }
+        {
+          "value": "907",
+          "label": "ASHA workers equipped with electric scooters and medical kits in Odisha",
+          "clientToConfirm": true
+        },
+        {
+          "value": "1,250+",
+          "label": "Women and children reached through Nutritional Week in Delhi",
+          "clientToConfirm": true
+        }
       ],
       "projects": [
         {
@@ -203,16 +220,32 @@
       "intro": "Agriculture is closely connected to rural livelihoods, food security and community well-being. SDF works with farmers through training, sustainable agricultural practices and access to modern farming technologies. Our programmes cover crop diversification, water management, organic farming, agricultural mechanisation and post-harvest technologies. We also support women farmers through practical training and the Farm to Future initiative in Goa.",
       "sdfSays": "Farmers deserve the knowledge, skills and tools to build sustainable agricultural livelihoods.",
       "image": {
-        "src": "/images/prog-agriculture.jpg",
+        "src": "/images/sdf/organic-farming.webp",
         "alt": "Women farmers inspecting drip-irrigated pearl millet and vegetable rows on a demonstration farm",
         "width": 1200,
         "height": 900
       },
       "keyFigures": [
-        { "value": "8,000+", "label": "Farmers trained through Farmer Training Programmes", "clientToConfirm": true },
-        { "value": "600 / yr", "label": "Women farmers trained at the 10-acre Goa farm school", "clientToConfirm": true },
-        { "value": "1,000", "label": "Fisherman families supported in Hirakud, Odisha", "clientToConfirm": true },
-        { "value": "3,000", "label": "Ultra-poor tribal women covered via producer organisations", "clientToConfirm": true }
+        {
+          "value": "8,000+",
+          "label": "Farmers trained through Farmer Training Programmes",
+          "clientToConfirm": true
+        },
+        {
+          "value": "600 / yr",
+          "label": "Women farmers trained at the 10-acre Goa farm school",
+          "clientToConfirm": true
+        },
+        {
+          "value": "1,000",
+          "label": "Fisherman families supported in Hirakud, Odisha",
+          "clientToConfirm": true
+        },
+        {
+          "value": "3,000",
+          "label": "Ultra-poor tribal women covered via producer organisations",
+          "clientToConfirm": true
+        }
       ],
       "projects": [
         {
@@ -288,14 +321,22 @@
       "intro": "Education creates opportunities for children and communities to develop their abilities and participate more fully in society. SDF works across school education, girls' empowerment, early childhood learning and educational access for marginalised communities. Our programmes include digital classrooms, mobile libraries, model Anganwadis, scholarships, sanitary kits and counselling sessions.",
       "sdfSays": "Every child deserves access to learning, opportunity and the freedom to shape their future.",
       "image": {
-        "src": "/images/prog-education.jpg",
+        "src": "/images/sdf/farmer-drone-training.webp",
         "alt": "Rural schoolchildren reading together inside a sunlit green village library",
         "width": 1200,
         "height": 900
       },
       "keyFigures": [
-        { "value": "10", "label": "Aspirational districts covered by the AVS Green Village Initiative", "clientToConfirm": true },
-        { "value": "1,600", "label": "ITI students trained in operation and maintenance", "clientToConfirm": true }
+        {
+          "value": "10",
+          "label": "Aspirational districts covered by the AVS Green Village Initiative",
+          "clientToConfirm": true
+        },
+        {
+          "value": "1,600",
+          "label": "ITI students trained in operation and maintenance",
+          "clientToConfirm": true
+        }
       ],
       "projects": [
         {
@@ -341,14 +382,22 @@
       "intro": "A sustainable livelihood gives individuals and families greater control over their economic future. SDF supports women, farmers, artisans, rural youth and marginalised communities through vocational training, enterprise development and market linkages. Our work includes producer organisations, rural marts, craft development, agricultural processing, rural tourism and renewable energy-based enterprises.",
       "sdfSays": "Skills, enterprise and market opportunities can help communities build lasting economic independence.",
       "image": {
-        "src": "/images/prog-livelihood.jpg",
+        "src": "/images/sdf/women-artisan-stall.webp",
         "alt": "Women artisans crafting terracotta and applique textiles in a sunlit courtyard workshop",
         "width": 1200,
         "height": 900
       },
       "keyFigures": [
-        { "value": "3,000", "label": "Ultra-poor tribal women organised into producer organisations", "clientToConfirm": true },
-        { "value": "1,000", "label": "Fisherman families supported in Hirakud, Odisha", "clientToConfirm": true }
+        {
+          "value": "3,000",
+          "label": "Ultra-poor tribal women organised into producer organisations",
+          "clientToConfirm": true
+        },
+        {
+          "value": "1,000",
+          "label": "Fisherman families supported in Hirakud, Odisha",
+          "clientToConfirm": true
+        }
       ],
       "projects": [
         {
@@ -439,14 +488,22 @@
       "intro": "Equal opportunities begin when women and girls can access education, healthcare, skills and meaningful participation in community life. SDF's gender-related programmes address women's health and nutrition, girls' education, vocational training and support for survivors of gender-based violence. We also work on gender sensitisation to encourage shared responsibilities between men and women in family health and nutrition.",
       "sdfSays": "Women's participation and equal opportunities belong at the centre of sustainable development.",
       "image": {
-        "src": "/images/prog-gender.jpg",
+        "src": "/images/sdf/women-tractor-training.webp",
         "alt": "Young women participating in a tailoring and enterprise training session",
         "width": 1200,
         "height": 900
       },
       "keyFigures": [
-        { "value": "60%", "label": "Women among farmers trained across SDF agricultural programmes", "clientToConfirm": true },
-        { "value": "600 / yr", "label": "Women farmers trained annually at the Goa farm school", "clientToConfirm": true }
+        {
+          "value": "60%",
+          "label": "Women among farmers trained across SDF agricultural programmes",
+          "clientToConfirm": true
+        },
+        {
+          "value": "600 / yr",
+          "label": "Women farmers trained annually at the Goa farm school",
+          "clientToConfirm": true
+        }
       ],
       "projects": [
         {
@@ -502,14 +559,22 @@
       "intro": "The environment is closely linked to agriculture, livelihoods, water and the well-being of communities. SDF works with communities on practical environmental initiatives that encourage responsible resource use and sustainable development, including renewable energy, waste segregation, composting, afforestation, rainwater harvesting and climate-resilient agriculture.",
       "sdfSays": "Sustainable development must respect natural resources and involve communities in protecting them.",
       "image": {
-        "src": "/images/prog-environment.jpg",
+        "src": "/images/sdf/millets-climate-crops.webp",
         "alt": "Solar irrigation panels beside native saplings on terraced fields in Uttarakhand",
         "width": 1200,
         "height": 900
       },
       "keyFigures": [
-        { "value": "600+", "label": "Water resources restored across intervention areas", "clientToConfirm": true },
-        { "value": "17", "label": "Active environmental restoration and climate initiatives", "clientToConfirm": false }
+        {
+          "value": "600+",
+          "label": "Water resources restored across intervention areas",
+          "clientToConfirm": true
+        },
+        {
+          "value": "17",
+          "label": "Active environmental restoration and climate initiatives",
+          "clientToConfirm": false
+        }
       ],
       "projects": [
         {
@@ -610,14 +675,22 @@
       "intro": "Strong community institutions help people organise, make decisions and take ownership of local development. SDF supports community-based organisations, particularly women-led self-help groups, in building collective livelihoods and stronger local structures across craft enterprises, health and nutrition groups, afforestation and producer organisations.",
       "sdfSays": "Strong community institutions make local ownership and collective progress possible.",
       "image": {
-        "src": "/images/prog-cbo.jpg",
+        "src": "/images/sdf/rural-women-crafts.webp",
         "alt": "Women producer organisation members sorting graded millet and pulses at a village collection centre",
         "width": 1200,
         "height": 900
       },
       "keyFigures": [
-        { "value": "200", "label": "Producer organisations functionalised across intervention regions", "clientToConfirm": true },
-        { "value": "3,000", "label": "Ultra-poor tribal women organised into producer organisations", "clientToConfirm": true }
+        {
+          "value": "200",
+          "label": "Producer organisations functionalised across intervention regions",
+          "clientToConfirm": true
+        },
+        {
+          "value": "3,000",
+          "label": "Ultra-poor tribal women organised into producer organisations",
+          "clientToConfirm": true
+        }
       ],
       "projects": [
         {
@@ -663,14 +736,22 @@
       "intro": "Access to clean water, sanitation and hygiene supports health, dignity and everyday well-being. SDF works with communities on rainwater harvesting, water resource management, sanitation facilities and hygiene awareness, involving local community-based organisations so systems remain well managed and sustainable.",
       "sdfSays": "Water and sanitation solutions work best when communities can manage and sustain them.",
       "image": {
-        "src": "/images/prog-water.jpg",
+        "src": "/images/sdf/village-water-pump.webp",
         "alt": "Restored stone-and-earth rainwater harvesting pond and community water filtration station in rural India",
         "width": 1200,
         "height": 900
       },
       "keyFigures": [
-        { "value": "600+", "label": "Water resources restored across rural intervention regions", "clientToConfirm": true },
-        { "value": "5", "label": "Core community WASH and bio-sanitation programmes", "clientToConfirm": false }
+        {
+          "value": "600+",
+          "label": "Water resources restored across rural intervention regions",
+          "clientToConfirm": true
+        },
+        {
+          "value": "5",
+          "label": "Core community WASH and bio-sanitation programmes",
+          "clientToConfirm": false
+        }
       ],
       "projects": [
         {

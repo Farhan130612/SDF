@@ -23,7 +23,7 @@ export default function NewsPage() {
         description="Published updates and training reports from Sustainable Development Foundation programmes."
         breadcrumbs={[{ label: "Latest news" }]}
         image={{
-          src: "/images/prog-agriculture.jpg",
+          src: "/images/sdf/organic-farming.webp",
           alt: "Women farmers examining crops during agricultural field training",
         }}
       />

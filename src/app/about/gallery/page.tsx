@@ -24,7 +24,7 @@ export default function GalleryPage() {
           { label: "Our gallery" },
         ]}
         image={{
-          src: "/images/prog-livelihood.jpg",
+          src: "/images/sdf/women-artisan-stall.webp",
           alt: "Rural women artisans crafting terracotta pottery and applique textiles",
         }}
       />

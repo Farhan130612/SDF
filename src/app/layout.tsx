@@ -45,7 +45,7 @@ export const metadata: Metadata = {
       "Autonomous Indian not-for-profit registered in 2014 working across eight sustainable development programme areas with a special focus on women.",
     images: [
       {
-        url: "/images/hero-field.jpg",
+        url: "/images/sdf/millets-climate-crops.webp",
         width: 1600,
         height: 900,
         alt: "Woman farmer tending green millet crops in India",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     title: "Sustainable Development Foundation (SDF)",
     description:
       "Autonomous, registered Indian not-for-profit bridging gaps in education, livelihood, and health across India.",
-    images: ["/images/hero-field.jpg"],
+    images: ["/images/sdf/millets-climate-crops.webp"],
   },
 };
 

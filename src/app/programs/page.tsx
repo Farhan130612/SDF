@@ -21,7 +21,7 @@ export default function ProgramsOverviewPage() {
         description="Impact-driven initiatives targeting the most critical challenges facing our communities today across eight integrated sectors."
         breadcrumbs={[{ label: "Programs" }]}
         image={{
-          src: "/images/prog-health.jpg",
+          src: "/images/sdf/school-handwashing.webp",
           alt: "Community health worker and outreach initiatives across rural India",
         }}
       />

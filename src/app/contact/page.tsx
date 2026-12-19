@@ -23,7 +23,7 @@ export default function ContactPage() {
         description="Have a question about our programmes, partnership opportunities or work in the community? Connect with Sustainable Development Foundation to learn more or explore ways to work together."
         breadcrumbs={[{ label: "Contact" }]}
         image={{
-          src: "/images/who-we-are.jpg",
+          src: "/images/sdf/rural-women-crafts.webp",
           alt: "Women self-help group members reviewing project records together",
         }}
       />

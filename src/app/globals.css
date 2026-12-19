@@ -1,20 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-page: #faf8f2;
+  --color-page: #f7f8f6;
   --color-card: #ffffff;
-  --color-raised: #f2efe5;
-  --color-ink: #1c2018;
-  --color-ink-secondary: #52574c;
-  --color-ink-muted: #6c7165;
-  --color-accent: #4e6822;
-  --color-accent-hover: #3e541a;
-  --color-accent-light: #6a8634;
-  --color-accent-tint: rgba(78, 104, 34, 0.1);
-  --color-earth: #b86b24;
-  --color-earth-tint: rgba(184, 107, 36, 0.11);
-  --color-hairline: rgba(28, 32, 24, 0.09);
-  --color-hairline-strong: rgba(28, 32, 24, 0.16);
+  --color-raised: #eef1ec;
+  --color-ink: #111815;
+  --color-ink-secondary: #47524c;
+  --color-ink-muted: #647069;
+  --color-accent: #1d5d42;
+  --color-accent-hover: #154632;
+  --color-accent-light: #2b7a58;
+  --color-accent-dark: #102f24;
+  --color-accent-tint: rgba(29, 93, 66, 0.09);
+  --color-water: #0e7490;
+  --color-water-tint: rgba(14, 116, 144, 0.1);
+  --color-earth: #b4691e;
+  --color-earth-tint: rgba(180, 105, 30, 0.1);
+  --color-hairline: rgba(17, 24, 21, 0.09);
+  --color-hairline-strong: rgba(17, 24, 21, 0.16);
   --color-positive: #16a34a;
   --color-negative: #dc2626;
 
@@ -24,8 +27,8 @@
 
 @layer base {
   html {
-    background-color: #faf8f2;
-    color: #1c2018;
+    background-color: #f7f8f6;
+    color: #111815;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
@@ -34,8 +37,8 @@
   }
 
   body {
-    background-color: #faf8f2;
-    color: #1c2018;
+    background-color: #f7f8f6;
+    color: #111815;
     min-height: 100vh;
     overflow-x: hidden;
   }
@@ -49,12 +52,12 @@
   }
 
   ::selection {
-    background-color: rgba(78, 104, 34, 0.18);
-    color: #1c2018;
+    background-color: rgba(29, 93, 66, 0.18);
+    color: #111815;
   }
 
   :focus-visible {
-    outline: 2px solid #4e6822;
+    outline: 2px solid #1d5d42;
     outline-offset: 2px;
   }
 }
@@ -76,13 +79,13 @@
   display: none;
 }
 
-/* Frosted glass card over hero visual */
+/* Frosted translucent glass card over hero visual */
 .hero-glass-card {
-  background-color: rgba(24, 30, 16, 0.48);
-  -webkit-backdrop-filter: blur(18px) saturate(135%);
-  backdrop-filter: blur(18px) saturate(135%);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  box-shadow: 0 20px 50px rgba(10, 14, 6, 0.28);
+  background-color: rgba(12, 34, 27, 0.56);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 24px 60px rgba(4, 16, 12, 0.32);
 }
 
 @keyframes subtleZoom {
@@ -90,7 +93,7 @@
     transform: scale(1);
   }
   50% {
-    transform: scale(1.06);
+    transform: scale(1.055);
   }
   100% {
     transform: scale(1);
@@ -102,11 +105,46 @@
   will-change: transform;
 }
 
+@keyframes marqueeLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.marquee-left {
+  animation: marqueeLeft 42s linear infinite;
+  will-change: transform;
+}
+
+.marquee-right {
+  animation: marqueeRight 46s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track:hover .marquee-left,
+.marquee-track:hover .marquee-right {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .hero-ken-burns {
+  .hero-ken-burns,
+  .marquee-left,
+  .marquee-right {
     animation: none !important;
   }
   *,

@@ -27,7 +27,7 @@ export default function PartnersPage() {
           { label: "Our partners" },
         ]}
         image={{
-          src: "/images/rural-centre.jpg",
+          src: "/images/sdf/climate-event-session.webp",
           alt: "Solar-powered rural community learning centre supported through institutional partnerships",
         }}
       />
@@ -79,7 +79,7 @@ export default function PartnersPage() {
 
             <div className="lg:col-span-5">
               <img
-                src="/images/prog-agriculture.jpg"
+                src="/images/sdf/organic-farming.webp"
                 alt="Women farmers examining drip-irrigated crops on a demonstration farm"
                 width={1200}
                 height={900}

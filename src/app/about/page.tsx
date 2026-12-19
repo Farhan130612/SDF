@@ -64,7 +64,7 @@ export default function AboutPage() {
               <div className="rounded-2xl border border-hairline bg-card p-2.5 shadow-[0_6px_24px_rgba(26,25,22,0.05)]">
                 <div className="aspect-[4/3] overflow-hidden rounded-xl bg-raised">
                   <img
-                    src="/images/rural-centre.jpg"
+                    src="/images/sdf/climate-event-session.webp"
                     alt="Rural solar-powered community learning centre surrounded by greenery"
                     width={1200}
                     height={750}
